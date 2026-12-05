@@ -1,0 +1,727 @@
+{
+ "sites": [
+  {
+   "name": "Kg Kulapis-Batong Farm",
+   "lat": 4.84,
+   "lon": 114.83,
+   "n": 53,
+   "species": [
+    "ashy-tailorbird",
+    "asian-glossy-starling",
+    "barn-swallow",
+    "black-crowned-night-heron",
+    "black-eared-barbet",
+    "black-winged-kite",
+    "black-winged-stilt",
+    "blue-throated-bee-eater",
+    "brahminy-kite",
+    "brown-throated-sunbird",
+    "changeable-hawk-eagle",
+    "chestnut-munia",
+    "cinnamon-bittern",
+    "collared-kingfisher",
+    "common-myna",
+    "common-sandpiper",
+    "dusky-munia",
+    "eastern-cattle-egret",
+    "eastern-yellow-wagtail",
+    "feral-pigeon",
+    "great-white-egret",
+    "greater-coucal",
+    "greater-white-fronted-goose",
+    "grey-wagtail",
+    "java-sparrow",
+    "lesser-adjutant",
+    "lesser-coucal",
+    "little-egret",
+    "little-ringed-plover",
+    "long-tailed-shrike",
+    "long-toed-stint",
+    "medium-egret",
+    "orange-bellied-flowerpecker",
+    "oriental-dollarbird",
+    "ornate-sunbird",
+    "pacific-reef-heron",
+    "pacific-swallow",
+    "pied-triller",
+    "pink-necked-green-pigeon",
+    "purple-heron",
+    "scaly-breasted-munia",
+    "spotted-dove",
+    "striated-grassbird",
+    "sunda-pied-fantail",
+    "sunda-pygmy-woodpecker",
+    "wandering-whistling-duck",
+    "white-breasted-waterhen",
+    "white-breasted-woodswallow",
+    "wood-sandpiper",
+    "yellow-bellied-prinia",
+    "yellow-bittern",
+    "yellow-vented-bulbul",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Wasan Rice field area",
+   "lat": 4.8,
+   "lon": 114.82,
+   "n": 39,
+   "species": [
+    "barn-swallow",
+    "black-crowned-night-heron",
+    "black-winged-kite",
+    "black-winged-stilt",
+    "blue-throated-bee-eater",
+    "chestnut-munia",
+    "cinnamon-bittern",
+    "common-myna",
+    "common-sandpiper",
+    "dusky-munia",
+    "eastern-cattle-egret",
+    "eastern-yellow-wagtail",
+    "eurasian-tree-sparrow",
+    "garganey",
+    "great-white-egret",
+    "grey-wagtail",
+    "java-sparrow",
+    "lesser-adjutant",
+    "lesser-coucal",
+    "little-egret",
+    "little-ringed-plover",
+    "little-tern",
+    "long-tailed-shrike",
+    "medium-egret",
+    "northern-pintail",
+    "pacific-swallow",
+    "plaintive-cuckoo",
+    "plume-toed-swiftlet",
+    "purple-heron",
+    "scaly-breasted-munia",
+    "spotted-dove",
+    "sunda-crow",
+    "wandering-whistling-duck",
+    "whiskered-tern",
+    "white-breasted-waterhen",
+    "wood-sandpiper",
+    "yellow-bellied-prinia",
+    "yellow-vented-bulbul",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Badas",
+   "lat": 4.6,
+   "lon": 114.37,
+   "n": 32,
+   "species": [
+    "asian-glossy-starling",
+    "barn-swallow",
+    "black-eared-barbet",
+    "black-hornbill",
+    "blue-throated-bee-eater",
+    "changeable-hawk-eagle",
+    "chestnut-munia",
+    "common-hill-myna",
+    "common-iora",
+    "dusky-munia",
+    "eastern-cattle-egret",
+    "greater-coucal",
+    "green-imperial-pigeon",
+    "oriental-dollarbird",
+    "oriental-magpie-robin",
+    "ornate-sunbird",
+    "pacific-swallow",
+    "pied-triller",
+    "pink-necked-green-pigeon",
+    "plaintive-cuckoo",
+    "purple-heron",
+    "rufous-piculet",
+    "sunda-crow",
+    "sunda-pied-fantail",
+    "sunda-pygmy-woodpecker",
+    "white-breasted-waterhen",
+    "white-breasted-woodswallow",
+    "wood-sandpiper",
+    "yellow-bellied-prinia",
+    "yellow-breasted-flowerpecker",
+    "yellow-vented-bulbul",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Kg Katimahar Agripark",
+   "lat": 4.86,
+   "lon": 114.81,
+   "n": 32,
+   "species": [
+    "asian-glossy-starling",
+    "black-and-red-broadbill",
+    "black-headed-bulbul",
+    "black-hornbill",
+    "blue-throated-bee-eater",
+    "brown-throated-sunbird",
+    "changeable-hawk-eagle",
+    "chestnut-munia",
+    "common-hill-myna",
+    "common-iora",
+    "crimson-sunbird",
+    "dusky-munia",
+    "eastern-yellow-wagtail",
+    "greater-racket-tailed-drongo",
+    "green-imperial-pigeon",
+    "grey-wagtail",
+    "java-sparrow",
+    "orange-bellied-flowerpecker",
+    "oriental-darter",
+    "oriental-magpie-robin",
+    "pied-triller",
+    "plaintive-cuckoo",
+    "raffless-malkoha",
+    "red-eyed-bulbul",
+    "scaly-breasted-munia",
+    "stork-billed-kingfisher",
+    "sunda-pied-fantail",
+    "sunda-pygmy-woodpecker",
+    "white-breasted-waterhen",
+    "yellow-bellied-prinia",
+    "yellow-vented-bulbul",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Luagan Lalak",
+   "lat": 4.52,
+   "lon": 114.47,
+   "n": 30,
+   "species": [
+    "asian-glossy-starling",
+    "barn-swallow",
+    "black-winged-stilt",
+    "chestnut-munia",
+    "collared-kingfisher",
+    "common-hill-myna",
+    "common-iora",
+    "crimson-sunbird",
+    "dusky-munia",
+    "eastern-yellow-wagtail",
+    "eurasian-tree-sparrow",
+    "great-white-egret",
+    "green-imperial-pigeon",
+    "little-egret",
+    "little-green-pigeon",
+    "medium-egret",
+    "oriental-dollarbird",
+    "oriental-pied-hornbill",
+    "ornate-sunbird",
+    "pacific-swallow",
+    "purple-heron",
+    "scarlet-backed-flowerpecker",
+    "stork-billed-kingfisher",
+    "sunda-crow",
+    "white-breasted-waterhen",
+    "wood-sandpiper",
+    "wrinkled-hornbill",
+    "yellow-bellied-prinia",
+    "yellow-vented-bulbul",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Kampong Katimahar",
+   "lat": 4.87,
+   "lon": 114.81,
+   "n": 27,
+   "species": [
+    "asian-glossy-starling",
+    "barn-swallow",
+    "black-eared-barbet",
+    "black-hornbill",
+    "common-hill-myna",
+    "common-iora",
+    "common-myna",
+    "common-sandpiper",
+    "crimson-sunbird",
+    "eurasian-tree-sparrow",
+    "feral-pigeon",
+    "greater-coucal",
+    "green-imperial-pigeon",
+    "java-sparrow",
+    "little-spiderhunter",
+    "medium-egret",
+    "orange-bellied-flowerpecker",
+    "pied-triller",
+    "pink-necked-green-pigeon",
+    "plume-toed-swiftlet",
+    "purple-heron",
+    "scarlet-backed-flowerpecker",
+    "spotted-dove",
+    "sunda-crow",
+    "sunda-pygmy-woodpecker",
+    "yellow-vented-bulbul",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+   "lat": 4.9,
+   "lon": 114.93,
+   "n": 26,
+   "species": [
+    "ashy-tailorbird",
+    "asian-glossy-starling",
+    "brown-throated-sunbird",
+    "chestnut-munia",
+    "collared-kingfisher",
+    "common-iora",
+    "common-myna",
+    "common-sandpiper",
+    "eurasian-tree-sparrow",
+    "feral-pigeon",
+    "grey-rumped-treeswift",
+    "little-heron",
+    "long-tailed-shrike",
+    "medium-egret",
+    "pacific-reef-heron",
+    "pacific-swallow",
+    "pied-triller",
+    "pink-necked-green-pigeon",
+    "plume-toed-swiftlet",
+    "scaly-breasted-munia",
+    "spotted-dove",
+    "stork-billed-kingfisher",
+    "sunda-pied-fantail",
+    "yellow-bellied-prinia",
+    "yellow-vented-bulbul",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Menteri Besar Recreational Park",
+   "lat": 4.92,
+   "lon": 114.95,
+   "n": 25,
+   "species": [
+    "ashy-tailorbird",
+    "asian-glossy-starling",
+    "black-eared-barbet",
+    "blue-throated-bee-eater",
+    "bold-striped-tit-babbler",
+    "brown-throated-sunbird",
+    "chestnut-munia",
+    "collared-kingfisher",
+    "common-iora",
+    "eastern-yellow-wagtail",
+    "long-tailed-shrike",
+    "medium-egret",
+    "orange-bellied-flowerpecker",
+    "oriental-magpie-robin",
+    "ornate-sunbird",
+    "pied-triller",
+    "pink-necked-green-pigeon",
+    "plume-toed-swiftlet",
+    "red-eyed-bulbul",
+    "scarlet-backed-flowerpecker",
+    "sunda-pied-fantail",
+    "sunda-pygmy-woodpecker",
+    "white-breasted-woodswallow",
+    "yellow-vented-bulbul",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Tamoi",
+   "lat": 4.88,
+   "lon": 114.93,
+   "n": 15,
+   "species": [
+    "asian-glossy-starling",
+    "black-crowned-night-heron",
+    "chestnut-munia",
+    "collared-kingfisher",
+    "common-myna",
+    "common-sandpiper",
+    "eurasian-tree-sparrow",
+    "little-egret",
+    "orange-bellied-flowerpecker",
+    "pink-necked-green-pigeon",
+    "plume-toed-swiftlet",
+    "spotted-dove",
+    "white-breasted-waterhen",
+    "yellow-bellied-prinia",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Universiti Brunei Darussalam",
+   "lat": 4.97,
+   "lon": 114.89,
+   "n": 15,
+   "species": [
+    "brahminy-kite",
+    "brown-throated-sunbird",
+    "buffy-fish-owl",
+    "collared-kingfisher",
+    "common-hill-myna",
+    "common-iora",
+    "humes-white-eye",
+    "little-tern",
+    "ornate-sunbird",
+    "pied-triller",
+    "pink-necked-green-pigeon",
+    "sunda-pygmy-woodpecker",
+    "white-breasted-woodswallow",
+    "yellow-vented-bulbul",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Adin Bisa",
+   "lat": 4.89,
+   "lon": 114.81,
+   "n": 13,
+   "species": [
+    "asian-glossy-starling",
+    "bicolored-babbler",
+    "blue-throated-bee-eater",
+    "chestnut-munia",
+    "crimson-sunbird",
+    "oriental-dollarbird",
+    "ornate-sunbird",
+    "pink-necked-green-pigeon",
+    "plaintive-cuckoo",
+    "white-breasted-waterhen",
+    "yellow-bellied-prinia",
+    "yellow-vented-bulbul",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Tasik Sarubing Recreational Park",
+   "lat": 4.92,
+   "lon": 114.99,
+   "n": 13,
+   "species": [
+    "asian-glossy-starling",
+    "blue-throated-bee-eater",
+    "brown-throated-sunbird",
+    "common-iora",
+    "eurasian-tree-sparrow",
+    "little-green-pigeon",
+    "medium-egret",
+    "pied-triller",
+    "pink-necked-green-pigeon",
+    "plaintive-cuckoo",
+    "sunda-pygmy-woodpecker",
+    "white-breasted-waterhen",
+    "yellow-vented-bulbul"
+   ]
+  },
+  {
+   "name": "Taman Rekreasi Persiaran Damuan",
+   "lat": 4.87,
+   "lon": 114.91,
+   "n": 11,
+   "species": [
+    "asian-glossy-starling",
+    "barn-swallow",
+    "collared-kingfisher",
+    "common-iora",
+    "common-sandpiper",
+    "eurasian-tree-sparrow",
+    "green-iora",
+    "medium-egret",
+    "ornate-sunbird",
+    "pink-necked-green-pigeon",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Eco Ponies Garden",
+   "lat": 4.67,
+   "lon": 114.72,
+   "n": 10,
+   "species": [
+    "asian-emerald-dove",
+    "black-crowned-night-heron",
+    "orange-bellied-flowerpecker",
+    "oriental-pied-hornbill",
+    "red-throated-barbet",
+    "spotted-dove",
+    "white-breasted-waterhen",
+    "white-chested-babbler",
+    "yellow-vented-bulbul",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Junjongan Rice Field",
+   "lat": 4.76,
+   "lon": 114.84,
+   "n": 10,
+   "species": [
+    "barn-swallow",
+    "chestnut-munia",
+    "lesser-adjutant",
+    "medium-egret",
+    "pacific-swallow",
+    "purple-heron",
+    "spotted-dove",
+    "sunda-crow",
+    "yellow-bellied-prinia",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Pantai Jerudong",
+   "lat": 4.96,
+   "lon": 114.84,
+   "n": 9,
+   "species": [
+    "asian-glossy-starling",
+    "collared-kingfisher",
+    "common-myna",
+    "oriental-pied-hornbill",
+    "pied-triller",
+    "pink-necked-green-pigeon",
+    "white-breasted-woodswallow",
+    "yellow-vented-bulbul",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Serasa Beach",
+   "lat": 4.99,
+   "lon": 115.07,
+   "n": 8,
+   "species": [
+    "asian-glossy-starling",
+    "brown-throated-sunbird",
+    "collared-kingfisher",
+    "common-myna",
+    "eurasian-tree-sparrow",
+    "orange-bellied-flowerpecker",
+    "pied-triller",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Wasai Bedanu area",
+   "lat": 4.74,
+   "lon": 114.74,
+   "n": 6,
+   "species": [
+    "changeable-hawk-eagle",
+    "greater-coucal",
+    "oriental-pied-hornbill",
+    "spotted-dove",
+    "white-breasted-waterhen",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Tanjung Batu Beach",
+   "lat": 5.05,
+   "lon": 115.06,
+   "n": 6,
+   "species": [
+    "brown-throated-sunbird",
+    "collared-kingfisher",
+    "little-tern",
+    "pink-necked-green-pigeon",
+    "plume-toed-swiftlet",
+    "white-breasted-woodswallow"
+   ]
+  },
+  {
+   "name": "Bukit Sipatir Hiking Trail",
+   "lat": 4.9,
+   "lon": 114.98,
+   "n": 6,
+   "species": [
+    "asian-glossy-starling",
+    "green-iora",
+    "grey-rumped-treeswift",
+    "plume-toed-swiftlet",
+    "white-breasted-woodswallow",
+    "yellow-bellied-prinia"
+   ]
+  },
+  {
+   "name": "Tasek Lama Recreational Park",
+   "lat": 4.9,
+   "lon": 114.94,
+   "n": 6,
+   "species": [
+    "black-eared-barbet",
+    "blue-throated-bee-eater",
+    "crimson-sunbird",
+    "orange-bellied-flowerpecker",
+    "wallaces-hawk-eagle",
+    "yellow-rumped-flowerpecker"
+   ]
+  },
+  {
+   "name": "Brunei International Airport",
+   "lat": 4.95,
+   "lon": 114.93,
+   "n": 5,
+   "species": [
+    "asian-glossy-starling",
+    "common-myna",
+    "feral-pigeon",
+    "medium-egret",
+    "pink-necked-green-pigeon"
+   ]
+  },
+  {
+   "name": "Meragang Beach",
+   "lat": 5.04,
+   "lon": 115.04,
+   "n": 5,
+   "species": [
+    "brahminy-kite",
+    "collared-kingfisher",
+    "eurasian-tree-sparrow",
+    "plume-toed-swiftlet",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Pantai Lumut",
+   "lat": 4.66,
+   "lon": 114.44,
+   "n": 5,
+   "species": [
+    "barn-swallow",
+    "brahminy-kite",
+    "collared-kingfisher",
+    "common-redshank",
+    "green-imperial-pigeon"
+   ]
+  },
+  {
+   "name": "Wasan Rice Fields",
+   "lat": 4.77,
+   "lon": 114.8,
+   "n": 4,
+   "species": [
+    "long-tailed-shrike",
+    "marsh-sandpiper",
+    "wood-sandpiper",
+    "yellow-bittern"
+   ]
+  },
+  {
+   "name": "Taman Persiaran Selapon",
+   "lat": 4.68,
+   "lon": 115.21,
+   "n": 3,
+   "species": [
+    "bicolored-babbler",
+    "little-spiderhunter",
+    "short-tailed-babbler"
+   ]
+  },
+  {
+   "name": "Bukit Patoi",
+   "lat": 4.76,
+   "lon": 115.18,
+   "n": 2,
+   "species": [
+    "black-hornbill",
+    "grey-chested-jungle-flycatcher"
+   ]
+  },
+  {
+   "name": "Batong paddyfield",
+   "lat": 4.84,
+   "lon": 114.82,
+   "n": 1,
+   "species": [
+    "greater-white-fronted-goose"
+   ]
+  },
+  {
+   "name": "Bukit Merikan Trail",
+   "lat": 4.87,
+   "lon": 114.94,
+   "n": 1,
+   "species": [
+    "bornean-crested-fireback"
+   ]
+  },
+  {
+   "name": "Bukit Song",
+   "lat": 4.88,
+   "lon": 114.96,
+   "n": 1,
+   "species": [
+    "raffless-malkoha"
+   ]
+  },
+  {
+   "name": "Brunei Bay",
+   "lat": 4.95,
+   "lon": 115.08,
+   "n": 1,
+   "species": [
+    "little-tern"
+   ]
+  },
+  {
+   "name": "Muara Highway",
+   "lat": 5.04,
+   "lon": 115.05,
+   "n": 1,
+   "species": [
+    "oriental-darter"
+   ]
+  },
+  {
+   "name": "Pasar Malam Gadong",
+   "lat": 4.9,
+   "lon": 114.92,
+   "n": 1,
+   "species": [
+    "crested-serpent-eagle"
+   ]
+  },
+  {
+   "name": "Kg Kulapis",
+   "lat": 4.86,
+   "lon": 114.82,
+   "n": 1,
+   "species": [
+    "black-hornbill"
+   ]
+  },
+  {
+   "name": "Stadium Negara Hassanal Bolkiah",
+   "lat": 4.93,
+   "lon": 114.94,
+   "n": 1,
+   "species": [
+    "long-tailed-shrike"
+   ]
+  },
+  {
+   "name": "Taman Riadah Tasik Biru Kg Kupang",
+   "lat": 4.88,
+   "lon": 114.79,
+   "n": 1,
+   "species": [
+    "pacific-swallow"
+   ]
+  },
+  {
+   "name": "Long Mayan",
+   "lat": 4.56,
+   "lon": 114.64,
+   "n": 1,
+   "species": [
+    "brown-throated-sunbird"
+   ]
+  }
+ ],
+ "private_count": 15
+}

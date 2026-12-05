@@ -19,5 +19,5 @@ I started birding properly on **20 July 2026**, with binoculars, notes and an eB
 
 If you're in Brunei and want to start birding, or you've seen something unusual, I'd like to hear from you.
 
-- Instagram: [@am.lifelist](https://www.instagram.com/am.lifelist/)
+- Instagram: [@pwoddiibordie](https://www.instagram.com/pwoddiibordie/)
 - eBird: my sightings are shared there as checklists.

@@ -70,9 +70,10 @@ def render_md(body):
     return out
 
 # ---------------------------------------------------------------- layout
-NAV = [("Home", "/"), ("Species", "/species/"), ("Advocacy", "/advocacy/"), ("About", "/about/")]
+NAV = [("Home", "/"), ("Species", "/species/"), ("Explore", "/explore/"), ("Advocacy", "/advocacy/"), ("About", "/about/")]
+INSTAGRAM = "pwoddiibordie"
 
-def page(title, body, active="", desc="", og_image="", body_class=""):
+def page(title, body, active="", desc="", og_image="", body_class="", head_extra=""):
     full_title = f"{title} · {SITE_NAME}" if title else SITE_NAME
     desc = desc or "Afiq Yahya's confirmed bird sightings in Brunei Darussalam, with species profiles and wetland advocacy."
     cur = ' aria-current="page"'
@@ -93,6 +94,7 @@ def page(title, body, active="", desc="", og_image="", body_class=""):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/site.css">
+{head_extra}
 </head>
 <body class="{body_class}">
 <a class="skip" href="#main">Skip to content</a>
@@ -107,7 +109,7 @@ def page(title, body, active="", desc="", og_image="", body_class=""):
 </main>
 <footer class="footer">
   <div class="wrap footer-inner">
-    <p><strong>Afiq Yahya</strong> · Birding in Brunei Darussalam</p>
+    <p><strong>Afiq Yahya</strong> · Birding in Brunei Darussalam · <a href="https://www.instagram.com/{INSTAGRAM}/">Instagram @{INSTAGRAM}</a></p>
     <p>Photographs © Afiq Yahya, all rights reserved. Sighting data from my <a href="https://ebird.org">eBird</a> records; taxonomy follows eBird/Clements.</p>
   </div>
 </footer>
@@ -324,6 +326,53 @@ def home():
 </section>"""
     return page("", body, "Home", og_image=hero_img or "", body_class="home")
 
+
+# ---------------------------------------------------------------- explore
+def explore():
+    sites = json.loads((ROOT / "data" / "sites.json").read_text())
+    names = {d["slug"]: d["common"] for d in species}
+    lifers = [{"no": d["lifer_no"], "name": d["common"], "slug": d["slug"], "date": d["first_date"]} for d in by_lifer]
+    fam = {}
+    for d in species:
+        fam.setdefault(d["family_common"], {"family": d["family_common"], "sci": d["family"], "n": 0, "tax": d["taxon_order"]})
+        fam[d["family_common"]]["n"] += 1
+        fam[d["family_common"]]["tax"] = min(fam[d["family_common"]]["tax"], d["taxon_order"])
+    fams = sorted(fam.values(), key=lambda f: (-f["n"], f["tax"]))
+    payload = {"lifers": lifers, "sites": sites["sites"], "names": names, "families": fams}
+    fam_rows = "".join(f'<tr><td>{esc(f["family"])} (<i>{esc(f["sci"])}</i>)</td><td>{f["n"]}</td></tr>' for f in fams)
+    life_rows = "".join(f'<tr><td>{d["no"]}</td><td>{fmt_date(d["date"])}</td><td><a href="/species/{d["slug"]}/">{esc(d["name"])}</a></td></tr>' for d in lifers)
+    body = f"""<section class="wrap page-head">
+  <p class="kicker">Explore</p>
+  <h1>My list, three ways</h1>
+  <p class="lede">See how the list grew, where each bird was found, and which families make up the {n_species} species. Hover or tap anything to see the detail, then click through to the species pages.</p>
+</section>
+
+<section class="wrap ex-block" id="growth">
+  <div class="ex-head"><div><p class="kicker">1 · Over time</p><h2>How the list grew</h2></div>
+  <p class="ex-note">Each step is a new species. The flat stretches are weeks without a lifer, and the steep runs are new habitats or the start of migration season.</p></div>
+  <div class="chart-card"><p class="chart-title">Brunei species confirmed, cumulative</p><div id="growth-chart" class="chart" role="img" aria-label="Step chart of cumulative species confirmed from May to December 2026"></div></div>
+  <details class="table-view"><summary>View as table</summary><table><thead><tr><th>#</th><th>First seen</th><th>Species</th></tr></thead><tbody>{life_rows}</tbody></table></details>
+</section>
+
+<section class="wrap ex-block" id="map">
+  <div class="ex-head"><div><p class="kicker">2 · By place</p><h2>Where I find them</h2></div>
+  <p class="ex-note">Each circle is a place I have birded, sized by how many species I have recorded there. Click a circle to see the species. Positions are rounded to about 1 km, and {sites["private_count"]} private or roadside locations are not shown.</p></div>
+  <div class="map-wrap"><div id="site-map" class="map" aria-label="Map of birding sites in Brunei"></div><aside id="site-panel" class="site-panel" aria-live="polite"><p class="muted">Select a site on the map to see the species recorded there.</p></aside></div>
+</section>
+
+<section class="wrap ex-block" id="families">
+  <div class="ex-head"><div><p class="kicker">3 · By family</p><h2>Who is on the list</h2></div>
+  <p class="ex-note">{n_families} bird families so far. Herons and egrets lead, because so much of my birding is on paddies. Click a bar to open the species list filtered to that family.</p></div>
+  <div class="chart-card"><p class="chart-title">Species per family (top 15)</p><div id="family-chart" class="chart" role="img" aria-label="Bar chart of species per bird family"></div></div>
+  <details class="table-view"><summary>View all {n_families} families as a table</summary><table><thead><tr><th>Family</th><th>Species</th></tr></thead><tbody>{fam_rows}</tbody></table></details>
+</section>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script>window.EXPLORE = {json.dumps(payload, ensure_ascii=False)};</script>
+<script src="/assets/vendor/leaflet/leaflet.js" defer></script>
+<script src="/assets/js/explore.js" defer></script>"""
+    head = '<link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css">'
+    return page("Explore", body, "Explore", f"Interactive views of Afiq Yahya's {n_species} Brunei bird species: growth over time, map of sites, families.", head_extra=head)
+
 # ---------------------------------------------------------------- simple pages
 def md_page(name, active, kicker):
     meta, body = read_md(ROOT / "src" / "pages" / f"{name}.md")
@@ -354,10 +403,11 @@ def main():
     write("species/index.html", species_index())
     for d in species:
         write(f"species/{d['slug']}/index.html", species_page(d))
+    write("explore/index.html", explore())
     write("about/index.html", md_page("about", "About", "About me"))
     write("advocacy/index.html", md_page("advocacy", "Advocacy", "Advocacy"))
     write("404.html", not_found())
-    urls = ["/", "/species/", "/about/", "/advocacy/"] + [f"/species/{d['slug']}/" for d in species]
+    urls = ["/", "/species/", "/explore/", "/about/", "/advocacy/"] + [f"/species/{d['slug']}/" for d in species]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"<url><loc>{BASE_URL}{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     print(f"Built {len(species)} species pages ({len(profiles)} full profiles), {n_families} families, {n_sites} sites.")

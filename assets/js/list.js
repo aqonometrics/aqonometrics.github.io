@@ -33,6 +33,9 @@
     count.textContent = rows.length === data.length ? `Showing all ${data.length} species`
       : `Showing ${rows.length} of ${data.length} species`;
   }
+  const params = new URLSearchParams(location.search);
+  if (params.get('family')) fam.value = params.get('family');
+  if (params.get('q')) q.value = params.get('q');
   [q, fam, sort, prof].forEach(el => el.addEventListener('input', apply));
   apply();
 })();
