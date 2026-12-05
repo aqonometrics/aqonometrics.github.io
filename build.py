@@ -100,7 +100,7 @@ def page(title, body, active="", desc="", og_image="", body_class="", head_extra
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
   <div class="wrap masthead-inner">
-    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span>Afiq Yahya<small>Birding Brunei</small></span></a>
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span>Afiq Yahya<small>Birding Notebook</small></span></a>
     <nav class="nav" aria-label="Main">{nav}</nav>
   </div>
 </header>
