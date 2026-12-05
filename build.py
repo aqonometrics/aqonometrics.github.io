@@ -19,6 +19,12 @@ BASE_URL = "https://aqonometrics.github.io"
 START_DATE = "20 July 2026"
 
 # ---------------------------------------------------------------- helpers
+import hashlib
+def v(rel):
+    """Asset URL with a content hash, so browsers fetch new CSS/JS as soon as it changes."""
+    h = hashlib.sha1((ROOT / rel.lstrip("/")).read_bytes()).hexdigest()[:8]
+    return f"{rel}?v={h}"
+
 def slugify(s):
     s = s.lower().replace("'", "").replace("’", "")
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
@@ -93,7 +99,7 @@ def page(title, body, active="", desc="", og_image="", body_class="", head_extra
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="{v('/assets/css/site.css')}">
 {head_extra}
 </head>
 <body class="{body_class}">
@@ -276,7 +282,7 @@ def species_index():
   </div>
 </section>
 <script>window.SPECIES = {json.dumps(data, ensure_ascii=False)};</script>
-<script src="/assets/js/list.js" defer></script>"""
+<script src="{v('/assets/js/list.js')}" defer></script>"""
     return page("Species", body, "Species", f"All {n_species} bird species Afiq Yahya has confirmed in Brunei Darussalam.")
 
 # ---------------------------------------------------------------- home
@@ -369,7 +375,7 @@ def explore():
 <div id="tip" class="tip" role="tooltip" hidden></div>
 <script>window.EXPLORE = {json.dumps(payload, ensure_ascii=False)};</script>
 <script src="/assets/vendor/leaflet/leaflet.js" defer></script>
-<script src="/assets/js/explore.js" defer></script>"""
+<script src="{v('/assets/js/explore.js')}" defer></script>"""
     head = '<link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css">'
     return page("Explore", body, "Explore", f"Interactive views of Afiq Yahya's {n_species} Brunei bird species: growth over time, map of sites, families.", head_extra=head)
 
