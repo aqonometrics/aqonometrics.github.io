@@ -9,6 +9,10 @@ My spark bird was a **Bornean Crested Fireback**. On 16 May 2026, halfway along 
 
 I started birding properly on **20 July 2026**, with binoculars, notes and an eBird checklist every time I went out. On **4 December 2026** a Northern Pintail on a flooded paddy at Wasan became my 100th Brunei species.
 
+## In the news
+
+- **Borneo Bulletin, December 2026:** [Arctic geese spotted in Batong](https://borneobulletin.com.bn/arctic-geese-spotted-in-batong/). I was interviewed about the five Greater White-fronted Geese I found at Kg Kulapis-Batong, a probable first record for Brunei. More on the birds: [Greater White-fronted Goose](/species/greater-white-fronted-goose/).
+
 ## What this site is
 
 - **A life list I can stand behind.** I only list species I am confident about. Records I wasn't sure of stay off the list, even if they are still in my notebook.

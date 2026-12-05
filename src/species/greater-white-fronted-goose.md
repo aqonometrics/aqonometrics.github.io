@@ -4,6 +4,7 @@ iucn: Least Concern
 brunei_status: Probable first record for Brunei (under review)
 size: 65–78 cm
 photo: greater-white-fronted-goose
+press: Borneo Bulletin|Arctic geese spotted in Batong|https://borneobulletin.com.bn/arctic-geese-spotted-in-batong/|December 2026
 photo_caption: Part of the group of five at Kg Kulapis-Batong Farm, 4 December 2026.
 summary: A goose from the Arctic tundra. Five turned up on a harvested paddy in Brunei-Muara in December 2026, roughly 7,500 km south of where they breed.
 ---

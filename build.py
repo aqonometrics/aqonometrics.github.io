@@ -194,6 +194,15 @@ def record_box(d):
                 f'<dt>Sites</dt><dd>{"; ".join(esc(s) for s in sites)}</dd>')
     return f'<aside class="record" aria-label="My record"><p class="record-kicker">My record</p>{head}<dl>{rows}</dl></aside>'
 
+def press_box(meta):
+    if not meta.get("press"):
+        return ""
+    outlet, headline, url, when = meta["press"].split("|")
+    return (f'<aside class="press" aria-label="In the news"><p class="record-kicker">In the news</p>'
+            f'<p class="press-outlet">{esc(outlet)} · {esc(when)}</p>'
+            f'<p class="press-head"><a href="{esc(url)}" rel="noopener">{esc(headline)} ↗</a></p>'
+            f'<p class="muted small">I was interviewed about this sighting for national news.</p></aside>')
+
 def facts_box(d, meta):
     rows = [("Scientific name", f"<i>{esc(d['sci'])}</i>"),
             ("Family", f"{esc(d['family_common'])} (<i>{esc(d['family'])}</i>)"),
@@ -247,7 +256,7 @@ def species_page(d):
     <div class="sp-body prose">{content}
       <p class="more">More on this species: <a href="{ebird}">eBird</a> · <a href="https://birdsoftheworld.org/bow/species/{esc(d['code'])}/cur/introduction">Birds of the World</a></p>
     </div>
-    <div class="sp-side">{record_box(d)}{facts_box(d, meta)}</div>
+    <div class="sp-side">{press_box(meta)}{record_box(d)}{facts_box(d, meta)}</div>
   </div>
   {neighbours(d)}
 </article>"""
@@ -348,10 +357,10 @@ def home():
     <p><a href="/species/">See the full list →</a></p>
   </div>
   <div class="callout">
-    <p class="kicker">Field note · December 2026</p>
-    <h2>Geese on a Brunei paddy</h2>
-    <p>Five Greater White-fronted Geese from the Arctic spent weeks on a harvested paddy at Kulapis-Batong, a probable first for Brunei. They survived because the farm let them be.</p>
-    <p><a href="/species/greater-white-fronted-goose/">Read the profile →</a></p>
+    <p class="kicker">In the news · December 2026</p>
+    <h2>Arctic geese on a Brunei paddy</h2>
+    <p>Five Greater White-fronted Geese from the Arctic spent weeks on a harvested paddy at Kulapis-Batong, a probable first for Brunei. The find made national news, and the <em>Borneo Bulletin</em> interviewed me about it.</p>
+    <p class="callout-links"><a href="https://borneobulletin.com.bn/arctic-geese-spotted-in-batong/" rel="noopener">Read the Borneo Bulletin story ↗</a><a href="/species/greater-white-fronted-goose/">Read the species profile →</a></p>
   </div>
 </section>
 <section class="wrap">
