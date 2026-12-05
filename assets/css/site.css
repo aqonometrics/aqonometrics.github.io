@@ -206,3 +206,23 @@ sup + sup::before { content: ","; }
   .site-panel { border-left: 0; border-top: 1px solid var(--line); max-height: 360px; }
 }
 .osm-tiles { filter: grayscale(0.85) contrast(0.92) brightness(1.04); }
+
+/* Brunei / World switch */
+.mast-right { display: flex; align-items: center; gap: 14px; }
+.scope-switch { display: inline-flex; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+.scope-switch button { font: 600 .8rem/1 var(--sans); letter-spacing: .02em; border: 0; background: transparent; color: var(--ink-2); padding: 7px 12px; border-radius: 999px; cursor: pointer; }
+.scope-switch button[aria-pressed="true"] { background: var(--gold); color: #fff; }
+.scope-switch button:focus-visible { outline: 2px solid var(--forest); outline-offset: 1px; }
+html[data-scope="bn"] .scope-world, html:not([data-scope]) .scope-world { display: none !important; }
+html[data-scope="world"] .scope-bn { display: none !important; }
+html[data-scope="bn"] .card.world-only { display: none; }
+.card .pill--soft { align-self: flex-start; margin-top: 10px; }
+.small { font-size: .85rem; }
+@media (max-width: 760px) {
+  .masthead-inner { height: auto; padding-top: 10px; padding-bottom: 10px; flex-wrap: wrap; row-gap: 8px; }
+  .mast-right { width: 100%; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+}
+@media (max-width: 760px) {
+  .masthead-inner { position: relative; }
+  .scope-switch { position: absolute; top: 12px; right: 16px; }
+}

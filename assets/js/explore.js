@@ -6,6 +6,20 @@
   const NS = 'http://www.w3.org/2000/svg';
   const C = { ink: '#1C2420', ink2: '#4A544E', muted: '#6E7671', grid: '#E4DFD3', line: '#1F4D3A', accent: '#8A6400', surface: '#FFFFFF' };
   const tip = document.getElementById('tip');
+  const scope = () => (window.getScope ? window.getScope() : document.documentElement.dataset.scope) || 'bn';
+  const NAMES = Object.fromEntries(D.species.map(d => [d.slug, d.name]));
+  // lifers for the current scope: Brunei uses Brunei lifer numbers/dates, World uses first sighting anywhere
+  const lifers = () => scope() === 'world'
+    ? D.species.map(d => ({ no: d.wno, name: d.name, slug: d.slug, date: d.wdate }))
+    : D.species.filter(d => d.bn).map(d => ({ no: d.no, name: d.name, slug: d.slug, date: d.date }));
+  function families() {
+    const m = new Map();
+    D.species.filter(d => scope() === 'world' || d.bn).forEach(d => {
+      const f = m.get(d.family) || { family: d.family, sci: d.fsci, n: 0, tax: d.tax };
+      f.n += 1; f.tax = Math.min(f.tax, d.tax); m.set(d.family, f);
+    });
+    return [...m.values()].sort((a, b) => b.n - a.n || a.tax - b.tax);
+  }
   const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   const fmt = iso => { const [y, m, d] = iso.split('-').map(Number); return `${d} ${months[m - 1]} ${y}`; };
   const el = (name, attrs, parent) => { const e = document.createElementNS(NS, name); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
@@ -29,7 +43,7 @@
     const m = { t: 24, r: narrow ? 16 : 28, b: 36, l: narrow ? 34 : 44 };
     const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H }, host);
     // plot in date order; cumulative count = position in date order (lifer numbers are not strictly chronological)
-    const L = D.lifers.slice().sort((a, b) => a.date.localeCompare(b.date) || a.no - b.no);
+    const L = lifers().sort((a, b) => a.date.localeCompare(b.date) || a.no - b.no);
     const countAt = iso => L.filter(d => d.date <= iso).length;
     const t0 = Date.parse('2026-05-01'), t1 = Date.parse('2026-12-31');
     const day = iso => Date.parse(iso);
@@ -65,7 +79,7 @@
       const d = L.find(e => e.no === n); if (!d) return;
       const cx = x(day(d.date)), cy = y(countAt(d.date));
       el('circle', { cx, cy, r: 5, fill: C.line, stroke: C.surface, 'stroke-width': 2 }, svg);
-      const label = narrow ? `#${n}` : (n === 1 ? `#1 ${d.name} (spark bird)` : `#${n} ${d.name}`);
+      const label = narrow ? `#${n}` : (n === 1 && scope() === 'bn' ? `#1 ${d.name} (spark bird)` : `#${n} ${d.name}`);
       const right = narrow ? (n !== maxNo && n !== 100) : cx < W * 0.6;
       text(svg, right ? cx + 10 : cx - 10, cy + (n === maxNo ? -10 : 16), label, { 'text-anchor': right ? 'start' : 'end', fill: C.ink, 'font-weight': 500 });
     });
@@ -109,7 +123,7 @@
   function drawFamilies() {
     const host = document.getElementById('family-chart');
     host.innerHTML = '';
-    const F = D.families.slice(0, 15);
+    const F = families().slice(0, 15);
     const W = host.clientWidth, rowH = 30, m = { t: 8, r: 40, b: 8, l: Math.min(250, W * 0.42) };
     const H = m.t + m.b + F.length * rowH;
     const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H }, host);
@@ -136,18 +150,22 @@
   }
 
   // ------------------------------------------------------------ 2. map
+  let map = null, layers = [];
   function drawMap() {
     if (!window.L) { setTimeout(drawMap, 100); return; }
-    const S = D.sites;
-    const map = L.map('site-map', { scrollWheelZoom: false, attributionControl: true });
-    // OpenStreetMap standard tiles: no API key; attribution required by the OSM tile policy.
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom: 18, className: 'osm-tiles',
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-    }).addTo(map);
+    const S = D.sites.filter(s => scope() === 'world' || s.bn);
     const panel = document.getElementById('site-panel');
+    if (!map) {
+      map = L.map('site-map', { scrollWheelZoom: false, attributionControl: true });
+      // OpenStreetMap standard tiles: no API key; attribution required by the OSM tile policy.
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 18, className: 'osm-tiles',
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+      }).addTo(map);
+    }
+    layers.forEach(l => l.remove()); layers = [];
+    panel.innerHTML = '<p class="muted">Select a site on the map to see the species recorded there.</p>';
     const maxN = Math.max(...S.map(s => s.n));
-    const layers = [];
     S.slice().sort((a, b) => b.n - a.n).forEach(s => {
       const c = L.circleMarker([s.lat, s.lon], {
         radius: 5 + 17 * Math.sqrt(s.n / maxN), color: '#FFFFFF', weight: 2,
@@ -157,7 +175,7 @@
       c.on('click', () => {
         layers.forEach(l => l.setStyle({ fillColor: '#1F4D3A' }));
         c.setStyle({ fillColor: '#8A6400' });
-        const items = s.species.map(slug => ({ slug, name: D.names[slug] || slug }))
+        const items = s.species.map(slug => ({ slug, name: NAMES[slug] || slug }))
           .sort((a, b) => a.name.localeCompare(b.name))
           .map(d => `<li><a href="/species/${d.slug}/">${d.name}</a></li>`).join('');
         panel.innerHTML = `<p class="kicker">Site</p><h3>${s.name}</h3><p class="muted">${s.n} species recorded</p><ul class="site-list">${items}</ul>`;
@@ -168,5 +186,6 @@
   }
 
   drawGrowth(); drawFamilies(); drawMap();
+  document.addEventListener('scopechange', () => { hideTip(); drawGrowth(); drawFamilies(); drawMap(); });
   let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { drawGrowth(); drawFamilies(); }, 150); });
 })();

@@ -4,6 +4,7 @@
    "name": "Kg Kulapis-Batong Farm",
    "lat": 4.84,
    "lon": 114.83,
+   "bn": true,
    "n": 53,
    "species": [
     "ashy-tailorbird",
@@ -65,6 +66,7 @@
    "name": "Wasan Rice field area",
    "lat": 4.8,
    "lon": 114.82,
+   "bn": true,
    "n": 39,
    "species": [
     "barn-swallow",
@@ -112,6 +114,7 @@
    "name": "Badas",
    "lat": 4.6,
    "lon": 114.37,
+   "bn": true,
    "n": 32,
    "species": [
     "asian-glossy-starling",
@@ -152,6 +155,7 @@
    "name": "Kg Katimahar Agripark",
    "lat": 4.86,
    "lon": 114.81,
+   "bn": true,
    "n": 32,
    "species": [
     "asian-glossy-starling",
@@ -192,6 +196,7 @@
    "name": "Luagan Lalak",
    "lat": 4.52,
    "lon": 114.47,
+   "bn": true,
    "n": 30,
    "species": [
     "asian-glossy-starling",
@@ -230,6 +235,7 @@
    "name": "Kampong Katimahar",
    "lat": 4.87,
    "lon": 114.81,
+   "bn": true,
    "n": 27,
    "species": [
     "asian-glossy-starling",
@@ -265,6 +271,7 @@
    "name": "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
    "lat": 4.9,
    "lon": 114.93,
+   "bn": true,
    "n": 26,
    "species": [
     "ashy-tailorbird",
@@ -299,6 +306,7 @@
    "name": "Menteri Besar Recreational Park",
    "lat": 4.92,
    "lon": 114.95,
+   "bn": true,
    "n": 25,
    "species": [
     "ashy-tailorbird",
@@ -332,6 +340,7 @@
    "name": "Tamoi",
    "lat": 4.88,
    "lon": 114.93,
+   "bn": true,
    "n": 15,
    "species": [
     "asian-glossy-starling",
@@ -355,6 +364,7 @@
    "name": "Universiti Brunei Darussalam",
    "lat": 4.97,
    "lon": 114.89,
+   "bn": true,
    "n": 15,
    "species": [
     "brahminy-kite",
@@ -378,6 +388,7 @@
    "name": "Adin Bisa",
    "lat": 4.89,
    "lon": 114.81,
+   "bn": true,
    "n": 13,
    "species": [
     "asian-glossy-starling",
@@ -399,6 +410,7 @@
    "name": "Tasik Sarubing Recreational Park",
    "lat": 4.92,
    "lon": 114.99,
+   "bn": true,
    "n": 13,
    "species": [
     "asian-glossy-starling",
@@ -420,6 +432,7 @@
    "name": "Taman Rekreasi Persiaran Damuan",
    "lat": 4.87,
    "lon": 114.91,
+   "bn": true,
    "n": 11,
    "species": [
     "asian-glossy-starling",
@@ -439,6 +452,7 @@
    "name": "Eco Ponies Garden",
    "lat": 4.67,
    "lon": 114.72,
+   "bn": true,
    "n": 10,
    "species": [
     "asian-emerald-dove",
@@ -457,6 +471,7 @@
    "name": "Junjongan Rice Field",
    "lat": 4.76,
    "lon": 114.84,
+   "bn": true,
    "n": 10,
    "species": [
     "barn-swallow",
@@ -475,6 +490,7 @@
    "name": "Pantai Jerudong",
    "lat": 4.96,
    "lon": 114.84,
+   "bn": true,
    "n": 9,
    "species": [
     "asian-glossy-starling",
@@ -492,6 +508,7 @@
    "name": "Serasa Beach",
    "lat": 4.99,
    "lon": 115.07,
+   "bn": true,
    "n": 8,
    "species": [
     "asian-glossy-starling",
@@ -505,9 +522,26 @@
    ]
   },
   {
+   "name": "Kuching Riverfront",
+   "lat": 1.56,
+   "lon": 110.35,
+   "bn": false,
+   "n": 7,
+   "species": [
+    "asian-glossy-starling",
+    "asian-koel",
+    "common-myna",
+    "eurasian-tree-sparrow",
+    "feral-pigeon",
+    "javan-myna",
+    "zebra-dove"
+   ]
+  },
+  {
    "name": "Wasai Bedanu area",
    "lat": 4.74,
    "lon": 114.74,
+   "bn": true,
    "n": 6,
    "species": [
     "changeable-hawk-eagle",
@@ -522,6 +556,7 @@
    "name": "Tanjung Batu Beach",
    "lat": 5.05,
    "lon": 115.06,
+   "bn": true,
    "n": 6,
    "species": [
     "brown-throated-sunbird",
@@ -536,6 +571,7 @@
    "name": "Bukit Sipatir Hiking Trail",
    "lat": 4.9,
    "lon": 114.98,
+   "bn": true,
    "n": 6,
    "species": [
     "asian-glossy-starling",
@@ -550,6 +586,7 @@
    "name": "Tasek Lama Recreational Park",
    "lat": 4.9,
    "lon": 114.94,
+   "bn": true,
    "n": 6,
    "species": [
     "black-eared-barbet",
@@ -564,6 +601,7 @@
    "name": "Brunei International Airport",
    "lat": 4.95,
    "lon": 114.93,
+   "bn": true,
    "n": 5,
    "species": [
     "asian-glossy-starling",
@@ -577,6 +615,7 @@
    "name": "Meragang Beach",
    "lat": 5.04,
    "lon": 115.04,
+   "bn": true,
    "n": 5,
    "species": [
     "brahminy-kite",
@@ -590,6 +629,7 @@
    "name": "Pantai Lumut",
    "lat": 4.66,
    "lon": 114.44,
+   "bn": true,
    "n": 5,
    "species": [
     "barn-swallow",
@@ -603,6 +643,7 @@
    "name": "Wasan Rice Fields",
    "lat": 4.77,
    "lon": 114.8,
+   "bn": true,
    "n": 4,
    "species": [
     "long-tailed-shrike",
@@ -615,6 +656,7 @@
    "name": "Taman Persiaran Selapon",
    "lat": 4.68,
    "lon": 115.21,
+   "bn": true,
    "n": 3,
    "species": [
     "bicolored-babbler",
@@ -626,6 +668,7 @@
    "name": "Bukit Patoi",
    "lat": 4.76,
    "lon": 115.18,
+   "bn": true,
    "n": 2,
    "species": [
     "black-hornbill",
@@ -636,6 +679,7 @@
    "name": "Batong paddyfield",
    "lat": 4.84,
    "lon": 114.82,
+   "bn": true,
    "n": 1,
    "species": [
     "greater-white-fronted-goose"
@@ -645,6 +689,7 @@
    "name": "Bukit Merikan Trail",
    "lat": 4.87,
    "lon": 114.94,
+   "bn": true,
    "n": 1,
    "species": [
     "bornean-crested-fireback"
@@ -654,6 +699,7 @@
    "name": "Bukit Song",
    "lat": 4.88,
    "lon": 114.96,
+   "bn": true,
    "n": 1,
    "species": [
     "raffless-malkoha"
@@ -663,6 +709,7 @@
    "name": "Brunei Bay",
    "lat": 4.95,
    "lon": 115.08,
+   "bn": true,
    "n": 1,
    "species": [
     "little-tern"
@@ -672,6 +719,7 @@
    "name": "Muara Highway",
    "lat": 5.04,
    "lon": 115.05,
+   "bn": true,
    "n": 1,
    "species": [
     "oriental-darter"
@@ -681,6 +729,7 @@
    "name": "Pasar Malam Gadong",
    "lat": 4.9,
    "lon": 114.92,
+   "bn": true,
    "n": 1,
    "species": [
     "crested-serpent-eagle"
@@ -690,6 +739,7 @@
    "name": "Kg Kulapis",
    "lat": 4.86,
    "lon": 114.82,
+   "bn": true,
    "n": 1,
    "species": [
     "black-hornbill"
@@ -699,6 +749,7 @@
    "name": "Stadium Negara Hassanal Bolkiah",
    "lat": 4.93,
    "lon": 114.94,
+   "bn": true,
    "n": 1,
    "species": [
     "long-tailed-shrike"
@@ -708,6 +759,7 @@
    "name": "Taman Riadah Tasik Biru Kg Kupang",
    "lat": 4.88,
    "lon": 114.79,
+   "bn": true,
    "n": 1,
    "species": [
     "pacific-swallow"
@@ -717,11 +769,13 @@
    "name": "Long Mayan",
    "lat": 4.56,
    "lon": 114.64,
+   "bn": true,
    "n": 1,
    "species": [
     "brown-throated-sunbird"
    ]
   }
  ],
- "private_count": 15
+ "private_count": 15,
+ "private_count_world": 17
 }

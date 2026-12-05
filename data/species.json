@@ -2,11 +2,30 @@
  {
   "common": "Wandering Whistling-Duck",
   "sci": "Dendrocygna arcuata",
+  "slug": "wandering-whistling-duck",
   "code": "wawduc1",
   "order": "Anseriformes",
   "family": "Anatidae",
   "family_common": "Ducks, Geese, and Waterfowl",
   "taxon_order": 252.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-01",
+   "first_loc": "Wasan Rice field area",
+   "first_locid": "L23878592",
+   "first_sub": "S378537609",
+   "n_checklists": 11,
+   "max_count": 32,
+   "last_date": "2026-12-04",
+   "sites": [
+    "Kg Kulapis-Batong Farm",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-01",
   "first_loc": "Wasan Rice field area",
   "first_locid": "L23878592",
@@ -18,16 +37,36 @@
    "Kg Kulapis-Batong Farm",
    "Wasan Rice field area"
   ],
-  "lifer_no": 17
+  "lifer_no": 17,
+  "world_no": 16
  },
  {
   "common": "Greater White-fronted Goose",
   "sci": "Anser albifrons",
+  "slug": "greater-white-fronted-goose",
   "code": "gwfgoo",
   "order": "Anseriformes",
   "family": "Anatidae",
   "family_common": "Ducks, Geese, and Waterfowl",
   "taxon_order": 288.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-12-01",
+   "first_loc": "Kg Kulapis-Batong Farm",
+   "first_locid": "L75782493",
+   "first_sub": "S414351025",
+   "n_checklists": 4,
+   "max_count": 5,
+   "last_date": "2026-12-04",
+   "sites": [
+    "Batong paddyfield",
+    "Kg Kulapis-Batong Farm"
+   ]
+  },
   "first_date": "2026-12-01",
   "first_loc": "Kg Kulapis-Batong Farm",
   "first_locid": "L75782493",
@@ -39,16 +78,35 @@
    "Batong paddyfield",
    "Kg Kulapis-Batong Farm"
   ],
-  "lifer_no": 94
+  "lifer_no": 94,
+  "world_no": 96
  },
  {
   "common": "Garganey",
   "sci": "Spatula querquedula",
+  "slug": "garganey",
   "code": "gargan",
   "order": "Anseriformes",
   "family": "Anatidae",
   "family_common": "Ducks, Geese, and Waterfowl",
   "taxon_order": 486.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-12-04",
+   "first_loc": "Wasan Rice field area",
+   "first_locid": "L23878592",
+   "first_sub": "S414876112",
+   "n_checklists": 1,
+   "max_count": 3,
+   "last_date": "2026-12-04",
+   "sites": [
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-12-04",
   "first_loc": "Wasan Rice field area",
   "first_locid": "L23878592",
@@ -59,16 +117,35 @@
   "sites": [
    "Wasan Rice field area"
   ],
-  "lifer_no": 101
+  "lifer_no": 101,
+  "world_no": 103
  },
  {
   "common": "Northern Pintail",
   "sci": "Anas acuta",
+  "slug": "northern-pintail",
   "code": "norpin",
   "order": "Anseriformes",
   "family": "Anatidae",
   "family_common": "Ducks, Geese, and Waterfowl",
   "taxon_order": 606.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-12-04",
+   "first_loc": "Wasan Rice field area",
+   "first_locid": "L23878592",
+   "first_sub": "S414876112",
+   "n_checklists": 1,
+   "max_count": 1,
+   "last_date": "2026-12-04",
+   "sites": [
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-12-04",
   "first_loc": "Wasan Rice field area",
   "first_locid": "L23878592",
@@ -79,16 +156,35 @@
   "sites": [
    "Wasan Rice field area"
   ],
-  "lifer_no": 100
+  "lifer_no": 100,
+  "world_no": 102
  },
  {
   "common": "Bornean Crested Fireback",
   "sci": "Lophura ignita",
+  "slug": "bornean-crested-fireback",
   "code": "crefir4",
   "order": "Galliformes",
   "family": "Phasianidae",
   "family_common": "Pheasants, Grouse, and Allies",
   "taxon_order": 1586.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-05-16",
+   "first_loc": "Bukit Merikan Trail",
+   "first_locid": "L66367082",
+   "first_sub": "S339726307",
+   "n_checklists": 1,
+   "max_count": 1,
+   "last_date": "2026-05-16",
+   "sites": [
+    "Bukit Merikan Trail"
+   ]
+  },
   "first_date": "2026-05-16",
   "first_loc": "Bukit Merikan Trail",
   "first_locid": "L66367082",
@@ -99,39 +195,92 @@
   "sites": [
    "Bukit Merikan Trail"
   ],
-  "lifer_no": 1
+  "lifer_no": 1,
+  "world_no": 1
  },
  {
   "common": "Feral Pigeon",
   "sci": "Columba livia",
+  "slug": "feral-pigeon",
   "code": "rocpig",
   "order": "Columbiformes",
   "family": "Columbidae",
   "family_common": "Pigeons and Doves",
   "taxon_order": 1875.0,
+  "countries": [
+   "Brunei",
+   "Malaysia"
+  ],
+  "abroad": [
+   "Malaysia (Sarawak)"
+  ],
+  "bn": true,
+  "world": {
+   "first_date": "2026-07-31",
+   "first_loc": "Brunei International Airport",
+   "first_locid": "L6135133",
+   "first_sub": "S378282731",
+   "n_checklists": 12,
+   "max_count": 74,
+   "last_date": "2026-11-30",
+   "sites": [
+    "Brunei International Airport",
+    "Kampong Katimahar",
+    "Kg Kulapis-Batong Farm",
+    "Kuching Riverfront",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah"
+   ]
+  },
   "first_date": "2026-07-31",
-  "first_loc": "Brunei International Airport ",
+  "first_loc": "Brunei International Airport",
   "first_locid": "L6135133",
   "first_sub": "S378282731",
   "n_checklists": 11,
   "max_count": 74,
   "last_date": "2026-11-30",
   "sites": [
-   "Brunei International Airport ",
+   "Brunei International Airport",
    "Kampong Katimahar",
    "Kg Kulapis-Batong Farm",
    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah"
   ],
-  "lifer_no": 11
+  "lifer_no": 11,
+  "world_no": 11
  },
  {
   "common": "Spotted Dove",
   "sci": "Spilopelia chinensis",
+  "slug": "spotted-dove",
   "code": "spodov",
   "order": "Columbiformes",
   "family": "Columbidae",
   "family_common": "Pigeons and Doves",
   "taxon_order": 2088.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-01",
+   "first_loc": "Wasai Bedanu area",
+   "first_locid": "L74762750",
+   "first_sub": "S378516275",
+   "n_checklists": 17,
+   "max_count": 25,
+   "last_date": "2026-12-01",
+   "sites": [
+    "Eco Ponies Garden",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Junjongan Rice Field",
+    "Kampong Katimahar",
+    "Kg Kulapis-Batong Farm",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Tamoi",
+    "Wasai Bedanu area",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-01",
   "first_loc": "Wasai Bedanu area",
   "first_locid": "L74762750",
@@ -141,7 +290,7 @@
   "last_date": "2026-12-01",
   "sites": [
    "Eco Ponies Garden",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Junjongan Rice Field",
    "Kampong Katimahar",
    "Kg Kulapis-Batong Farm",
@@ -150,16 +299,35 @@
    "Wasai Bedanu area",
    "Wasan Rice field area"
   ],
-  "lifer_no": 13
+  "lifer_no": 13,
+  "world_no": 12
  },
  {
   "common": "Asian Emerald Dove",
   "sci": "Chalcophaps indica",
+  "slug": "asian-emerald-dove",
   "code": "emedov2",
   "order": "Columbiformes",
   "family": "Columbidae",
   "family_common": "Pigeons and Doves",
   "taxon_order": 2186.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-08",
+   "first_loc": "Eco Ponies Garden",
+   "first_locid": "L75303829",
+   "first_sub": "S381567897",
+   "n_checklists": 1,
+   "max_count": 1,
+   "last_date": "2026-08-08",
+   "sites": [
+    "Eco Ponies Garden"
+   ]
+  },
   "first_date": "2026-08-08",
   "first_loc": "Eco Ponies Garden",
   "first_locid": "L75303829",
@@ -170,16 +338,57 @@
   "sites": [
    "Eco Ponies Garden"
   ],
-  "lifer_no": 38
+  "lifer_no": 38,
+  "world_no": 37
  },
  {
   "common": "Zebra Dove",
   "sci": "Geopelia striata",
+  "slug": "zebra-dove",
   "code": "zebdov",
   "order": "Columbiformes",
   "family": "Columbidae",
   "family_common": "Pigeons and Doves",
   "taxon_order": 2256.0,
+  "countries": [
+   "Brunei",
+   "Malaysia"
+  ],
+  "abroad": [
+   "Malaysia (Sarawak)"
+  ],
+  "bn": true,
+  "world": {
+   "first_date": "2026-07-30",
+   "first_loc": "Pantai Jerudong",
+   "first_locid": "L74663341",
+   "first_sub": "S377943262",
+   "n_checklists": 49,
+   "max_count": 50,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Adin Bisa",
+    "Badas",
+    "Eco Ponies Garden",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Junjongan Rice Field",
+    "Kampong Katimahar",
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Kuching Riverfront",
+    "Luagan Lalak",
+    "Menteri Besar Recreational Park",
+    "Meragang Beach",
+    "Pantai Jerudong",
+    "Serasa Beach",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Taman Rekreasi Persiaran Damuan",
+    "Tamoi",
+    "Universiti Brunei Darussalam",
+    "Wasai Bedanu area",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-07-30",
   "first_loc": "Pantai Jerudong",
   "first_locid": "L74663341",
@@ -191,7 +400,7 @@
    "Adin Bisa",
    "Badas",
    "Eco Ponies Garden",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Junjongan Rice Field",
    "Kampong Katimahar",
    "Kg Katimahar Agripark",
@@ -208,16 +417,36 @@
    "Wasai Bedanu area",
    "Wasan Rice field area"
   ],
-  "lifer_no": 7
+  "lifer_no": 7,
+  "world_no": 7
  },
  {
   "common": "Little Green-Pigeon",
   "sci": "Treron olax",
+  "slug": "little-green-pigeon",
   "code": "ligpig1",
   "order": "Columbiformes",
   "family": "Columbidae",
   "family_common": "Pigeons and Doves",
   "taxon_order": 2509.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-13",
+   "first_loc": "Luagan Lalak",
+   "first_locid": "L3624665",
+   "first_sub": "S392318994",
+   "n_checklists": 2,
+   "max_count": 2,
+   "last_date": "2026-11-04",
+   "sites": [
+    "Luagan Lalak",
+    "Tasik Sarubing Recreational Park"
+   ]
+  },
   "first_date": "2026-09-13",
   "first_loc": "Luagan Lalak",
   "first_locid": "L3624665",
@@ -229,16 +458,47 @@
    "Luagan Lalak",
    "Tasik Sarubing Recreational Park"
   ],
-  "lifer_no": 68
+  "lifer_no": 68,
+  "world_no": 67
  },
  {
   "common": "Pink-necked Green-Pigeon",
   "sci": "Treron vernans",
+  "slug": "pink-necked-green-pigeon",
   "code": "pinpig3",
   "order": "Columbiformes",
   "family": "Columbidae",
   "family_common": "Pigeons and Doves",
   "taxon_order": 2510.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-07-30",
+   "first_loc": "Pantai Jerudong",
+   "first_locid": "L74663341",
+   "first_sub": "S377943262",
+   "n_checklists": 24,
+   "max_count": 40,
+   "last_date": "2026-12-01",
+   "sites": [
+    "Adin Bisa",
+    "Badas",
+    "Brunei International Airport",
+    "Kampong Katimahar",
+    "Kg Kulapis-Batong Farm",
+    "Menteri Besar Recreational Park",
+    "Pantai Jerudong",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Taman Rekreasi Persiaran Damuan",
+    "Tamoi",
+    "Tanjung Batu Beach",
+    "Tasik Sarubing Recreational Park",
+    "Universiti Brunei Darussalam"
+   ]
+  },
   "first_date": "2026-07-30",
   "first_loc": "Pantai Jerudong",
   "first_locid": "L74663341",
@@ -249,7 +509,7 @@
   "sites": [
    "Adin Bisa",
    "Badas",
-   "Brunei International Airport ",
+   "Brunei International Airport",
    "Kampong Katimahar",
    "Kg Kulapis-Batong Farm",
    "Menteri Besar Recreational Park",
@@ -261,16 +521,39 @@
    "Tasik Sarubing Recreational Park",
    "Universiti Brunei Darussalam"
   ],
-  "lifer_no": 8
+  "lifer_no": 8,
+  "world_no": 8
  },
  {
   "common": "Green Imperial-Pigeon",
   "sci": "Ducula aenea",
+  "slug": "green-imperial-pigeon",
   "code": "gripig1",
   "order": "Columbiformes",
   "family": "Columbidae",
   "family_common": "Pigeons and Doves",
   "taxon_order": 2779.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-30",
+   "first_loc": "Pantai Lumut",
+   "first_locid": "L76428702",
+   "first_sub": "S388201185",
+   "n_checklists": 7,
+   "max_count": 14,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Badas",
+    "Kampong Katimahar",
+    "Kg Katimahar Agripark",
+    "Luagan Lalak",
+    "Pantai Lumut"
+   ]
+  },
   "first_date": "2026-08-30",
   "first_loc": "Pantai Lumut",
   "first_locid": "L76428702",
@@ -285,16 +568,39 @@
    "Luagan Lalak",
    "Pantai Lumut"
   ],
-  "lifer_no": 56
+  "lifer_no": 56,
+  "world_no": 56
  },
  {
   "common": "Greater Coucal",
   "sci": "Centropus sinensis",
+  "slug": "greater-coucal",
   "code": "grecou1",
   "order": "Cuculiformes",
   "family": "Cuculidae",
   "family_common": "Cuckoos",
   "taxon_order": 3150.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-01",
+   "first_loc": "Wasai Bedanu area",
+   "first_locid": "L74762750",
+   "first_sub": "S378516275",
+   "n_checklists": 5,
+   "max_count": 2,
+   "last_date": "2026-12-01",
+   "sites": [
+    "Badas",
+    "Jalan Lamaling",
+    "Kampong Katimahar",
+    "Kg Kulapis-Batong Farm",
+    "Wasai Bedanu area"
+   ]
+  },
   "first_date": "2026-08-01",
   "first_loc": "Wasai Bedanu area",
   "first_locid": "L74762750",
@@ -309,16 +615,36 @@
    "Kg Kulapis-Batong Farm",
    "Wasai Bedanu area"
   ],
-  "lifer_no": 14
+  "lifer_no": 14,
+  "world_no": 13
  },
  {
   "common": "Lesser Coucal",
   "sci": "Centropus bengalensis",
+  "slug": "lesser-coucal",
   "code": "lescou1",
   "order": "Cuculiformes",
   "family": "Cuculidae",
   "family_common": "Cuckoos",
   "taxon_order": 3169.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-01",
+   "first_loc": "Wasan Rice field area",
+   "first_locid": "L23878592",
+   "first_sub": "S378537609",
+   "n_checklists": 4,
+   "max_count": 2,
+   "last_date": "2026-09-04",
+   "sites": [
+    "Kg Kulapis-Batong Farm",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-01",
   "first_loc": "Wasan Rice field area",
   "first_locid": "L23878592",
@@ -330,16 +656,37 @@
    "Kg Kulapis-Batong Farm",
    "Wasan Rice field area"
   ],
-  "lifer_no": 18
+  "lifer_no": 18,
+  "world_no": 17
  },
  {
   "common": "Raffles's Malkoha",
   "sci": "Rhinortha chlorophaea",
+  "slug": "raffless-malkoha",
   "code": "rafmal1",
   "order": "Cuculiformes",
   "family": "Cuculidae",
   "family_common": "Cuckoos",
   "taxon_order": 3190.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-23",
+   "first_loc": "Bukit Song",
+   "first_locid": "L76062516",
+   "first_sub": "S385960548",
+   "n_checklists": 3,
+   "max_count": 2,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Bukit Song",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Kg Katimahar Agripark"
+   ]
+  },
   "first_date": "2026-08-23",
   "first_loc": "Bukit Song",
   "first_locid": "L76062516",
@@ -349,19 +696,74 @@
   "last_date": "2026-12-05",
   "sites": [
    "Bukit Song",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Kg Katimahar Agripark"
   ],
-  "lifer_no": 47
+  "lifer_no": 47,
+  "world_no": 47
+ },
+ {
+  "common": "Asian Koel",
+  "sci": "Eudynamys scolopaceus",
+  "slug": "asian-koel",
+  "code": "asikoe2",
+  "order": "Cuculiformes",
+  "family": "Cuculidae",
+  "family_common": "Cuckoos",
+  "taxon_order": 3298.0,
+  "countries": [
+   "Malaysia"
+  ],
+  "abroad": [
+   "Malaysia (Sarawak)"
+  ],
+  "bn": false,
+  "world": {
+   "first_date": "2026-09-25",
+   "first_loc": "Kuching Riverfront",
+   "first_locid": "L3008102",
+   "first_sub": "S395952185",
+   "n_checklists": 1,
+   "max_count": 1,
+   "last_date": "2026-09-25",
+   "sites": [
+    "Kuching Riverfront"
+   ]
+  },
+  "lifer_no": null,
+  "world_no": 79
  },
  {
   "common": "Plaintive Cuckoo",
   "sci": "Cacomantis merulinus",
+  "slug": "plaintive-cuckoo",
   "code": "placuc1",
   "order": "Cuculiformes",
   "family": "Cuculidae",
   "family_common": "Cuckoos",
   "taxon_order": 3394.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-10-04",
+   "first_loc": "Badas",
+   "first_locid": "L78101505",
+   "first_sub": "S398867872",
+   "n_checklists": 10,
+   "max_count": 5,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Adin Bisa",
+    "Badas",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Kg Katimahar Agripark",
+    "Tasik Sarubing Recreational Park",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-10-04",
   "first_loc": "Badas",
   "first_locid": "L78101505",
@@ -372,21 +774,47 @@
   "sites": [
    "Adin Bisa",
    "Badas",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Kg Katimahar Agripark",
    "Tasik Sarubing Recreational Park",
    "Wasan Rice field area"
   ],
-  "lifer_no": 69
+  "lifer_no": 69,
+  "world_no": 84
  },
  {
   "common": "Plume-toed Swiftlet",
   "sci": "Collocalia affinis",
+  "slug": "plume-toed-swiftlet",
   "code": "pltswi1",
   "order": "Apodiformes",
   "family": "Apodidae",
   "family_common": "Swifts",
   "taxon_order": 3973.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-01",
+   "first_loc": "Wasan Rice field area",
+   "first_locid": "L23878592",
+   "first_sub": "S378537609",
+   "n_checklists": 11,
+   "max_count": 80,
+   "last_date": "2026-10-23",
+   "sites": [
+    "Bukit Sipatir Hiking Trail",
+    "Kampong Katimahar",
+    "Menteri Besar Recreational Park",
+    "Meragang Beach",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Tamoi",
+    "Tanjung Batu Beach",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-01",
   "first_loc": "Wasan Rice field area",
   "first_locid": "L23878592",
@@ -404,16 +832,36 @@
    "Tanjung Batu Beach",
    "Wasan Rice field area"
   ],
-  "lifer_no": 19
+  "lifer_no": 19,
+  "world_no": 18
  },
  {
   "common": "Grey-rumped Treeswift",
   "sci": "Hemiprocne longipennis",
+  "slug": "grey-rumped-treeswift",
   "code": "gyrtre1",
   "order": "Apodiformes",
   "family": "Hemiprocnidae",
   "family_common": "Treeswifts",
   "taxon_order": 4238.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-07",
+   "first_loc": "Bukit Sipatir Hiking Trail",
+   "first_locid": "L75157561",
+   "first_sub": "S380749037",
+   "n_checklists": 2,
+   "max_count": 5,
+   "last_date": "2026-10-23",
+   "sites": [
+    "Bukit Sipatir Hiking Trail",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah"
+   ]
+  },
   "first_date": "2026-08-07",
   "first_loc": "Bukit Sipatir Hiking Trail",
   "first_locid": "L75157561",
@@ -425,16 +873,45 @@
    "Bukit Sipatir Hiking Trail",
    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah"
   ],
-  "lifer_no": 36
+  "lifer_no": 36,
+  "world_no": 33
  },
  {
   "common": "White-breasted Waterhen",
   "sci": "Amaurornis phoenicurus",
+  "slug": "white-breasted-waterhen",
   "code": "whbwat1",
   "order": "Gruiformes",
   "family": "Rallidae",
   "family_common": "Rails, Gallinules, and Coots",
   "taxon_order": 5590.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-01",
+   "first_loc": "Kg Katimahar Agripark",
+   "first_locid": "L73999558",
+   "first_sub": "S378610591",
+   "n_checklists": 26,
+   "max_count": 50,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Adin Bisa",
+    "Badas",
+    "Eco Ponies Garden",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Luagan Lalak",
+    "Tamoi",
+    "Tasik Sarubing Recreational Park",
+    "Wasai Bedanu area",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-01",
   "first_loc": "Kg Katimahar Agripark",
   "first_locid": "L73999558",
@@ -446,7 +923,7 @@
    "Adin Bisa",
    "Badas",
    "Eco Ponies Garden",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Kg Katimahar Agripark",
    "Kg Kulapis-Batong Farm",
    "Luagan Lalak",
@@ -455,16 +932,37 @@
    "Wasai Bedanu area",
    "Wasan Rice field area"
   ],
-  "lifer_no": 15
+  "lifer_no": 15,
+  "world_no": 14
  },
  {
   "common": "Black-winged Stilt",
   "sci": "Himantopus himantopus",
+  "slug": "black-winged-stilt",
   "code": "bkwsti",
   "order": "Charadriiformes",
   "family": "Recurvirostridae",
   "family_common": "Stilts and Avocets",
   "taxon_order": 5801.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-22",
+   "first_loc": "Luagan Lalak",
+   "first_locid": "L3624665",
+   "first_sub": "S385593794",
+   "n_checklists": 6,
+   "max_count": 80,
+   "last_date": "2026-12-04",
+   "sites": [
+    "Kg Kulapis-Batong Farm",
+    "Luagan Lalak",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-22",
   "first_loc": "Luagan Lalak",
   "first_locid": "L3624665",
@@ -477,16 +975,36 @@
    "Luagan Lalak",
    "Wasan Rice field area"
   ],
-  "lifer_no": 42
+  "lifer_no": 42,
+  "world_no": 42
  },
  {
   "common": "Little Ringed Plover",
   "sci": "Thinornis dubius",
+  "slug": "little-ringed-plover",
   "code": "lirplo",
   "order": "Charadriiformes",
   "family": "Charadriidae",
   "family_common": "Plovers and Lapwings",
   "taxon_order": 5887.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-10-24",
+   "first_loc": "Wasan Rice field area",
+   "first_locid": "L23878592",
+   "first_sub": "S404854791",
+   "n_checklists": 2,
+   "max_count": 2,
+   "last_date": "2026-12-01",
+   "sites": [
+    "Kg Kulapis-Batong Farm",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-10-24",
   "first_loc": "Wasan Rice field area",
   "first_locid": "L23878592",
@@ -498,16 +1016,44 @@
    "Kg Kulapis-Batong Farm",
    "Wasan Rice field area"
   ],
-  "lifer_no": 90
+  "lifer_no": 90,
+  "world_no": 91
  },
  {
   "common": "Common Sandpiper",
   "sci": "Actitis hypoleucos",
+  "slug": "common-sandpiper",
   "code": "comsan",
   "order": "Charadriiformes",
   "family": "Scolopacidae",
   "family_common": "Sandpipers and Allies",
   "taxon_order": 6166.0,
+  "countries": [
+   "Brunei",
+   "Malaysia"
+  ],
+  "abroad": [
+   "Malaysia (Sarawak)"
+  ],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-27",
+   "first_loc": "Kampong Katimahar",
+   "first_locid": "L75520130",
+   "first_sub": "S387231353",
+   "n_checklists": 8,
+   "max_count": 15,
+   "last_date": "2026-12-01",
+   "sites": [
+    "Kampong Katimahar",
+    "Kg Kulapis-Batong Farm",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Taman Rekreasi Persiaran Damuan",
+    "Tamoi",
+    "Teluk Labuan Gadung MY-Sarawak (1.7085,110.3063)",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-27",
   "first_loc": "Kampong Katimahar",
   "first_locid": "L75520130",
@@ -523,16 +1069,35 @@
    "Tamoi",
    "Wasan Rice field area"
   ],
-  "lifer_no": 51
+  "lifer_no": 51,
+  "world_no": 51
  },
  {
   "common": "Marsh Sandpiper",
   "sci": "Tringa stagnatilis",
+  "slug": "marsh-sandpiper",
   "code": "marsan",
   "order": "Charadriiformes",
   "family": "Scolopacidae",
   "family_common": "Sandpipers and Allies",
   "taxon_order": 6177.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-12-02",
+   "first_loc": "Wasan Rice Fields",
+   "first_locid": "L21355114",
+   "first_sub": "S414486596",
+   "n_checklists": 1,
+   "max_count": 1,
+   "last_date": "2026-12-02",
+   "sites": [
+    "Wasan Rice Fields"
+   ]
+  },
   "first_date": "2026-12-02",
   "first_loc": "Wasan Rice Fields",
   "first_locid": "L21355114",
@@ -543,16 +1108,39 @@
   "sites": [
    "Wasan Rice Fields"
   ],
-  "lifer_no": 98
+  "lifer_no": 98,
+  "world_no": 100
  },
  {
   "common": "Wood Sandpiper",
   "sci": "Tringa glareola",
+  "slug": "wood-sandpiper",
   "code": "woosan",
   "order": "Charadriiformes",
   "family": "Scolopacidae",
   "family_common": "Sandpipers and Allies",
   "taxon_order": 6178.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-01",
+   "first_loc": "Wasan Rice field area",
+   "first_locid": "L23878592",
+   "first_sub": "S378537609",
+   "n_checklists": 17,
+   "max_count": 150,
+   "last_date": "2026-12-02",
+   "sites": [
+    "Badas",
+    "Kg Kulapis-Batong Farm",
+    "Luagan Lalak",
+    "Wasan Rice Fields",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-01",
   "first_loc": "Wasan Rice field area",
   "first_locid": "L23878592",
@@ -567,16 +1155,35 @@
    "Wasan Rice Fields",
    "Wasan Rice field area"
   ],
-  "lifer_no": 20
+  "lifer_no": 20,
+  "world_no": 19
  },
  {
   "common": "Common Redshank",
   "sci": "Tringa totanus",
+  "slug": "common-redshank",
   "code": "comred1",
   "order": "Charadriiformes",
   "family": "Scolopacidae",
   "family_common": "Sandpipers and Allies",
   "taxon_order": 6179.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-30",
+   "first_loc": "Pantai Lumut",
+   "first_locid": "L76428702",
+   "first_sub": "S388201185",
+   "n_checklists": 1,
+   "max_count": 6,
+   "last_date": "2026-08-30",
+   "sites": [
+    "Pantai Lumut"
+   ]
+  },
   "first_date": "2026-08-30",
   "first_loc": "Pantai Lumut",
   "first_locid": "L76428702",
@@ -587,16 +1194,35 @@
   "sites": [
    "Pantai Lumut"
   ],
-  "lifer_no": 57
+  "lifer_no": 57,
+  "world_no": 57
  },
  {
   "common": "Long-toed Stint",
   "sci": "Calidris subminuta",
+  "slug": "long-toed-stint",
   "code": "lotsti",
   "order": "Charadriiformes",
   "family": "Scolopacidae",
   "family_common": "Sandpipers and Allies",
   "taxon_order": 6226.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-12-01",
+   "first_loc": "Kg Kulapis-Batong Farm",
+   "first_locid": "L75782493",
+   "first_sub": "S414351025",
+   "n_checklists": 1,
+   "max_count": 1,
+   "last_date": "2026-12-01",
+   "sites": [
+    "Kg Kulapis-Batong Farm"
+   ]
+  },
   "first_date": "2026-12-01",
   "first_loc": "Kg Kulapis-Batong Farm",
   "first_locid": "L75782493",
@@ -607,16 +1233,42 @@
   "sites": [
    "Kg Kulapis-Batong Farm"
   ],
-  "lifer_no": 95
+  "lifer_no": 95,
+  "world_no": 97
  },
  {
   "common": "Little Tern",
   "sci": "Sternula albifrons",
+  "slug": "little-tern",
   "code": "litter1",
   "order": "Charadriiformes",
   "family": "Laridae",
   "family_common": "Gulls, Terns, and Skimmers",
   "taxon_order": 6732.0,
+  "countries": [
+   "Brunei",
+   "Malaysia"
+  ],
+  "abroad": [
+   "Malaysia (Sarawak)"
+  ],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-06",
+   "first_loc": "Universiti Brunei Darussalam",
+   "first_locid": "L75102008",
+   "first_sub": "S380428302",
+   "n_checklists": 5,
+   "max_count": 20,
+   "last_date": "2026-09-26",
+   "sites": [
+    "Brunei Bay",
+    "Tanjung Batu Beach",
+    "Teluk Labuan Gadung MY-Sarawak (1.7085,110.3063)",
+    "Universiti Brunei Darussalam",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-06",
   "first_loc": "Universiti Brunei Darussalam",
   "first_locid": "L75102008",
@@ -630,16 +1282,35 @@
    "Universiti Brunei Darussalam",
    "Wasan Rice field area"
   ],
-  "lifer_no": 35
+  "lifer_no": 35,
+  "world_no": 32
  },
  {
   "common": "Whiskered Tern",
   "sci": "Chlidonias hybrida",
+  "slug": "whiskered-tern",
   "code": "whiter2",
   "order": "Charadriiformes",
   "family": "Laridae",
   "family_common": "Gulls, Terns, and Skimmers",
   "taxon_order": 6770.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-10-24",
+   "first_loc": "Wasan Rice field area",
+   "first_locid": "L23878592",
+   "first_sub": "S404854791",
+   "n_checklists": 2,
+   "max_count": 40,
+   "last_date": "2026-11-20",
+   "sites": [
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-10-24",
   "first_loc": "Wasan Rice field area",
   "first_locid": "L23878592",
@@ -650,16 +1321,37 @@
   "sites": [
    "Wasan Rice field area"
   ],
-  "lifer_no": 91
+  "lifer_no": 91,
+  "world_no": 92
  },
  {
   "common": "Lesser Adjutant",
   "sci": "Leptoptilos javanicus",
+  "slug": "lesser-adjutant",
   "code": "lesadj1",
   "order": "Ciconiiformes",
   "family": "Ciconiidae",
   "family_common": "Storks",
   "taxon_order": 7357.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-06-16",
+   "first_loc": "Junjongan Rice Field",
+   "first_locid": "L70277310",
+   "first_sub": "S358053257",
+   "n_checklists": 4,
+   "max_count": 2,
+   "last_date": "2026-12-02",
+   "sites": [
+    "Junjongan Rice Field",
+    "Kg Kulapis-Batong Farm",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-06-16",
   "first_loc": "Junjongan Rice Field",
   "first_locid": "L70277310",
@@ -672,18 +1364,39 @@
    "Kg Kulapis-Batong Farm",
    "Wasan Rice field area"
   ],
-  "lifer_no": 2
+  "lifer_no": 2,
+  "world_no": 2
  },
  {
   "common": "Oriental Darter",
   "sci": "Anhinga melanogaster",
+  "slug": "oriental-darter",
   "code": "darter2",
   "order": "Suliformes",
   "family": "Anhingidae",
   "family_common": "Anhingas",
   "taxon_order": 7429.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-31",
+   "first_loc": "Muara–Tutong Highway, Serasa BN-Brunei And Muara (5.0351,115.0519)",
+   "first_locid": "L76485743",
+   "first_sub": "S388550156",
+   "n_checklists": 3,
+   "max_count": 1,
+   "last_date": "2026-11-10",
+   "sites": [
+    "Kg Katimahar Agripark",
+    "Muara Highway",
+    "Muara–Tutong Highway, Serasa BN-Brunei And Muara (5.0351,115.0519)"
+   ]
+  },
   "first_date": "2026-08-31",
-  "first_loc": "Muara\u2013Tutong Highway, Serasa BN-Brunei And Muara (5.0351,115.0519)",
+  "first_loc": "Muara–Tutong Highway, Serasa BN-Brunei And Muara (5.0351,115.0519)",
   "first_locid": "L76485743",
   "first_sub": "S388550156",
   "n_checklists": 3,
@@ -692,18 +1405,38 @@
   "sites": [
    "Kg Katimahar Agripark",
    "Muara Highway",
-   "Muara\u2013Tutong Highway, Serasa BN-Brunei And Muara (5.0351,115.0519)"
+   "Muara–Tutong Highway, Serasa BN-Brunei And Muara (5.0351,115.0519)"
   ],
-  "lifer_no": 58
+  "lifer_no": 58,
+  "world_no": 58
  },
  {
   "common": "Cinnamon Bittern",
   "sci": "Botaurus cinnamomeus",
+  "slug": "cinnamon-bittern",
   "code": "cinbit1",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
   "family_common": "Herons, Egrets, and Bitterns",
   "taxon_order": 7636.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-13",
+   "first_loc": "Wasan Rice field area",
+   "first_locid": "L23878592",
+   "first_sub": "S392422076",
+   "n_checklists": 3,
+   "max_count": 2,
+   "last_date": "2026-12-01",
+   "sites": [
+    "Kg Kulapis-Batong Farm",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-09-13",
   "first_loc": "Wasan Rice field area",
   "first_locid": "L23878592",
@@ -715,16 +1448,36 @@
    "Kg Kulapis-Batong Farm",
    "Wasan Rice field area"
   ],
-  "lifer_no": 72
+  "lifer_no": 72,
+  "world_no": 70
  },
  {
   "common": "Yellow Bittern",
   "sci": "Botaurus sinensis",
+  "slug": "yellow-bittern",
   "code": "yelbit",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
   "family_common": "Herons, Egrets, and Bitterns",
   "taxon_order": 7644.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-12-02",
+   "first_loc": "Kg Kulapis-Batong Farm",
+   "first_locid": "L75782493",
+   "first_sub": "S414470460",
+   "n_checklists": 2,
+   "max_count": 1,
+   "last_date": "2026-12-02",
+   "sites": [
+    "Kg Kulapis-Batong Farm",
+    "Wasan Rice Fields"
+   ]
+  },
   "first_date": "2026-12-02",
   "first_loc": "Kg Kulapis-Batong Farm",
   "first_locid": "L75782493",
@@ -736,16 +1489,38 @@
    "Kg Kulapis-Batong Farm",
    "Wasan Rice Fields"
   ],
-  "lifer_no": 97
+  "lifer_no": 97,
+  "world_no": 99
  },
  {
   "common": "Black-crowned Night Heron",
   "sci": "Nycticorax nycticorax",
+  "slug": "black-crowned-night-heron",
   "code": "bcnher",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
   "family_common": "Herons, Egrets, and Bitterns",
   "taxon_order": 7658.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-04",
+   "first_loc": "Kg Kulapis-Batong Farm",
+   "first_locid": "L75782493",
+   "first_sub": "S389574812",
+   "n_checklists": 4,
+   "max_count": 4,
+   "last_date": "2026-11-20",
+   "sites": [
+    "Eco Ponies Garden",
+    "Kg Kulapis-Batong Farm",
+    "Tamoi",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-09-04",
   "first_loc": "Kg Kulapis-Batong Farm",
   "first_locid": "L75782493",
@@ -759,16 +1534,36 @@
    "Tamoi",
    "Wasan Rice field area"
   ],
-  "lifer_no": 61
+  "lifer_no": 61,
+  "world_no": 61
  },
  {
   "common": "Pacific Reef-Heron",
   "sci": "Egretta sacra",
+  "slug": "pacific-reef-heron",
   "code": "pacreh1",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
   "family_common": "Herons, Egrets, and Bitterns",
   "taxon_order": 7699.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-03",
+   "first_loc": "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+   "first_locid": "L76605601",
+   "first_sub": "S389303438",
+   "n_checklists": 2,
+   "max_count": 2,
+   "last_date": "2026-09-04",
+   "sites": [
+    "Kg Kulapis-Batong Farm",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah"
+   ]
+  },
   "first_date": "2026-09-03",
   "first_loc": "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
   "first_locid": "L76605601",
@@ -780,16 +1575,40 @@
    "Kg Kulapis-Batong Farm",
    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah"
   ],
-  "lifer_no": 59
+  "lifer_no": 59,
+  "world_no": 59
  },
  {
   "common": "Little Egret",
   "sci": "Egretta garzetta",
+  "slug": "little-egret",
   "code": "litegr",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
   "family_common": "Herons, Egrets, and Bitterns",
   "taxon_order": 7708.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-22",
+   "first_loc": "Luagan Lalak",
+   "first_locid": "L3624665",
+   "first_sub": "S385593794",
+   "n_checklists": 13,
+   "max_count": 20,
+   "last_date": "2026-12-01",
+   "sites": [
+    "Jalan Komersial Kiulap, Bandar Seri Begawan BN-Brunei And Muara (4.9043,114.9281)",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Kg Kulapis-Batong Farm",
+    "Luagan Lalak",
+    "Tamoi",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-22",
   "first_loc": "Luagan Lalak",
   "first_locid": "L3624665",
@@ -799,22 +1618,42 @@
   "last_date": "2026-12-01",
   "sites": [
    "Jalan Komersial Kiulap, Bandar Seri Begawan BN-Brunei And Muara (4.9043,114.9281)",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Kg Kulapis-Batong Farm",
    "Luagan Lalak",
    "Tamoi",
    "Wasan Rice field area"
   ],
-  "lifer_no": 21
+  "lifer_no": 21,
+  "world_no": 40
  },
  {
   "common": "Little Heron",
   "sci": "Butorides atricapilla",
+  "slug": "little-heron",
   "code": "strher1",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
   "family_common": "Herons, Egrets, and Bitterns",
   "taxon_order": 7731.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-10-28",
+   "first_loc": "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+   "first_locid": "L76605601",
+   "first_sub": "S406005228",
+   "n_checklists": 2,
+   "max_count": 2,
+   "last_date": "2026-11-27",
+   "sites": [
+    "Jalan Komersial Kiulap, Bandar Seri Begawan BN-Brunei And Muara (4.9043,114.9281)",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah"
+   ]
+  },
   "first_date": "2026-10-28",
   "first_loc": "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
   "first_locid": "L76605601",
@@ -826,16 +1665,37 @@
    "Jalan Komersial Kiulap, Bandar Seri Begawan BN-Brunei And Muara (4.9043,114.9281)",
    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah"
   ],
-  "lifer_no": 92
+  "lifer_no": 92,
+  "world_no": 93
  },
  {
   "common": "Eastern Cattle-Egret",
   "sci": "Ardea coromanda",
+  "slug": "eastern-cattle-egret",
   "code": "categr2",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
   "family_common": "Herons, Egrets, and Bitterns",
   "taxon_order": 7784.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-10-03",
+   "first_loc": "Kg Kulapis-Batong Farm",
+   "first_locid": "L75782493",
+   "first_sub": "S398546307",
+   "n_checklists": 8,
+   "max_count": 30,
+   "last_date": "2026-12-04",
+   "sites": [
+    "Badas",
+    "Kg Kulapis-Batong Farm",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-10-03",
   "first_loc": "Kg Kulapis-Batong Farm",
   "first_locid": "L75782493",
@@ -848,16 +1708,37 @@
    "Kg Kulapis-Batong Farm",
    "Wasan Rice field area"
   ],
-  "lifer_no": 80
+  "lifer_no": 80,
+  "world_no": 80
  },
  {
   "common": "Great White Egret",
   "sci": "Ardea alba",
+  "slug": "great-white-egret",
   "code": "greegr",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
   "family_common": "Herons, Egrets, and Bitterns",
   "taxon_order": 7787.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-29",
+   "first_loc": "Kg Kulapis-Batong Farm",
+   "first_locid": "L75782493",
+   "first_sub": "S387769605",
+   "n_checklists": 6,
+   "max_count": 3,
+   "last_date": "2026-12-02",
+   "sites": [
+    "Kg Kulapis-Batong Farm",
+    "Luagan Lalak",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-29",
   "first_loc": "Kg Kulapis-Batong Farm",
   "first_locid": "L75782493",
@@ -870,16 +1751,45 @@
    "Luagan Lalak",
    "Wasan Rice field area"
   ],
-  "lifer_no": 52
+  "lifer_no": 52,
+  "world_no": 52
  },
  {
   "common": "Medium Egret",
   "sci": "Ardea intermedia",
+  "slug": "medium-egret",
   "code": "integr1",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
   "family_common": "Herons, Egrets, and Bitterns",
   "taxon_order": 7795.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-06-16",
+   "first_loc": "Junjongan Rice Field",
+   "first_locid": "L70277310",
+   "first_sub": "S358053257",
+   "n_checklists": 27,
+   "max_count": 150,
+   "last_date": "2026-12-02",
+   "sites": [
+    "Brunei International Airport",
+    "Jalan Komersial Kiulap, Bandar Seri Begawan BN-Brunei And Muara (4.9043,114.9281)",
+    "Junjongan Rice Field",
+    "Kampong Katimahar",
+    "Kg Kulapis-Batong Farm",
+    "Luagan Lalak",
+    "Menteri Besar Recreational Park",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Taman Rekreasi Persiaran Damuan",
+    "Tasik Sarubing Recreational Park",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-06-16",
   "first_loc": "Junjongan Rice Field",
   "first_locid": "L70277310",
@@ -888,7 +1798,7 @@
   "max_count": 150,
   "last_date": "2026-12-02",
   "sites": [
-   "Brunei International Airport ",
+   "Brunei International Airport",
    "Jalan Komersial Kiulap, Bandar Seri Begawan BN-Brunei And Muara (4.9043,114.9281)",
    "Junjongan Rice Field",
    "Kampong Katimahar",
@@ -900,16 +1810,40 @@
    "Tasik Sarubing Recreational Park",
    "Wasan Rice field area"
   ],
-  "lifer_no": 3
+  "lifer_no": 3,
+  "world_no": 3
  },
  {
   "common": "Purple Heron",
   "sci": "Ardea purpurea",
+  "slug": "purple-heron",
   "code": "purher1",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
   "family_common": "Herons, Egrets, and Bitterns",
   "taxon_order": 7824.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-22",
+   "first_loc": "Luagan Lalak",
+   "first_locid": "L3624665",
+   "first_sub": "S385593794",
+   "n_checklists": 8,
+   "max_count": 4,
+   "last_date": "2026-12-03",
+   "sites": [
+    "Badas",
+    "Junjongan Rice Field",
+    "Kampong Katimahar",
+    "Kg Kulapis-Batong Farm",
+    "Luagan Lalak",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-22",
   "first_loc": "Luagan Lalak",
   "first_locid": "L3624665",
@@ -925,16 +1859,35 @@
    "Luagan Lalak",
    "Wasan Rice field area"
   ],
-  "lifer_no": 43
+  "lifer_no": 43,
+  "world_no": 43
  },
  {
   "common": "Osprey",
   "sci": "Pandion haliaetus",
+  "slug": "osprey",
   "code": "osprey",
   "order": "Accipitriformes",
   "family": "Pandionidae",
   "family_common": "Osprey",
   "taxon_order": 7890.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-11-23",
+   "first_loc": "Jalan E-Kerajaan, Bandar Seri Begawan BN-Brunei And Muara",
+   "first_locid": "L79942936",
+   "first_sub": "S412528230",
+   "n_checklists": 1,
+   "max_count": 1,
+   "last_date": "2026-11-23",
+   "sites": [
+    "Jalan E-Kerajaan, Bandar Seri Begawan BN-Brunei And Muara"
+   ]
+  },
   "first_date": "2026-11-23",
   "first_loc": "Jalan E-Kerajaan, Bandar Seri Begawan BN-Brunei And Muara",
   "first_locid": "L79942936",
@@ -945,16 +1898,36 @@
   "sites": [
    "Jalan E-Kerajaan, Bandar Seri Begawan BN-Brunei And Muara"
   ],
-  "lifer_no": 93
+  "lifer_no": 93,
+  "world_no": 95
  },
  {
   "common": "Black-winged Kite",
   "sci": "Elanus caeruleus",
+  "slug": "black-winged-kite",
   "code": "bkskit1",
   "order": "Accipitriformes",
   "family": "Accipitridae",
   "family_common": "Hawks, Eagles, and Kites",
   "taxon_order": 7904.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-10-03",
+   "first_loc": "Kg Kulapis-Batong Farm",
+   "first_locid": "L75782493",
+   "first_sub": "S398546307",
+   "n_checklists": 3,
+   "max_count": 1,
+   "last_date": "2026-10-24",
+   "sites": [
+    "Kg Kulapis-Batong Farm",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-10-03",
   "first_loc": "Kg Kulapis-Batong Farm",
   "first_locid": "L75782493",
@@ -966,16 +1939,35 @@
    "Kg Kulapis-Batong Farm",
    "Wasan Rice field area"
   ],
-  "lifer_no": 81
+  "lifer_no": 81,
+  "world_no": 81
  },
  {
   "common": "Crested Serpent-Eagle",
   "sci": "Spilornis cheela",
+  "slug": "crested-serpent-eagle",
   "code": "crseag1",
   "order": "Accipitriformes",
   "family": "Accipitridae",
   "family_common": "Hawks, Eagles, and Kites",
   "taxon_order": 8019.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-22",
+   "first_loc": "Pasar Malam Gadong",
+   "first_locid": "L77543704",
+   "first_sub": "S395154075",
+   "n_checklists": 1,
+   "max_count": 1,
+   "last_date": "2026-09-22",
+   "sites": [
+    "Pasar Malam Gadong"
+   ]
+  },
   "first_date": "2026-09-22",
   "first_loc": "Pasar Malam Gadong",
   "first_locid": "L77543704",
@@ -986,16 +1978,35 @@
   "sites": [
    "Pasar Malam Gadong"
   ],
-  "lifer_no": 79
+  "lifer_no": 79,
+  "world_no": 77
  },
  {
   "common": "Wallace's Hawk-Eagle",
   "sci": "Nisaetus nanus",
+  "slug": "wallaces-hawk-eagle",
   "code": "walhae1",
   "order": "Accipitriformes",
   "family": "Accipitridae",
   "family_common": "Hawks, Eagles, and Kites",
   "taxon_order": 8059.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-12-03",
+   "first_loc": "Tasek Lama Recreational Park",
+   "first_locid": "L51401945",
+   "first_sub": "S414679289",
+   "n_checklists": 1,
+   "max_count": 1,
+   "last_date": "2026-12-03",
+   "sites": [
+    "Tasek Lama Recreational Park"
+   ]
+  },
   "first_date": "2026-12-03",
   "first_loc": "Tasek Lama Recreational Park",
   "first_locid": "L51401945",
@@ -1006,16 +2017,39 @@
   "sites": [
    "Tasek Lama Recreational Park"
   ],
-  "lifer_no": 99
+  "lifer_no": 99,
+  "world_no": 101
  },
  {
   "common": "Changeable Hawk-Eagle",
   "sci": "Nisaetus cirrhatus",
+  "slug": "changeable-hawk-eagle",
   "code": "y00839",
   "order": "Accipitriformes",
   "family": "Accipitridae",
   "family_common": "Hawks, Eagles, and Kites",
   "taxon_order": 8071.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-07-20",
+   "first_loc": "Kg Katimahar Agripark",
+   "first_locid": "L73999558",
+   "first_sub": "S374278654",
+   "n_checklists": 8,
+   "max_count": 3,
+   "last_date": "2026-11-20",
+   "sites": [
+    "Badas",
+    "Jalan Panchor Murai Kulapis 625, Kampong Batong BN-Brunei And Muara 4.81239, 114.81484",
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Wasai Bedanu area"
+   ]
+  },
   "first_date": "2026-07-20",
   "first_loc": "Kg Katimahar Agripark",
   "first_locid": "L73999558",
@@ -1030,16 +2064,45 @@
    "Kg Kulapis-Batong Farm",
    "Wasai Bedanu area"
   ],
-  "lifer_no": 5
+  "lifer_no": 5,
+  "world_no": 5
  },
  {
   "common": "Brahminy Kite",
   "sci": "Haliastur indus",
+  "slug": "brahminy-kite",
   "code": "brakit1",
   "order": "Accipitriformes",
   "family": "Accipitridae",
   "family_common": "Hawks, Eagles, and Kites",
   "taxon_order": 8419.0,
+  "countries": [
+   "Brunei",
+   "Malaysia"
+  ],
+  "abroad": [
+   "Malaysia (Sarawak)"
+  ],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-06",
+   "first_loc": "Meragang Beach",
+   "first_locid": "L75100114",
+   "first_sub": "S380419772",
+   "n_checklists": 8,
+   "max_count": 2,
+   "last_date": "2026-11-24",
+   "sites": [
+    "BE1718, Bandar Seri Begawan BN-Brunei And Muara",
+    "Jalan Menteri Besar, Bandar Seri Begawan BN-Brunei And Muara (4.9202,114.9437)",
+    "Jalan Residency, Kota Batu BN-Brunei And Muara 4.88094, 114.95056",
+    "Kg Kulapis-Batong Farm",
+    "Meragang Beach",
+    "Pantai Lumut",
+    "Teluk Labuan Gadung MY-Sarawak (1.7085,110.3063)",
+    "Universiti Brunei Darussalam"
+   ]
+  },
   "first_date": "2026-08-06",
   "first_loc": "Meragang Beach",
   "first_locid": "L75100114",
@@ -1056,16 +2119,35 @@
    "Pantai Lumut",
    "Universiti Brunei Darussalam"
   ],
-  "lifer_no": 33
+  "lifer_no": 33,
+  "world_no": 30
  },
  {
   "common": "Buffy Fish-Owl",
   "sci": "Ketupa ketupu",
+  "slug": "buffy-fish-owl",
   "code": "bufowl2",
   "order": "Strigiformes",
   "family": "Strigidae",
   "family_common": "Owls",
   "taxon_order": 9034.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-12-02",
+   "first_loc": "Universiti Brunei Darussalam",
+   "first_locid": "L75102008",
+   "first_sub": "S414526249",
+   "n_checklists": 1,
+   "max_count": 2,
+   "last_date": "2026-12-02",
+   "sites": [
+    "Universiti Brunei Darussalam"
+   ]
+  },
   "first_date": "2026-12-02",
   "first_loc": "Universiti Brunei Darussalam",
   "first_locid": "L75102008",
@@ -1076,16 +2158,35 @@
   "sites": [
    "Universiti Brunei Darussalam"
   ],
-  "lifer_no": 96
+  "lifer_no": 96,
+  "world_no": 98
  },
  {
   "common": "Rhinoceros Hornbill",
   "sci": "Buceros rhinoceros",
+  "slug": "rhinoceros-hornbill",
   "code": "rhihor1",
   "order": "Bucerotiformes",
   "family": "Bucerotidae",
   "family_common": "Hornbills",
   "taxon_order": 9782.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-10-31",
+   "first_loc": "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250",
+   "first_locid": "L76748056",
+   "first_sub": "S406835661",
+   "n_checklists": 1,
+   "max_count": 2,
+   "last_date": "2026-10-31",
+   "sites": [
+    "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250"
+   ]
+  },
   "first_date": "2026-10-31",
   "first_loc": "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250",
   "first_locid": "L76748056",
@@ -1096,16 +2197,43 @@
   "sites": [
    "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250"
   ],
-  "lifer_no": 64
+  "lifer_no": 64,
+  "world_no": 94
  },
  {
   "common": "Black Hornbill",
   "sci": "Anthracoceros malayanus",
+  "slug": "black-hornbill",
   "code": "blahor1",
   "order": "Bucerotiformes",
   "family": "Bucerotidae",
   "family_common": "Hornbills",
   "taxon_order": 9796.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-23",
+   "first_loc": "Kg Katimahar Agripark",
+   "first_locid": "L73999558",
+   "first_sub": "S386056352",
+   "n_checklists": 14,
+   "max_count": 3,
+   "last_date": "2026-11-20",
+   "sites": [
+    "Badas",
+    "Bukit Patoi",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Jalan Panchor Murai Kulapis 625, Kampong Batong BN-Brunei And Muara 4.81239, 114.81484",
+    "Jalan Selapon",
+    "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250",
+    "Kampong Katimahar",
+    "Kg Katimahar Agripark",
+    "Kg Kulapis"
+   ]
+  },
   "first_date": "2026-08-23",
   "first_loc": "Kg Katimahar Agripark",
   "first_locid": "L73999558",
@@ -1116,7 +2244,7 @@
   "sites": [
    "Badas",
    "Bukit Patoi",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Jalan Panchor Murai Kulapis 625, Kampong Batong BN-Brunei And Muara 4.81239, 114.81484",
    "Jalan Selapon",
    "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250",
@@ -1124,16 +2252,39 @@
    "Kg Katimahar Agripark",
    "Kg Kulapis"
   ],
-  "lifer_no": 48
+  "lifer_no": 48,
+  "world_no": 48
  },
  {
   "common": "Oriental Pied-Hornbill",
   "sci": "Anthracoceros albirostris",
+  "slug": "oriental-pied-hornbill",
   "code": "orphor1",
   "order": "Bucerotiformes",
   "family": "Bucerotidae",
   "family_common": "Hornbills",
   "taxon_order": 9799.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-01",
+   "first_loc": "Wasai Bedanu area",
+   "first_locid": "L74762750",
+   "first_sub": "S378516275",
+   "n_checklists": 7,
+   "max_count": 7,
+   "last_date": "2026-11-19",
+   "sites": [
+    "Eco Ponies Garden",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Luagan Lalak",
+    "Pantai Jerudong",
+    "Wasai Bedanu area"
+   ]
+  },
   "first_date": "2026-08-01",
   "first_loc": "Wasai Bedanu area",
   "first_locid": "L74762750",
@@ -1143,21 +2294,40 @@
   "last_date": "2026-11-19",
   "sites": [
    "Eco Ponies Garden",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Luagan Lalak",
    "Pantai Jerudong",
    "Wasai Bedanu area"
   ],
-  "lifer_no": 16
+  "lifer_no": 16,
+  "world_no": 15
  },
  {
   "common": "Wrinkled Hornbill",
   "sci": "Rhabdotorrhinus corrugatus",
+  "slug": "wrinkled-hornbill",
   "code": "wrihor1",
   "order": "Bucerotiformes",
   "family": "Bucerotidae",
   "family_common": "Hornbills",
   "taxon_order": 9821.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-22",
+   "first_loc": "Luagan Lalak",
+   "first_locid": "L3624665",
+   "first_sub": "S385593794",
+   "n_checklists": 3,
+   "max_count": 6,
+   "last_date": "2026-09-20",
+   "sites": [
+    "Luagan Lalak"
+   ]
+  },
   "first_date": "2026-08-22",
   "first_loc": "Luagan Lalak",
   "first_locid": "L3624665",
@@ -1168,16 +2338,44 @@
   "sites": [
    "Luagan Lalak"
   ],
-  "lifer_no": 44
+  "lifer_no": 44,
+  "world_no": 44
  },
  {
   "common": "Blue-throated Bee-eater",
   "sci": "Merops viridis",
+  "slug": "blue-throated-bee-eater",
   "code": "btbeat2",
   "order": "Coraciiformes",
   "family": "Meropidae",
   "family_common": "Bee-eaters",
   "taxon_order": 9886.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-29",
+   "first_loc": "Kg Kulapis-Batong Farm",
+   "first_locid": "L75782493",
+   "first_sub": "S387769605",
+   "n_checklists": 12,
+   "max_count": 12,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Adin Bisa",
+    "Badas",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250",
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Menteri Besar Recreational Park",
+    "Tasek Lama Recreational Park",
+    "Tasik Sarubing Recreational Park",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-29",
   "first_loc": "Kg Kulapis-Batong Farm",
   "first_locid": "L75782493",
@@ -1188,7 +2386,7 @@
   "sites": [
    "Adin Bisa",
    "Badas",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250",
    "Kg Katimahar Agripark",
    "Kg Kulapis-Batong Farm",
@@ -1197,16 +2395,39 @@
    "Tasik Sarubing Recreational Park",
    "Wasan Rice field area"
   ],
-  "lifer_no": 53
+  "lifer_no": 53,
+  "world_no": 53
  },
  {
   "common": "Stork-billed Kingfisher",
   "sci": "Pelargopsis capensis",
+  "slug": "stork-billed-kingfisher",
   "code": "stbkin1",
   "order": "Coraciiformes",
   "family": "Alcedinidae",
   "family_common": "Kingfishers",
   "taxon_order": 10113.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-13",
+   "first_loc": "Luagan Lalak",
+   "first_locid": "L3624665",
+   "first_sub": "S392318994",
+   "n_checklists": 5,
+   "max_count": 2,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Jalan Komersial Kiulap, Bandar Seri Begawan BN-Brunei And Muara (4.9043,114.9281)",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Kg Katimahar Agripark",
+    "Luagan Lalak",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah"
+   ]
+  },
   "first_date": "2026-09-13",
   "first_loc": "Luagan Lalak",
   "first_locid": "L3624665",
@@ -1216,21 +2437,52 @@
   "last_date": "2026-12-05",
   "sites": [
    "Jalan Komersial Kiulap, Bandar Seri Begawan BN-Brunei And Muara (4.9043,114.9281)",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Kg Katimahar Agripark",
    "Luagan Lalak",
    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah"
   ],
-  "lifer_no": 70
+  "lifer_no": 70,
+  "world_no": 68
  },
  {
   "common": "Collared Kingfisher",
   "sci": "Todiramphus chloris",
+  "slug": "collared-kingfisher",
   "code": "colkin1",
   "order": "Coraciiformes",
   "family": "Alcedinidae",
   "family_common": "Kingfishers",
   "taxon_order": 10257.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-06",
+   "first_loc": "Meragang Beach",
+   "first_locid": "L75100114",
+   "first_sub": "S380419772",
+   "n_checklists": 17,
+   "max_count": 8,
+   "last_date": "2026-11-19",
+   "sites": [
+    "Kg Kulapis-Batong Farm",
+    "Luagan Lalak",
+    "Menteri Besar Recreational Park",
+    "Meragang Beach",
+    "Pantai Jerudong",
+    "Pantai Lumut",
+    "Serasa Beach",
+    "TH1149, Rambai BN-Bandar Tutong 4.63568, 114.65493",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Taman Rekreasi Persiaran Damuan",
+    "Tamoi",
+    "Tanjung Batu Beach",
+    "Universiti Brunei Darussalam"
+   ]
+  },
   "first_date": "2026-08-06",
   "first_loc": "Meragang Beach",
   "first_locid": "L75100114",
@@ -1253,16 +2505,39 @@
    "Tanjung Batu Beach",
    "Universiti Brunei Darussalam"
   ],
-  "lifer_no": 34
+  "lifer_no": 34,
+  "world_no": 31
  },
  {
   "common": "Oriental Dollarbird",
   "sci": "Eurystomus orientalis",
+  "slug": "oriental-dollarbird",
   "code": "dollar1",
   "order": "Coraciiformes",
   "family": "Coraciidae",
   "family_common": "Rollers",
   "taxon_order": 10430.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-22",
+   "first_loc": "Luagan Lalak",
+   "first_locid": "L3624665",
+   "first_sub": "S385593794",
+   "n_checklists": 6,
+   "max_count": 4,
+   "last_date": "2026-11-15",
+   "sites": [
+    "Adin Bisa",
+    "Badas",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Kg Kulapis-Batong Farm",
+    "Luagan Lalak"
+   ]
+  },
   "first_date": "2026-08-22",
   "first_loc": "Luagan Lalak",
   "first_locid": "L3624665",
@@ -1273,20 +2548,45 @@
   "sites": [
    "Adin Bisa",
    "Badas",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Kg Kulapis-Batong Farm",
    "Luagan Lalak"
   ],
-  "lifer_no": 45
+  "lifer_no": 45,
+  "world_no": 45
  },
  {
   "common": "Black-eared Barbet",
   "sci": "Psilopogon duvaucelii",
+  "slug": "black-eared-barbet",
   "code": "buebar2",
   "order": "Piciformes",
   "family": "Megalaimidae",
   "family_common": "Asian Barbets",
   "taxon_order": 10782.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-01",
+   "first_loc": "Tasek Lama Recreational Park",
+   "first_locid": "L51401945",
+   "first_sub": "S378635153",
+   "n_checklists": 7,
+   "max_count": 3,
+   "last_date": "2026-10-16",
+   "sites": [
+    "Badas",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250",
+    "Kampong Katimahar",
+    "Kg Kulapis-Batong Farm",
+    "Menteri Besar Recreational Park",
+    "Tasek Lama Recreational Park"
+   ]
+  },
   "first_date": "2026-08-01",
   "first_loc": "Tasek Lama Recreational Park",
   "first_locid": "L51401945",
@@ -1296,23 +2596,42 @@
   "last_date": "2026-10-16",
   "sites": [
    "Badas",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250",
    "Kampong Katimahar",
    "Kg Kulapis-Batong Farm",
    "Menteri Besar Recreational Park",
    "Tasek Lama Recreational Park"
   ],
-  "lifer_no": 28
+  "lifer_no": 28,
+  "world_no": 25
  },
  {
   "common": "Red-throated Barbet",
   "sci": "Psilopogon mystacophanos",
+  "slug": "red-throated-barbet",
   "code": "retbar1",
   "order": "Piciformes",
   "family": "Megalaimidae",
   "family_common": "Asian Barbets",
   "taxon_order": 10802.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-10-10",
+   "first_loc": "Eco Ponies Garden",
+   "first_locid": "L75303829",
+   "first_sub": "S400659749",
+   "n_checklists": 1,
+   "max_count": 1,
+   "last_date": "2026-10-10",
+   "sites": [
+    "Eco Ponies Garden"
+   ]
+  },
   "first_date": "2026-10-10",
   "first_loc": "Eco Ponies Garden",
   "first_locid": "L75303829",
@@ -1323,16 +2642,35 @@
   "sites": [
    "Eco Ponies Garden"
   ],
-  "lifer_no": 86
+  "lifer_no": 86,
+  "world_no": 87
  },
  {
   "common": "Rufous Piculet",
   "sci": "Sasia abnormis",
+  "slug": "rufous-piculet",
   "code": "rufpic1",
   "order": "Piciformes",
   "family": "Picidae",
   "family_common": "Woodpeckers",
   "taxon_order": 11179.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-10-04",
+   "first_loc": "Badas",
+   "first_locid": "L78101505",
+   "first_sub": "S398867872",
+   "n_checklists": 1,
+   "max_count": 1,
+   "last_date": "2026-10-04",
+   "sites": [
+    "Badas"
+   ]
+  },
   "first_date": "2026-10-04",
   "first_loc": "Badas",
   "first_locid": "L78101505",
@@ -1343,16 +2681,41 @@
   "sites": [
    "Badas"
   ],
-  "lifer_no": 84
+  "lifer_no": 84,
+  "world_no": 85
  },
  {
   "common": "Sunda Pygmy Woodpecker",
   "sci": "Yungipicus moluccensis",
+  "slug": "sunda-pygmy-woodpecker",
   "code": "bncwoo2",
   "order": "Piciformes",
   "family": "Picidae",
   "family_common": "Woodpeckers",
   "taxon_order": 11307.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-18",
+   "first_loc": "Menteri Besar Recreational Park",
+   "first_locid": "L77252228",
+   "first_sub": "S393859379",
+   "n_checklists": 8,
+   "max_count": 4,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Badas",
+    "Kampong Katimahar",
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Menteri Besar Recreational Park",
+    "Tasik Sarubing Recreational Park",
+    "Universiti Brunei Darussalam"
+   ]
+  },
   "first_date": "2026-09-18",
   "first_loc": "Menteri Besar Recreational Park",
   "first_locid": "L77252228",
@@ -1369,16 +2732,35 @@
    "Tasik Sarubing Recreational Park",
    "Universiti Brunei Darussalam"
   ],
-  "lifer_no": 74
+  "lifer_no": 74,
+  "world_no": 72
  },
  {
   "common": "Black-and-red Broadbill",
   "sci": "Cymbirhynchus macrorhynchos",
+  "slug": "black-and-red-broadbill",
   "code": "barbro3",
   "order": "Passeriformes",
   "family": "Eurylaimidae",
   "family_common": "Asian and Grauer's Broadbills",
   "taxon_order": 13366.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-12-05",
+   "first_loc": "Kg Katimahar Agripark",
+   "first_locid": "L73999558",
+   "first_sub": "S415045843",
+   "n_checklists": 1,
+   "max_count": 1,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Kg Katimahar Agripark"
+   ]
+  },
   "first_date": "2026-12-05",
   "first_loc": "Kg Katimahar Agripark",
   "first_locid": "L73999558",
@@ -1389,16 +2771,44 @@
   "sites": [
    "Kg Katimahar Agripark"
   ],
-  "lifer_no": 102
+  "lifer_no": 102,
+  "world_no": 104
  },
  {
   "common": "Pied Triller",
   "sci": "Lalage nigra",
+  "slug": "pied-triller",
   "code": "pietri1",
   "order": "Passeriformes",
   "family": "Campephagidae",
   "family_common": "Cuckooshrikes",
   "taxon_order": 18933.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-07-30",
+   "first_loc": "Pantai Jerudong",
+   "first_locid": "L74663341",
+   "first_sub": "S377943262",
+   "n_checklists": 15,
+   "max_count": 4,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Badas",
+    "Kampong Katimahar",
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Menteri Besar Recreational Park",
+    "Pantai Jerudong",
+    "Serasa Beach",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Tasik Sarubing Recreational Park",
+    "Universiti Brunei Darussalam"
+   ]
+  },
   "first_date": "2026-07-30",
   "first_loc": "Pantai Jerudong",
   "first_locid": "L74663341",
@@ -1418,16 +2828,41 @@
    "Tasik Sarubing Recreational Park",
    "Universiti Brunei Darussalam"
   ],
-  "lifer_no": 9
+  "lifer_no": 9,
+  "world_no": 9
  },
  {
   "common": "White-breasted Woodswallow",
   "sci": "Artamus leucorynchus",
+  "slug": "white-breasted-woodswallow",
   "code": "whbwoo4",
   "order": "Passeriformes",
   "family": "Artamidae",
   "family_common": "Woodswallows, Bellmagpies, and Allies",
   "taxon_order": 19835.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-07",
+   "first_loc": "Bukit Sipatir Hiking Trail",
+   "first_locid": "L75157561",
+   "first_sub": "S380749037",
+   "n_checklists": 12,
+   "max_count": 12,
+   "last_date": "2026-12-01",
+   "sites": [
+    "Badas",
+    "Bukit Sipatir Hiking Trail",
+    "Kg Kulapis-Batong Farm",
+    "Menteri Besar Recreational Park",
+    "Pantai Jerudong",
+    "Tanjung Batu Beach",
+    "Universiti Brunei Darussalam"
+   ]
+  },
   "first_date": "2026-08-07",
   "first_loc": "Bukit Sipatir Hiking Trail",
   "first_locid": "L75157561",
@@ -1444,16 +2879,43 @@
    "Tanjung Batu Beach",
    "Universiti Brunei Darussalam"
   ],
-  "lifer_no": 37
+  "lifer_no": 37,
+  "world_no": 34
  },
  {
   "common": "Common Iora",
   "sci": "Aegithina tiphia",
+  "slug": "common-iora",
   "code": "comior1",
   "order": "Passeriformes",
   "family": "Aegithinidae",
   "family_common": "Ioras",
   "taxon_order": 20108.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-29",
+   "first_loc": "Kg Katimahar Agripark",
+   "first_locid": "L73999558",
+   "first_sub": "S387844061",
+   "n_checklists": 19,
+   "max_count": 9,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Badas",
+    "Kampong Katimahar",
+    "Kg Katimahar Agripark",
+    "Luagan Lalak",
+    "Menteri Besar Recreational Park",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Taman Rekreasi Persiaran Damuan",
+    "Tasik Sarubing Recreational Park",
+    "Universiti Brunei Darussalam"
+   ]
+  },
   "first_date": "2026-08-29",
   "first_loc": "Kg Katimahar Agripark",
   "first_locid": "L73999558",
@@ -1472,16 +2934,36 @@
    "Tasik Sarubing Recreational Park",
    "Universiti Brunei Darussalam"
   ],
-  "lifer_no": 54
+  "lifer_no": 54,
+  "world_no": 54
  },
  {
   "common": "Green Iora",
   "sci": "Aegithina viridissima",
+  "slug": "green-iora",
   "code": "greior2",
   "order": "Passeriformes",
   "family": "Aegithinidae",
   "family_common": "Ioras",
   "taxon_order": 20122.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-03",
+   "first_loc": "Taman Rekreasi Persiaran Damuan",
+   "first_locid": "L74938312",
+   "first_sub": "S379488843",
+   "n_checklists": 2,
+   "max_count": 4,
+   "last_date": "2026-08-07",
+   "sites": [
+    "Bukit Sipatir Hiking Trail",
+    "Taman Rekreasi Persiaran Damuan"
+   ]
+  },
   "first_date": "2026-08-03",
   "first_loc": "Taman Rekreasi Persiaran Damuan",
   "first_locid": "L74938312",
@@ -1493,16 +2975,39 @@
    "Bukit Sipatir Hiking Trail",
    "Taman Rekreasi Persiaran Damuan"
   ],
-  "lifer_no": 31
+  "lifer_no": 31,
+  "world_no": 28
  },
  {
   "common": "Sunda Pied-Fantail",
   "sci": "Rhipidura javanica",
+  "slug": "sunda-pied-fantail",
   "code": "piefan1",
   "order": "Passeriformes",
   "family": "Rhipiduridae",
   "family_common": "Fantails",
   "taxon_order": 20372.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-03",
+   "first_loc": "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+   "first_locid": "L76605601",
+   "first_sub": "S389303438",
+   "n_checklists": 8,
+   "max_count": 7,
+   "last_date": "2026-11-10",
+   "sites": [
+    "Badas",
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Menteri Besar Recreational Park",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah"
+   ]
+  },
   "first_date": "2026-09-03",
   "first_loc": "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
   "first_locid": "L76605601",
@@ -1517,16 +3022,36 @@
    "Menteri Besar Recreational Park",
    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah"
   ],
-  "lifer_no": 60
+  "lifer_no": 60,
+  "world_no": 60
  },
  {
   "common": "Greater Racket-tailed Drongo",
   "sci": "Dicrurus paradiseus",
+  "slug": "greater-racket-tailed-drongo",
   "code": "grtdro1",
   "order": "Passeriformes",
   "family": "Dicruridae",
   "family_common": "Drongos",
   "taxon_order": 20631.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-06",
+   "first_loc": "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250",
+   "first_locid": "L76748056",
+   "first_sub": "S390134879",
+   "n_checklists": 2,
+   "max_count": 2,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250",
+    "Kg Katimahar Agripark"
+   ]
+  },
   "first_date": "2026-09-06",
   "first_loc": "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250",
   "first_locid": "L76748056",
@@ -1538,16 +3063,40 @@
    "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250",
    "Kg Katimahar Agripark"
   ],
-  "lifer_no": 65
+  "lifer_no": 65,
+  "world_no": 64
  },
  {
   "common": "Long-tailed Shrike",
   "sci": "Lanius schach",
+  "slug": "long-tailed-shrike",
   "code": "lotshr1",
   "order": "Passeriformes",
   "family": "Laniidae",
   "family_common": "Shrikes",
   "taxon_order": 21167.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-25",
+   "first_loc": "Stadium Negara Hassanal Bolkiah",
+   "first_locid": "L76180463",
+   "first_sub": "S386661313",
+   "n_checklists": 8,
+   "max_count": 5,
+   "last_date": "2026-12-03",
+   "sites": [
+    "Kg Kulapis-Batong Farm",
+    "Menteri Besar Recreational Park",
+    "Stadium Negara Hassanal Bolkiah",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Wasan Rice Fields",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-25",
   "first_loc": "Stadium Negara Hassanal Bolkiah",
   "first_locid": "L76180463",
@@ -1563,16 +3112,42 @@
    "Wasan Rice Fields",
    "Wasan Rice field area"
   ],
-  "lifer_no": 49
+  "lifer_no": 49,
+  "world_no": 49
  },
  {
   "common": "Sunda Crow",
   "sci": "Corvus enca",
+  "slug": "sunda-crow",
   "code": "slbcro2",
   "order": "Passeriformes",
   "family": "Corvidae",
   "family_common": "Crows, Jays, and Magpies",
   "taxon_order": 21628.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-07-30",
+   "first_loc": "BN1111, Bandar Seri Begawan BN-Brunei And Muara (4.8902,114.9373)",
+   "first_locid": "L74650753",
+   "first_sub": "S377865267",
+   "n_checklists": 12,
+   "max_count": 7,
+   "last_date": "2026-12-01",
+   "sites": [
+    "BN1111, Bandar Seri Begawan BN-Brunei And Muara (4.8902,114.9373)",
+    "Badas",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Junjongan Rice Field",
+    "Kampong Katimahar",
+    "Luagan Lalak",
+    "Simpang 347, Bandar Seri Begawan BN-Brunei And Muara",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-07-30",
   "first_loc": "BN1111, Bandar Seri Begawan BN-Brunei And Muara (4.8902,114.9373)",
   "first_locid": "L74650753",
@@ -1583,23 +3158,44 @@
   "sites": [
    "BN1111, Bandar Seri Begawan BN-Brunei And Muara (4.8902,114.9373)",
    "Badas",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Junjongan Rice Field",
    "Kampong Katimahar",
    "Luagan Lalak",
    "Simpang 347, Bandar Seri Begawan BN-Brunei And Muara",
    "Wasan Rice field area"
   ],
-  "lifer_no": 6
+  "lifer_no": 6,
+  "world_no": 6
  },
  {
   "common": "Ashy Tailorbird",
   "sci": "Orthotomus ruficeps",
+  "slug": "ashy-tailorbird",
   "code": "ashtai1",
   "order": "Passeriformes",
   "family": "Cisticolidae",
   "family_common": "Cisticolas and Allies",
   "taxon_order": 23272.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-10-16",
+   "first_loc": "Kg Kulapis-Batong Farm",
+   "first_locid": "L75782493",
+   "first_sub": "S402707868",
+   "n_checklists": 3,
+   "max_count": 1,
+   "last_date": "2026-10-23",
+   "sites": [
+    "Kg Kulapis-Batong Farm",
+    "Menteri Besar Recreational Park",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah"
+   ]
+  },
   "first_date": "2026-10-16",
   "first_loc": "Kg Kulapis-Batong Farm",
   "first_locid": "L75782493",
@@ -1612,16 +3208,45 @@
    "Menteri Besar Recreational Park",
    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah"
   ],
-  "lifer_no": 87
+  "lifer_no": 87,
+  "world_no": 88
  },
  {
   "common": "Yellow-bellied Prinia",
   "sci": "Prinia flaviventris",
+  "slug": "yellow-bellied-prinia",
   "code": "yebpri1",
   "order": "Passeriformes",
   "family": "Cisticolidae",
   "family_common": "Cisticolas and Allies",
   "taxon_order": 23368.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-01",
+   "first_loc": "Wasan Rice field area",
+   "first_locid": "L23878592",
+   "first_sub": "S378537609",
+   "n_checklists": 20,
+   "max_count": 40,
+   "last_date": "2026-12-01",
+   "sites": [
+    "Adin Bisa",
+    "Badas",
+    "Bukit Sipatir Hiking Trail",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Junjongan Rice Field",
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Luagan Lalak",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Tamoi",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-01",
   "first_loc": "Wasan Rice field area",
   "first_locid": "L23878592",
@@ -1633,7 +3258,7 @@
    "Adin Bisa",
    "Badas",
    "Bukit Sipatir Hiking Trail",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Junjongan Rice Field",
    "Kg Katimahar Agripark",
    "Kg Kulapis-Batong Farm",
@@ -1642,16 +3267,35 @@
    "Tamoi",
    "Wasan Rice field area"
   ],
-  "lifer_no": 22
+  "lifer_no": 22,
+  "world_no": 20
  },
  {
   "common": "Striated Grassbird",
   "sci": "Megalurus palustris",
+  "slug": "striated-grassbird",
   "code": "strgra1",
   "order": "Passeriformes",
   "family": "Locustellidae",
   "family_common": "Grassbirds and Allies",
   "taxon_order": 24012.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-10-03",
+   "first_loc": "Kg Kulapis-Batong Farm",
+   "first_locid": "L75782493",
+   "first_sub": "S398546307",
+   "n_checklists": 4,
+   "max_count": 2,
+   "last_date": "2026-12-02",
+   "sites": [
+    "Kg Kulapis-Batong Farm"
+   ]
+  },
   "first_date": "2026-10-03",
   "first_loc": "Kg Kulapis-Batong Farm",
   "first_locid": "L75782493",
@@ -1662,16 +3306,46 @@
   "sites": [
    "Kg Kulapis-Batong Farm"
   ],
-  "lifer_no": 82
+  "lifer_no": 82,
+  "world_no": 82
  },
  {
   "common": "Pacific Swallow",
   "sci": "Hirundo javanica",
+  "slug": "pacific-swallow",
   "code": "pacswa1",
   "order": "Passeriformes",
   "family": "Hirundinidae",
   "family_common": "Swallows",
   "taxon_order": 24279.0,
+  "countries": [
+   "Brunei",
+   "Malaysia"
+  ],
+  "abroad": [
+   "Malaysia (Sarawak)"
+  ],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-01",
+   "first_loc": "Wasan Rice field area",
+   "first_locid": "L23878592",
+   "first_sub": "S378537609",
+   "n_checklists": 16,
+   "max_count": 100,
+   "last_date": "2026-12-01",
+   "sites": [
+    "Badas",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Junjongan Rice Field",
+    "Kg Kulapis-Batong Farm",
+    "Luagan Lalak",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Taman Riadah Tasik Biru Kg Kupang",
+    "Teluk Labuan Gadung MY-Sarawak (1.7085,110.3063)",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-01",
   "first_loc": "Wasan Rice field area",
   "first_locid": "L23878592",
@@ -1681,7 +3355,7 @@
   "last_date": "2026-12-01",
   "sites": [
    "Badas",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Junjongan Rice Field",
    "Kg Kulapis-Batong Farm",
    "Luagan Lalak",
@@ -1689,16 +3363,42 @@
    "Taman Riadah Tasik Biru Kg Kupang",
    "Wasan Rice field area"
   ],
-  "lifer_no": 23
+  "lifer_no": 23,
+  "world_no": 21
  },
  {
   "common": "Barn Swallow",
   "sci": "Hirundo rustica",
+  "slug": "barn-swallow",
   "code": "barswa",
   "order": "Passeriformes",
   "family": "Hirundinidae",
   "family_common": "Swallows",
   "taxon_order": 24292.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-01",
+   "first_loc": "Wasan Rice field area",
+   "first_locid": "L23878592",
+   "first_sub": "S378537609",
+   "n_checklists": 15,
+   "max_count": 100,
+   "last_date": "2026-11-23",
+   "sites": [
+    "Badas",
+    "Junjongan Rice Field",
+    "Kampong Katimahar",
+    "Kg Kulapis-Batong Farm",
+    "Luagan Lalak",
+    "Pantai Lumut",
+    "Taman Rekreasi Persiaran Damuan",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-01",
   "first_loc": "Wasan Rice field area",
   "first_locid": "L23878592",
@@ -1716,16 +3416,35 @@
    "Taman Rekreasi Persiaran Damuan",
    "Wasan Rice field area"
   ],
-  "lifer_no": 24
+  "lifer_no": 24,
+  "world_no": 22
  },
  {
   "common": "Black-headed Bulbul",
   "sci": "Microtarsus melanocephalos",
+  "slug": "black-headed-bulbul",
   "code": "blhbul1",
   "order": "Passeriformes",
   "family": "Pycnonotidae",
   "family_common": "Bulbuls",
   "taxon_order": 24726.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-29",
+   "first_loc": "Kg Katimahar Agripark",
+   "first_locid": "L73999558",
+   "first_sub": "S387844061",
+   "n_checklists": 1,
+   "max_count": 3,
+   "last_date": "2026-08-29",
+   "sites": [
+    "Kg Katimahar Agripark"
+   ]
+  },
   "first_date": "2026-08-29",
   "first_loc": "Kg Katimahar Agripark",
   "first_locid": "L73999558",
@@ -1736,16 +3455,35 @@
   "sites": [
    "Kg Katimahar Agripark"
   ],
-  "lifer_no": 55
+  "lifer_no": 55,
+  "world_no": 55
  },
  {
   "common": "Olive-winged Bulbul",
   "sci": "Pycnonotus plumosus",
+  "slug": "olive-winged-bulbul",
   "code": "olwbul9",
   "order": "Passeriformes",
   "family": "Pycnonotidae",
   "family_common": "Bulbuls",
   "taxon_order": 24775.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-06",
+   "first_loc": "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250",
+   "first_locid": "L76748056",
+   "first_sub": "S390134879",
+   "n_checklists": 1,
+   "max_count": 1,
+   "last_date": "2026-09-06",
+   "sites": [
+    "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250"
+   ]
+  },
   "first_date": "2026-09-06",
   "first_loc": "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250",
   "first_locid": "L76748056",
@@ -1756,16 +3494,36 @@
   "sites": [
    "Jalan Selapon 84, Batu Apoi BN-Temburong 4.69505, 115.18250"
   ],
-  "lifer_no": 66
+  "lifer_no": 66,
+  "world_no": 65
  },
  {
   "common": "Red-eyed Bulbul",
   "sci": "Pycnonotus brunneus",
+  "slug": "red-eyed-bulbul",
   "code": "reebul1",
   "order": "Passeriformes",
   "family": "Pycnonotidae",
   "family_common": "Bulbuls",
   "taxon_order": 24784.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-10-17",
+   "first_loc": "Menteri Besar Recreational Park",
+   "first_locid": "L77252228",
+   "first_sub": "S402891103",
+   "n_checklists": 2,
+   "max_count": 3,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Kg Katimahar Agripark",
+    "Menteri Besar Recreational Park"
+   ]
+  },
   "first_date": "2026-10-17",
   "first_loc": "Menteri Besar Recreational Park",
   "first_locid": "L77252228",
@@ -1777,16 +3535,48 @@
    "Kg Katimahar Agripark",
    "Menteri Besar Recreational Park"
   ],
-  "lifer_no": 88
+  "lifer_no": 88,
+  "world_no": 89
  },
  {
   "common": "Yellow-vented Bulbul",
   "sci": "Pycnonotus goiavier",
+  "slug": "yellow-vented-bulbul",
   "code": "yevbul1",
   "order": "Passeriformes",
   "family": "Pycnonotidae",
   "family_common": "Bulbuls",
   "taxon_order": 24849.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-08",
+   "first_loc": "Eco Ponies Garden",
+   "first_locid": "L75303829",
+   "first_sub": "S381567897",
+   "n_checklists": 40,
+   "max_count": 33,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Adin Bisa",
+    "Badas",
+    "Eco Ponies Garden",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Kampong Katimahar",
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Luagan Lalak",
+    "Menteri Besar Recreational Park",
+    "Pantai Jerudong",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Tasik Sarubing Recreational Park",
+    "Universiti Brunei Darussalam",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-08",
   "first_loc": "Eco Ponies Garden",
   "first_locid": "L75303829",
@@ -1798,7 +3588,7 @@
    "Adin Bisa",
    "Badas",
    "Eco Ponies Garden",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Kampong Katimahar",
    "Kg Katimahar Agripark",
    "Kg Kulapis-Batong Farm",
@@ -1810,16 +3600,35 @@
    "Universiti Brunei Darussalam",
    "Wasan Rice field area"
   ],
-  "lifer_no": 12
+  "lifer_no": 12,
+  "world_no": 35
  },
  {
   "common": "Hume's White-eye",
   "sci": "Zosterops auriventer",
+  "slug": "humes-white-eye",
   "code": "humwhe1",
   "order": "Passeriformes",
   "family": "Zosteropidae",
   "family_common": "White-eyes, Yuhinas, and Allies",
   "taxon_order": 25908.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-19",
+   "first_loc": "Universiti Brunei Darussalam",
+   "first_locid": "L75102008",
+   "first_sub": "S394143530",
+   "n_checklists": 1,
+   "max_count": 2,
+   "last_date": "2026-09-19",
+   "sites": [
+    "Universiti Brunei Darussalam"
+   ]
+  },
   "first_date": "2026-09-19",
   "first_loc": "Universiti Brunei Darussalam",
   "first_locid": "L75102008",
@@ -1830,16 +3639,35 @@
   "sites": [
    "Universiti Brunei Darussalam"
   ],
-  "lifer_no": 76
+  "lifer_no": 76,
+  "world_no": 74
  },
  {
   "common": "Bold-striped Tit-Babbler",
   "sci": "Mixornis bornensis",
+  "slug": "bold-striped-tit-babbler",
   "code": "bostib1",
   "order": "Passeriformes",
   "family": "Timaliidae",
   "family_common": "Tree-Babblers, Scimitar-Babblers, and Allies",
   "taxon_order": 26041.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-10-17",
+   "first_loc": "Menteri Besar Recreational Park",
+   "first_locid": "L77252228",
+   "first_sub": "S402891103",
+   "n_checklists": 2,
+   "max_count": 2,
+   "last_date": "2026-10-22",
+   "sites": [
+    "Menteri Besar Recreational Park"
+   ]
+  },
   "first_date": "2026-10-17",
   "first_loc": "Menteri Besar Recreational Park",
   "first_locid": "L77252228",
@@ -1850,16 +3678,36 @@
   "sites": [
    "Menteri Besar Recreational Park"
   ],
-  "lifer_no": 89
+  "lifer_no": 89,
+  "world_no": 90
  },
  {
   "common": "Bicolored Babbler",
   "sci": "Cyanoderma bicolor",
+  "slug": "bicolored-babbler",
   "code": "chwbab3",
   "order": "Passeriformes",
   "family": "Timaliidae",
   "family_common": "Tree-Babblers, Scimitar-Babblers, and Allies",
   "taxon_order": 26069.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-06",
+   "first_loc": "Taman Persiaran Selapon",
+   "first_locid": "L76746445",
+   "first_sub": "S390125103",
+   "n_checklists": 2,
+   "max_count": 9,
+   "last_date": "2026-11-15",
+   "sites": [
+    "Adin Bisa",
+    "Taman Persiaran Selapon"
+   ]
+  },
   "first_date": "2026-09-06",
   "first_loc": "Taman Persiaran Selapon",
   "first_locid": "L76746445",
@@ -1871,16 +3719,35 @@
    "Adin Bisa",
    "Taman Persiaran Selapon"
   ],
-  "lifer_no": 62
+  "lifer_no": 62,
+  "world_no": 62
  },
  {
   "common": "Short-tailed Babbler",
   "sci": "Pellorneum malaccense",
+  "slug": "short-tailed-babbler",
   "code": "shtbab1",
   "order": "Passeriformes",
   "family": "Pellorneidae",
   "family_common": "Ground Babblers and Allies",
   "taxon_order": 26359.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-06",
+   "first_loc": "Taman Persiaran Selapon",
+   "first_locid": "L76746445",
+   "first_sub": "S390125103",
+   "n_checklists": 1,
+   "max_count": 1,
+   "last_date": "2026-09-06",
+   "sites": [
+    "Taman Persiaran Selapon"
+   ]
+  },
   "first_date": "2026-09-06",
   "first_loc": "Taman Persiaran Selapon",
   "first_locid": "L76746445",
@@ -1891,16 +3758,35 @@
   "sites": [
    "Taman Persiaran Selapon"
   ],
-  "lifer_no": 63
+  "lifer_no": 63,
+  "world_no": 63
  },
  {
   "common": "White-chested Babbler",
   "sci": "Pellorneum rostratum",
+  "slug": "white-chested-babbler",
   "code": "whcbab1",
   "order": "Passeriformes",
   "family": "Pellorneidae",
   "family_common": "Ground Babblers and Allies",
   "taxon_order": 26383.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-08",
+   "first_loc": "Eco Ponies Garden",
+   "first_locid": "L75303829",
+   "first_sub": "S381567897",
+   "n_checklists": 1,
+   "max_count": 0,
+   "last_date": "2026-08-08",
+   "sites": [
+    "Eco Ponies Garden"
+   ]
+  },
   "first_date": "2026-08-08",
   "first_loc": "Eco Ponies Garden",
   "first_locid": "L75303829",
@@ -1911,16 +3797,54 @@
   "sites": [
    "Eco Ponies Garden"
   ],
-  "lifer_no": 39
+  "lifer_no": 39,
+  "world_no": 38
  },
  {
   "common": "Asian Glossy Starling",
   "sci": "Aplonis panayensis",
+  "slug": "asian-glossy-starling",
   "code": "asgsta1",
   "order": "Passeriformes",
   "family": "Sturnidae",
   "family_common": "Starlings",
   "taxon_order": 27899.0,
+  "countries": [
+   "Brunei",
+   "Malaysia"
+  ],
+  "abroad": [
+   "Malaysia (Sarawak)"
+  ],
+  "bn": true,
+  "world": {
+   "first_date": "2026-07-30",
+   "first_loc": "Pantai Jerudong",
+   "first_locid": "L74663341",
+   "first_sub": "S377943262",
+   "n_checklists": 37,
+   "max_count": 400,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Adin Bisa",
+    "Badas",
+    "Brunei International Airport",
+    "Bukit Sipatir Hiking Trail",
+    "Jalan Komersial Kiulap, Bandar Seri Begawan BN-Brunei And Muara (4.9043,114.9281)",
+    "Kampong Katimahar",
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Kuching Riverfront",
+    "Luagan Lalak",
+    "Menteri Besar Recreational Park",
+    "Pantai Jerudong",
+    "Serasa Beach",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Taman Rekreasi Persiaran Damuan",
+    "Tamoi",
+    "Tasik Sarubing Recreational Park"
+   ]
+  },
   "first_date": "2026-07-30",
   "first_loc": "Pantai Jerudong",
   "first_locid": "L74663341",
@@ -1931,7 +3855,7 @@
   "sites": [
    "Adin Bisa",
    "Badas",
-   "Brunei International Airport ",
+   "Brunei International Airport",
    "Bukit Sipatir Hiking Trail",
    "Jalan Komersial Kiulap, Bandar Seri Begawan BN-Brunei And Muara (4.9043,114.9281)",
    "Kampong Katimahar",
@@ -1946,16 +3870,39 @@
    "Tamoi",
    "Tasik Sarubing Recreational Park"
   ],
-  "lifer_no": 10
+  "lifer_no": 10,
+  "world_no": 10
  },
  {
   "common": "Common Hill Myna",
   "sci": "Gracula religiosa",
+  "slug": "common-hill-myna",
   "code": "hilmyn",
   "order": "Passeriformes",
   "family": "Sturnidae",
   "family_common": "Starlings",
   "taxon_order": 27973.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-22",
+   "first_loc": "Luagan Lalak",
+   "first_locid": "L3624665",
+   "first_sub": "S385593794",
+   "n_checklists": 7,
+   "max_count": 6,
+   "last_date": "2026-10-10",
+   "sites": [
+    "Badas",
+    "Kampong Katimahar",
+    "Kg Katimahar Agripark",
+    "Luagan Lalak",
+    "Universiti Brunei Darussalam"
+   ]
+  },
   "first_date": "2026-08-22",
   "first_loc": "Luagan Lalak",
   "first_locid": "L3624665",
@@ -1970,16 +3917,47 @@
    "Luagan Lalak",
    "Universiti Brunei Darussalam"
   ],
-  "lifer_no": 46
+  "lifer_no": 46,
+  "world_no": 46
  },
  {
   "common": "Common Myna",
   "sci": "Acridotheres tristis",
+  "slug": "common-myna",
   "code": "commyn",
   "order": "Passeriformes",
   "family": "Sturnidae",
   "family_common": "Starlings",
   "taxon_order": 28033.0,
+  "countries": [
+   "Brunei",
+   "Malaysia"
+  ],
+  "abroad": [
+   "Malaysia (Sarawak)"
+  ],
+  "bn": true,
+  "world": {
+   "first_date": "2026-06-19",
+   "first_loc": "Jalan Gadong, Kampong Kilanas BN-Brunei And Muara (4.8782,114.8612)",
+   "first_locid": "L70580910",
+   "first_sub": "S359410773",
+   "n_checklists": 18,
+   "max_count": 23,
+   "last_date": "2026-12-02",
+   "sites": [
+    "Brunei International Airport",
+    "Jalan Gadong, Kampong Kilanas BN-Brunei And Muara (4.8782,114.8612)",
+    "Kampong Katimahar",
+    "Kg Kulapis-Batong Farm",
+    "Kuching Riverfront",
+    "Pantai Jerudong",
+    "Serasa Beach",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Tamoi",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-06-19",
   "first_loc": "Jalan Gadong, Kampong Kilanas BN-Brunei And Muara (4.8782,114.8612)",
   "first_locid": "L70580910",
@@ -1988,7 +3966,7 @@
   "max_count": 23,
   "last_date": "2026-12-02",
   "sites": [
-   "Brunei International Airport ",
+   "Brunei International Airport",
    "Jalan Gadong, Kampong Kilanas BN-Brunei And Muara (4.8782,114.8612)",
    "Kampong Katimahar",
    "Kg Kulapis-Batong Farm",
@@ -1998,16 +3976,69 @@
    "Tamoi",
    "Wasan Rice field area"
   ],
-  "lifer_no": 4
+  "lifer_no": 4,
+  "world_no": 4
+ },
+ {
+  "common": "Javan Myna",
+  "sci": "Acridotheres javanicus",
+  "slug": "javan-myna",
+  "code": "whvmyn",
+  "order": "Passeriformes",
+  "family": "Sturnidae",
+  "family_common": "Starlings",
+  "taxon_order": 28052.0,
+  "countries": [
+   "Malaysia"
+  ],
+  "abroad": [
+   "Malaysia (Sarawak)"
+  ],
+  "bn": false,
+  "world": {
+   "first_date": "2026-09-24",
+   "first_loc": "55, Jalan Padungan, Kuching MY-Sarawak (1.5567,110.3544)",
+   "first_locid": "L77655774",
+   "first_sub": "S395908713",
+   "n_checklists": 2,
+   "max_count": 50,
+   "last_date": "2026-09-25",
+   "sites": [
+    "55, Jalan Padungan, Kuching MY-Sarawak (1.5567,110.3544)",
+    "Kuching Riverfront"
+   ]
+  },
+  "lifer_no": null,
+  "world_no": 78
  },
  {
   "common": "Oriental Magpie-Robin",
   "sci": "Copsychus saularis",
+  "slug": "oriental-magpie-robin",
   "code": "magrob",
   "order": "Passeriformes",
   "family": "Muscicapidae",
   "family_common": "Old World Flycatchers",
   "taxon_order": 29185.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-16",
+   "first_loc": "Menteri Besar Recreational Park",
+   "first_locid": "L77252228",
+   "first_sub": "S393340896",
+   "n_checklists": 5,
+   "max_count": 3,
+   "last_date": "2026-11-10",
+   "sites": [
+    "Badas",
+    "Kg Katimahar Agripark",
+    "Menteri Besar Recreational Park"
+   ]
+  },
   "first_date": "2026-09-16",
   "first_loc": "Menteri Besar Recreational Park",
   "first_locid": "L77252228",
@@ -2020,16 +4051,35 @@
    "Kg Katimahar Agripark",
    "Menteri Besar Recreational Park"
   ],
-  "lifer_no": 73
+  "lifer_no": 73,
+  "world_no": 71
  },
  {
   "common": "Grey-chested Jungle Flycatcher",
   "sci": "Cyornis umbratilis",
+  "slug": "grey-chested-jungle-flycatcher",
   "code": "gycjuf1",
   "order": "Passeriformes",
   "family": "Muscicapidae",
   "family_common": "Old World Flycatchers",
   "taxon_order": 29372.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-06",
+   "first_loc": "Bukit Patoi",
+   "first_locid": "L76751028",
+   "first_sub": "S390152384",
+   "n_checklists": 1,
+   "max_count": 1,
+   "last_date": "2026-09-06",
+   "sites": [
+    "Bukit Patoi"
+   ]
+  },
   "first_date": "2026-09-06",
   "first_loc": "Bukit Patoi",
   "first_locid": "L76751028",
@@ -2040,16 +4090,35 @@
   "sites": [
    "Bukit Patoi"
   ],
-  "lifer_no": 67
+  "lifer_no": 67,
+  "world_no": 66
  },
  {
   "common": "Yellow-breasted Flowerpecker",
   "sci": "Prionochilus maculatus",
+  "slug": "yellow-breasted-flowerpecker",
   "code": "yebflo2",
   "order": "Passeriformes",
   "family": "Dicaeidae",
   "family_common": "Flowerpeckers",
   "taxon_order": 30156.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-10-04",
+   "first_loc": "Badas",
+   "first_locid": "L78101505",
+   "first_sub": "S398867872",
+   "n_checklists": 1,
+   "max_count": 3,
+   "last_date": "2026-10-04",
+   "sites": [
+    "Badas"
+   ]
+  },
   "first_date": "2026-10-04",
   "first_loc": "Badas",
   "first_locid": "L78101505",
@@ -2060,16 +4129,35 @@
   "sites": [
    "Badas"
   ],
-  "lifer_no": 85
+  "lifer_no": 85,
+  "world_no": 86
  },
  {
   "common": "Yellow-rumped Flowerpecker",
   "sci": "Prionochilus xanthopygius",
+  "slug": "yellow-rumped-flowerpecker",
   "code": "yerflo1",
   "order": "Passeriformes",
   "family": "Dicaeidae",
   "family_common": "Flowerpeckers",
   "taxon_order": 30168.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-01",
+   "first_loc": "Tasek Lama Recreational Park",
+   "first_locid": "L51401945",
+   "first_sub": "S378635153",
+   "n_checklists": 1,
+   "max_count": 1,
+   "last_date": "2026-08-01",
+   "sites": [
+    "Tasek Lama Recreational Park"
+   ]
+  },
   "first_date": "2026-08-01",
   "first_loc": "Tasek Lama Recreational Park",
   "first_locid": "L51401945",
@@ -2080,16 +4168,42 @@
   "sites": [
    "Tasek Lama Recreational Park"
   ],
-  "lifer_no": 29
+  "lifer_no": 29,
+  "world_no": 26
  },
  {
   "common": "Orange-bellied Flowerpecker",
   "sci": "Dicaeum trigonostigma",
+  "slug": "orange-bellied-flowerpecker",
   "code": "orbflo1",
   "order": "Passeriformes",
   "family": "Dicaeidae",
   "family_common": "Flowerpeckers",
   "taxon_order": 30223.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-01",
+   "first_loc": "Tasek Lama Recreational Park",
+   "first_locid": "L51401945",
+   "first_sub": "S378635153",
+   "n_checklists": 11,
+   "max_count": 8,
+   "last_date": "2026-12-01",
+   "sites": [
+    "Eco Ponies Garden",
+    "Kampong Katimahar",
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Menteri Besar Recreational Park",
+    "Serasa Beach",
+    "Tamoi",
+    "Tasek Lama Recreational Park"
+   ]
+  },
   "first_date": "2026-08-01",
   "first_loc": "Tasek Lama Recreational Park",
   "first_locid": "L51401945",
@@ -2107,16 +4221,37 @@
    "Tamoi",
    "Tasek Lama Recreational Park"
   ],
-  "lifer_no": 30
+  "lifer_no": 30,
+  "world_no": 27
  },
  {
   "common": "Scarlet-backed Flowerpecker",
   "sci": "Dicaeum cruentatum",
+  "slug": "scarlet-backed-flowerpecker",
   "code": "scbflo1",
   "order": "Passeriformes",
   "family": "Dicaeidae",
   "family_common": "Flowerpeckers",
   "taxon_order": 30344.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-18",
+   "first_loc": "Menteri Besar Recreational Park",
+   "first_locid": "L77252228",
+   "first_sub": "S393859379",
+   "n_checklists": 3,
+   "max_count": 4,
+   "last_date": "2026-10-18",
+   "sites": [
+    "Kampong Katimahar",
+    "Luagan Lalak",
+    "Menteri Besar Recreational Park"
+   ]
+  },
   "first_date": "2026-09-18",
   "first_loc": "Menteri Besar Recreational Park",
   "first_locid": "L77252228",
@@ -2129,16 +4264,43 @@
    "Luagan Lalak",
    "Menteri Besar Recreational Park"
   ],
-  "lifer_no": 75
+  "lifer_no": 75,
+  "world_no": 73
  },
  {
   "common": "Brown-throated Sunbird",
   "sci": "Anthreptes malacensis",
+  "slug": "brown-throated-sunbird",
   "code": "pltsun2",
   "order": "Passeriformes",
   "family": "Nectariniidae",
   "family_common": "Sunbirds and Spiderhunters",
   "taxon_order": 30382.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-22",
+   "first_loc": "Long Mayan",
+   "first_locid": "L76000282",
+   "first_sub": "S385607639",
+   "n_checklists": 14,
+   "max_count": 10,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Long Mayan",
+    "Menteri Besar Recreational Park",
+    "Serasa Beach",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Tanjung Batu Beach",
+    "Tasik Sarubing Recreational Park",
+    "Universiti Brunei Darussalam"
+   ]
+  },
   "first_date": "2026-08-22",
   "first_loc": "Long Mayan",
   "first_locid": "L76000282",
@@ -2157,16 +4319,41 @@
    "Tasik Sarubing Recreational Park",
    "Universiti Brunei Darussalam"
   ],
-  "lifer_no": 41
+  "lifer_no": 41,
+  "world_no": 41
  },
  {
   "common": "Ornate Sunbird",
   "sci": "Cinnyris ornatus",
+  "slug": "ornate-sunbird",
   "code": "olbsun4",
   "order": "Passeriformes",
   "family": "Nectariniidae",
   "family_common": "Sunbirds and Spiderhunters",
   "taxon_order": 30682.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-03",
+   "first_loc": "Taman Rekreasi Persiaran Damuan",
+   "first_locid": "L74938312",
+   "first_sub": "S379488843",
+   "n_checklists": 9,
+   "max_count": 7,
+   "last_date": "2026-11-15",
+   "sites": [
+    "Adin Bisa",
+    "Badas",
+    "Kg Kulapis-Batong Farm",
+    "Luagan Lalak",
+    "Menteri Besar Recreational Park",
+    "Taman Rekreasi Persiaran Damuan",
+    "Universiti Brunei Darussalam"
+   ]
+  },
   "first_date": "2026-08-03",
   "first_loc": "Taman Rekreasi Persiaran Damuan",
   "first_locid": "L74938312",
@@ -2183,16 +4370,39 @@
    "Taman Rekreasi Persiaran Damuan",
    "Universiti Brunei Darussalam"
   ],
-  "lifer_no": 32
+  "lifer_no": 32,
+  "world_no": 29
  },
  {
   "common": "Crimson Sunbird",
   "sci": "Aethopyga siparaja",
+  "slug": "crimson-sunbird",
   "code": "eacsun1",
   "order": "Passeriformes",
   "family": "Nectariniidae",
   "family_common": "Sunbirds and Spiderhunters",
   "taxon_order": 30772.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-20",
+   "first_loc": "Luagan Lalak",
+   "first_locid": "L3624665",
+   "first_sub": "S394408993",
+   "n_checklists": 5,
+   "max_count": 3,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Adin Bisa",
+    "Kampong Katimahar",
+    "Kg Katimahar Agripark",
+    "Luagan Lalak",
+    "Tasek Lama Recreational Park"
+   ]
+  },
   "first_date": "2026-09-20",
   "first_loc": "Luagan Lalak",
   "first_locid": "L3624665",
@@ -2207,16 +4417,36 @@
    "Luagan Lalak",
    "Tasek Lama Recreational Park"
   ],
-  "lifer_no": 77
+  "lifer_no": 77,
+  "world_no": 75
  },
  {
   "common": "Little Spiderhunter",
   "sci": "Arachnothera longirostra",
+  "slug": "little-spiderhunter",
   "code": "litspi1",
   "order": "Passeriformes",
   "family": "Nectariniidae",
   "family_common": "Sunbirds and Spiderhunters",
   "taxon_order": 30840.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-25",
+   "first_loc": "Kampong Katimahar",
+   "first_locid": "L75520130",
+   "first_sub": "S386723821",
+   "n_checklists": 3,
+   "max_count": 2,
+   "last_date": "2026-10-18",
+   "sites": [
+    "Kampong Katimahar",
+    "Taman Persiaran Selapon"
+   ]
+  },
   "first_date": "2026-08-25",
   "first_loc": "Kampong Katimahar",
   "first_locid": "L75520130",
@@ -2228,16 +4458,38 @@
    "Kampong Katimahar",
    "Taman Persiaran Selapon"
   ],
-  "lifer_no": 50
+  "lifer_no": 50,
+  "world_no": 50
  },
  {
   "common": "Java Sparrow",
   "sci": "Padda oryzivora",
+  "slug": "java-sparrow",
   "code": "javspa",
   "order": "Passeriformes",
   "family": "Estrildidae",
   "family_common": "Waxbills and Allies",
   "taxon_order": 31309.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-08",
+   "first_loc": "Wasan Rice field area",
+   "first_locid": "L23878592",
+   "first_sub": "S380980197",
+   "n_checklists": 14,
+   "max_count": 300,
+   "last_date": "2026-12-01",
+   "sites": [
+    "Kampong Katimahar",
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-08",
   "first_loc": "Wasan Rice field area",
   "first_locid": "L23878592",
@@ -2251,16 +4503,38 @@
    "Kg Kulapis-Batong Farm",
    "Wasan Rice field area"
   ],
-  "lifer_no": 25
+  "lifer_no": 25,
+  "world_no": 36
  },
  {
   "common": "Scaly-breasted Munia",
   "sci": "Lonchura punctulata",
+  "slug": "scaly-breasted-munia",
   "code": "nutman",
   "order": "Passeriformes",
   "family": "Estrildidae",
   "family_common": "Waxbills and Allies",
   "taxon_order": 31319.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-08",
+   "first_loc": "Wasan Rice field area",
+   "first_locid": "L23878592",
+   "first_sub": "S380980197",
+   "n_checklists": 6,
+   "max_count": 50,
+   "last_date": "2026-11-30",
+   "sites": [
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-08",
   "first_loc": "Wasan Rice field area",
   "first_locid": "L23878592",
@@ -2274,16 +4548,40 @@
    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
    "Wasan Rice field area"
   ],
-  "lifer_no": 40
+  "lifer_no": 40,
+  "world_no": 39
  },
  {
   "common": "Dusky Munia",
   "sci": "Lonchura fuscans",
+  "slug": "dusky-munia",
   "code": "dusmun1",
   "order": "Passeriformes",
   "family": "Estrildidae",
   "family_common": "Waxbills and Allies",
   "taxon_order": 31348.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-20",
+   "first_loc": "Luagan Lalak",
+   "first_locid": "L3624665",
+   "first_sub": "S394408993",
+   "n_checklists": 6,
+   "max_count": 60,
+   "last_date": "2026-11-10",
+   "sites": [
+    "Badas",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Luagan Lalak",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-09-20",
   "first_loc": "Luagan Lalak",
   "first_locid": "L3624665",
@@ -2293,22 +4591,52 @@
   "last_date": "2026-11-10",
   "sites": [
    "Badas",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Kg Katimahar Agripark",
    "Kg Kulapis-Batong Farm",
    "Luagan Lalak",
    "Wasan Rice field area"
   ],
-  "lifer_no": 78
+  "lifer_no": 78,
+  "world_no": 76
  },
  {
   "common": "Chestnut Munia",
   "sci": "Lonchura atricapilla",
+  "slug": "chestnut-munia",
   "code": "chemun",
   "order": "Passeriformes",
   "family": "Estrildidae",
   "family_common": "Waxbills and Allies",
   "taxon_order": 31360.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-01",
+   "first_loc": "Kg Katimahar Agripark",
+   "first_locid": "L73999558",
+   "first_sub": "S378610591",
+   "n_checklists": 33,
+   "max_count": 200,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Adin Bisa",
+    "Badas",
+    "Jalan Komersial Kiulap, Bandar Seri Begawan BN-Brunei And Muara (4.9043,114.9281)",
+    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+    "Junjongan Rice Field",
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Luagan Lalak",
+    "Menteri Besar Recreational Park",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Tamoi",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-01",
   "first_loc": "Kg Katimahar Agripark",
   "first_locid": "L73999558",
@@ -2320,7 +4648,7 @@
    "Adin Bisa",
    "Badas",
    "Jalan Komersial Kiulap, Bandar Seri Begawan BN-Brunei And Muara (4.9043,114.9281)",
-   "Jalan Mumong 393\u2013425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
+   "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Junjongan Rice Field",
    "Kg Katimahar Agripark",
    "Kg Kulapis-Batong Farm",
@@ -2330,16 +4658,47 @@
    "Tamoi",
    "Wasan Rice field area"
   ],
-  "lifer_no": 27
+  "lifer_no": 27,
+  "world_no": 24
  },
  {
   "common": "Eurasian Tree Sparrow",
   "sci": "Passer montanus",
+  "slug": "eurasian-tree-sparrow",
   "code": "eutspa",
   "order": "Passeriformes",
   "family": "Passeridae",
   "family_common": "Old World Sparrows",
   "taxon_order": 31841.0,
+  "countries": [
+   "Brunei",
+   "Malaysia"
+  ],
+  "abroad": [
+   "Malaysia (Sarawak)"
+  ],
+  "bn": true,
+  "world": {
+   "first_date": "2026-08-01",
+   "first_loc": "Wasan Rice field area",
+   "first_locid": "L23878592",
+   "first_sub": "S378537609",
+   "n_checklists": 20,
+   "max_count": 400,
+   "last_date": "2026-11-30",
+   "sites": [
+    "Kampong Katimahar",
+    "Kuching Riverfront",
+    "Luagan Lalak",
+    "Meragang Beach",
+    "Serasa Beach",
+    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
+    "Taman Rekreasi Persiaran Damuan",
+    "Tamoi",
+    "Tasik Sarubing Recreational Park",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-08-01",
   "first_loc": "Wasan Rice field area",
   "first_locid": "L23878592",
@@ -2358,16 +4717,37 @@
    "Tasik Sarubing Recreational Park",
    "Wasan Rice field area"
   ],
-  "lifer_no": 26
+  "lifer_no": 26,
+  "world_no": 23
  },
  {
   "common": "Grey Wagtail",
   "sci": "Motacilla cinerea",
+  "slug": "grey-wagtail",
   "code": "grywag",
   "order": "Passeriformes",
   "family": "Motacillidae",
   "family_common": "Wagtails and Pipits",
   "taxon_order": 31916.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-10-03",
+   "first_loc": "Kg Kulapis-Batong Farm",
+   "first_locid": "L75782493",
+   "first_sub": "S398546307",
+   "n_checklists": 5,
+   "max_count": 20,
+   "last_date": "2026-12-05",
+   "sites": [
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-10-03",
   "first_loc": "Kg Kulapis-Batong Farm",
   "first_locid": "L75782493",
@@ -2380,16 +4760,39 @@
    "Kg Kulapis-Batong Farm",
    "Wasan Rice field area"
   ],
-  "lifer_no": 83
+  "lifer_no": 83,
+  "world_no": 83
  },
  {
   "common": "Eastern Yellow Wagtail",
   "sci": "Motacilla tschutschensis",
+  "slug": "eastern-yellow-wagtail",
   "code": "eaywag",
   "order": "Passeriformes",
   "family": "Motacillidae",
   "family_common": "Wagtails and Pipits",
   "taxon_order": 31940.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-09-13",
+   "first_loc": "Luagan Lalak",
+   "first_locid": "L3624665",
+   "first_sub": "S392318994",
+   "n_checklists": 5,
+   "max_count": 6,
+   "last_date": "2026-12-02",
+   "sites": [
+    "Kg Katimahar Agripark",
+    "Kg Kulapis-Batong Farm",
+    "Luagan Lalak",
+    "Menteri Besar Recreational Park",
+    "Wasan Rice field area"
+   ]
+  },
   "first_date": "2026-09-13",
   "first_loc": "Luagan Lalak",
   "first_locid": "L3624665",
@@ -2404,6 +4807,7 @@
    "Menteri Besar Recreational Park",
    "Wasan Rice field area"
   ],
-  "lifer_no": 71
+  "lifer_no": 71,
+  "world_no": 69
  }
 ]

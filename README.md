@@ -16,13 +16,21 @@ A plain static site, no framework. `build.py` turns the data and Markdown into H
 | `assets/css`, `assets/js`, `assets/img` | Styles, the species-list filter (`list.js`), the Explore charts and map (`explore.js`), favicon. |
 | `assets/vendor/leaflet` | Leaflet 1.9.4 (BSD-2-Clause), self-hosted for the map. Map tiles © OpenStreetMap contributors (standard tile server, no API key). |
 
+## Brunei / World switch
+The header switch sets `<html data-scope="bn|world">` (remembered in the browser; `?scope=world` in a URL also works). Brunei mode uses my Brunei life-list numbers; World mode adds checklists from outside Brunei and numbers species by first sighting anywhere.
+
 ## Updating
 ```bash
 pip install markdown
 python3 build.py      # rebuilds index.html, species/, explore/, about/, advocacy/, 404.html, sitemap.xml
 ```
 - **New profile:** add `src/species/<slug>.md` (copy an existing one), add photos as `assets/photos/<slug>.jpg` + `-sm.jpg`, rebuild.
-- **New lifer:** update `data/species.json`, rebuild.
+- **New lifer or new checklists:** regenerate the data from my eBird exports, then rebuild:
+  ```bash
+  python3 tools/prepare_data.py --ebird MyEBirdData_confident.csv \
+      --lifelist ebird_BN_life_list_confident.csv --taxonomy ebird_taxonomy.csv
+  python3 build.py
+  ```
 
 Personal eBird locations (addresses, coordinates, postcodes, roadside spots) are shown only as "Private location, <district>".
 

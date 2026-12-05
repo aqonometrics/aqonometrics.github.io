@@ -10,7 +10,7 @@ Inputs
 Output: HTML files written at the repository root (GitHub Pages serves the root of main).
 Run:    python3 build.py
 """
-import json, re, html, datetime, pathlib, shutil
+import json, re, html, datetime, pathlib, shutil, collections
 import markdown
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -99,7 +99,9 @@ def page(title, body, active="", desc="", og_image="", body_class="", head_extra
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(function(){{var s='bn';try{{s=localStorage.getItem('scope')||'bn'}}catch(e){{}}var u=new URLSearchParams(location.search).get('scope');if(u==='bn'||u==='world')s=u;document.documentElement.dataset.scope=s;}})();</script>
 <link rel="stylesheet" href="{v('/assets/css/site.css')}">
+<script src="{v('/assets/js/scope.js')}" defer></script>
 {head_extra}
 </head>
 <body class="{body_class}">
@@ -107,7 +109,12 @@ def page(title, body, active="", desc="", og_image="", body_class="", head_extra
 <header class="masthead">
   <div class="wrap masthead-inner">
     <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span>Afiq Yahya<small>Birding Notebook</small></span></a>
-    <nav class="nav" aria-label="Main">{nav}</nav>
+    <div class="mast-right">
+      <nav class="nav" aria-label="Main">{nav}</nav>
+      <div class="scope-switch" role="group" aria-label="Show sightings from">
+        <button type="button" data-set-scope="bn" aria-pressed="true">Brunei</button><button type="button" data-set-scope="world" aria-pressed="false">World</button>
+      </div>
+    </div>
   </div>
 </header>
 <main id="main">
@@ -140,37 +147,52 @@ def monogram(name):
     return (parts[0][0] + (parts[-1][0] if len(parts) > 1 else "")).upper()
 
 # ---------------------------------------------------------------- data
-species = json.loads((ROOT / "data" / "species.json").read_text())
-for d in species:
-    d["slug"] = slugify(d["common"])
+species = json.loads((ROOT / "data" / "species.json").read_text())   # every confident species, anywhere
 profiles = {}
 for p in sorted((ROOT / "src" / "species").glob("*.md")):
     meta, body = read_md(p)
     profiles[p.stem] = (meta, body)
 
-by_lifer = sorted(species, key=lambda d: d["lifer_no"])
-n_species = len(species)
-n_families = len({d["family"] for d in species})
-n_sites = len({s for d in species for s in d["sites"]})
-latest = by_lifer[-1]
+bn_species = [d for d in species if d["bn"]]
+by_lifer = sorted(bn_species, key=lambda d: d["lifer_no"])
+by_world = sorted(species, key=lambda d: d["world_no"])
+n_species, n_world = len(bn_species), len(species)
+n_families = len({d["family"] for d in bn_species})
+n_families_w = len({d["family"] for d in species})
+n_sites = len({s for d in bn_species for s in d["sites"]})
+n_sites_w = len({s for d in species for s in d["world"]["sites"]})
+n_countries = len({c for d in species for c in d["countries"]})
+
+def dual(bn_html, world_html):
+    """Text that follows the Brunei/World switch."""
+    return f'<span class="scope-bn">{bn_html}</span><span class="scope-world">{world_html}</span>'
 
 # ---------------------------------------------------------------- species pages
+def checklist_link(loc, sub):
+    return "" if is_private(loc) else f' · <a href="https://ebird.org/checklist/{esc(sub)}">eBird checklist</a>'
+
 def record_box(d):
-    loc = public_site(d["first_loc"])
-    chk = "" if is_private(d["first_loc"]) else \
-        f' · <a href="https://ebird.org/checklist/{esc(d["first_sub"])}">eBird checklist</a>'
-    sites = sorted({public_site(s) for s in d["sites"]})
-    return f"""<aside class="record" aria-label="My record">
-  <p class="record-kicker">My record</p>
-  <p class="record-no">Lifer <strong>#{d['lifer_no']}</strong></p>
-  <dl>
-    <dt>First seen</dt><dd>{fmt_date(d['first_date'])}<br><span class="muted">{esc(loc)}{chk}</span></dd>
-    <dt>Checklists</dt><dd>{d['n_checklists']}</dd>
-    <dt>Highest count</dt><dd>{d['max_count'] or '—'}</dd>
-    <dt>Last recorded</dt><dd>{fmt_date(d['last_date'])}</dd>
-    <dt>Sites</dt><dd>{'; '.join(esc(s) for s in sites)}</dd>
-  </dl>
-</aside>"""
+    w = d["world"]
+    if d["bn"]:
+        loc = public_site(d["first_loc"])
+        sites = sorted({public_site(s) for s in d["sites"]})
+        abroad = ""
+        if d["abroad"]:
+            out_sites = sorted({public_site(s) for s in w["sites"]} - set(sites))
+            abroad = (f'<dt>Also seen in</dt><dd>{esc(", ".join(d["abroad"]))}'
+                      f'<br><span class="muted">{"; ".join(esc(s) for s in out_sites)}</span></dd>')
+        head = f'<p class="record-no">Lifer <strong>#{d["lifer_no"]}</strong> <span class="muted">in Brunei · #{d["world_no"]} worldwide</span></p>'
+        rows = (f'<dt>First seen in Brunei</dt><dd>{fmt_date(d["first_date"])}<br><span class="muted">{esc(loc)}{checklist_link(d["first_loc"], d["first_sub"])}</span></dd>'
+                f'<dt>Checklists</dt><dd>{d["n_checklists"]}</dd><dt>Highest count</dt><dd>{d["max_count"] or "—"}</dd>'
+                f'<dt>Last recorded</dt><dd>{fmt_date(d["last_date"])}</dd><dt>Sites in Brunei</dt><dd>{"; ".join(esc(s) for s in sites)}</dd>{abroad}')
+    else:
+        loc = public_site(w["first_loc"])
+        sites = sorted({public_site(s) for s in w["sites"]})
+        head = f'<p class="record-no">World lifer <strong>#{d["world_no"]}</strong></p><p class="muted small">Not yet recorded in Brunei.</p>'
+        rows = (f'<dt>First seen</dt><dd>{fmt_date(w["first_date"])}, {esc(", ".join(d["abroad"]))}<br><span class="muted">{esc(loc)}{checklist_link(w["first_loc"], w["first_sub"])}</span></dd>'
+                f'<dt>Checklists</dt><dd>{w["n_checklists"]}</dd><dt>Highest count</dt><dd>{w["max_count"] or "—"}</dd>'
+                f'<dt>Sites</dt><dd>{"; ".join(esc(s) for s in sites)}</dd>')
+    return f'<aside class="record" aria-label="My record"><p class="record-kicker">My record</p>{head}<dl>{rows}</dl></aside>'
 
 def facts_box(d, meta):
     rows = [("Scientific name", f"<i>{esc(d['sci'])}</i>"),
@@ -183,11 +205,12 @@ def facts_box(d, meta):
     return f'<aside class="facts" aria-label="Quick facts"><p class="record-kicker">Quick facts</p><dl>{dl}</dl></aside>'
 
 def neighbours(d):
-    i = by_lifer.index(d)
-    prev_d = by_lifer[i - 1] if i > 0 else None
-    next_d = by_lifer[i + 1] if i < len(by_lifer) - 1 else None
-    a = f'<a href="/species/{prev_d["slug"]}/">← #{prev_d["lifer_no"]} {esc(prev_d["common"])}</a>' if prev_d else "<span></span>"
-    b = f'<a href="/species/{next_d["slug"]}/">#{next_d["lifer_no"]} {esc(next_d["common"])} →</a>' if next_d else "<span></span>"
+    seq, key, label = (by_lifer, "lifer_no", "") if d["bn"] else (by_world, "world_no", "world ")
+    i = seq.index(d)
+    prev_d = seq[i - 1] if i > 0 else None
+    next_d = seq[i + 1] if i < len(seq) - 1 else None
+    a = f'<a href="/species/{prev_d["slug"]}/">← {label}#{prev_d[key]} {esc(prev_d["common"])}</a>' if prev_d else "<span></span>"
+    b = f'<a href="/species/{next_d["slug"]}/">{label}#{next_d[key]} {esc(next_d["common"])} →</a>' if next_d else "<span></span>"
     return f'<nav class="pager" aria-label="Life list order">{a}{b}</nav>'
 
 def species_page(d):
@@ -201,8 +224,7 @@ def species_page(d):
         hero = f"""<div class="sp-hero sp-hero--empty" style="--tint:{tint(d['order'])}"><span>{monogram(d['common'])}</span>
 <p>Photo to come</p></div>"""
     if body:
-        content = render_md(body)
-        status = ""
+        content, status = render_md(body), ""
     else:
         content = f"""<div class="stub">
 <h2>Profile in progress</h2>
@@ -211,10 +233,11 @@ def species_page(d):
         status = '<span class="pill pill--soft">Profile in progress</span>'
     summary = meta.get("summary", "")
     lede = f'<p class="lede">{esc(summary)}</p>' if summary else ""
+    kicker = f"Lifer #{d['lifer_no']}" if d["bn"] else f"Seen outside Brunei · {esc(', '.join(d['abroad']))}"
     html_body = f"""<article class="species wrap">
   <p class="crumbs"><a href="/species/">All species</a> / {esc(d['family_common'])}</p>
   <header class="sp-head">
-    <p class="kicker">Lifer #{d['lifer_no']} · {esc(d['family_common'])} {status}</p>
+    <p class="kicker">{kicker} · {esc(d['family_common'])} {status}</p>
     <h1>{esc(d['common'])}</h1>
     <p class="sci"><i>{esc(d['sci'])}</i></p>
     {lede}
@@ -228,49 +251,51 @@ def species_page(d):
   </div>
   {neighbours(d)}
 </article>"""
-    desc = summary or f"{d['common']} ({d['sci']}): Afiq Yahya's record in Brunei Darussalam."
+    desc = summary or f"{d['common']} ({d['sci']}): Afiq Yahya's record."
     return page(d["common"], html_body, "Species", desc, img or "")
 
 # ---------------------------------------------------------------- species index
 def card(d, eager=False):
     thumb = photo_path(d["slug"], small=True)
     has = d["slug"] in profiles
-    if thumb:
-        media = f'<img src="{thumb}" alt="" loading="{"eager" if eager else "lazy"}">'
-    else:
-        media = f'<span class="mono" style="--tint:{tint(d["order"])}">{monogram(d["common"])}</span>'
+    media = (f'<img src="{thumb}" alt="" loading="{"eager" if eager else "lazy"}">' if thumb
+             else f'<span class="mono" style="--tint:{tint(d["order"])}">{monogram(d["common"])}</span>')
     badge = '<span class="pill">Full profile</span>' if has else ""
-    return f"""<a class="card" href="/species/{d['slug']}/">
+    abroad = "" if d["bn"] else f'<span class="pill pill--soft">{esc(", ".join(d["abroad"]))}</span>'
+    w = d["world"]
+    bn_no = f"#{d['lifer_no']} · {fmt_date(d['first_date'])}" if d["bn"] else ""
+    w_no = f"#{d['world_no']} · {fmt_date(w['first_date'])}"
+    cls = "card" if d["bn"] else "card world-only"
+    return f"""<a class="{cls}" href="/species/{d['slug']}/">
   <div class="card-media">{media}</div>
   <div class="card-body">
-    <p class="card-no">#{d['lifer_no']} · {fmt_date(d['first_date'])}</p>
+    <p class="card-no">{dual(bn_no, w_no)}</p>
     <h3>{esc(d['common'])}</h3>
     <p class="card-sci"><i>{esc(d['sci'])}</i></p>
     <p class="card-fam">{esc(d['family_common'])}</p>
-    {badge}
+    {badge}{abroad}
   </div>
 </a>"""
 
 def species_index():
-    families = sorted({(d["taxon_order"], d["family_common"]) for d in species})
-    fam_opts = []
-    seen = set()
-    for _, f in sorted(families):
-        if f not in seen:
-            seen.add(f); fam_opts.append(f'<option value="{esc(f)}">{esc(f)}</option>')
+    fam_opts, seen = [], set()
+    for d in sorted(species, key=lambda d: d["taxon_order"]):
+        if d["family_common"] not in seen:
+            seen.add(d["family_common"])
+            fam_opts.append(f'<option value="{esc(d["family_common"])}">{esc(d["family_common"])}</option>')
     data = [{"slug": d["slug"], "common": d["common"], "sci": d["sci"], "family": d["family_common"],
-             "no": d["lifer_no"], "tax": d["taxon_order"], "date": d["first_date"],
+             "no": d["lifer_no"], "wno": d["world_no"], "tax": d["taxon_order"], "bn": d["bn"],
              "profile": d["slug"] in profiles} for d in species]
-    cards = "\n".join(card(d) for d in sorted(species, key=lambda d: -d["lifer_no"]))
+    cards = "\n".join(card(d) for d in sorted(species, key=lambda d: -d["world_no"]))
     body = f"""<section class="wrap page-head">
-  <p class="kicker">Life list · Brunei Darussalam</p>
-  <h1>{n_species} species, confirmed</h1>
-  <p class="lede">Every bird here is one I am confident I saw (or, for a few, heard clearly) in Brunei. Each has a page with my record; the ones marked <span class="pill">Full profile</span> also cover origin, lineage, identification, behaviour and ecological importance.</p>
+  <p class="kicker">Life list · {dual("Brunei Darussalam", "World")}</p>
+  <h1>{dual(f"{n_species} species, confirmed", f"{n_world} species, confirmed")}</h1>
+  <p class="lede">Every bird here is one I am confident I saw (or, for a few, heard clearly) {dual("in Brunei", "in Brunei or on trips abroad")}. Each has a page with my record; the ones marked <span class="pill">Full profile</span> also cover origin, lineage, identification, behaviour and ecological importance.</p>
 </section>
 <section class="wrap">
   <form class="filters" role="search" onsubmit="return false">
     <label class="f-search"><span class="sr">Search species</span><input id="q" type="search" placeholder="Search by name or scientific name" autocomplete="off"></label>
-    <label><span class="sr">Family</span><select id="fam"><option value="">All families ({n_families})</option>{''.join(fam_opts)}</select></label>
+    <label><span class="sr">Family</span><select id="fam"><option value="">All families</option>{''.join(fam_opts)}</select></label>
     <label><span class="sr">Sort</span><select id="sort">
       <option value="new">Newest lifers first</option><option value="old">Oldest lifers first</option>
       <option value="tax">Taxonomic order</option><option value="az">A–Z</option></select></label>
@@ -283,16 +308,19 @@ def species_index():
 </section>
 <script>window.SPECIES = {json.dumps(data, ensure_ascii=False)};</script>
 <script src="{v('/assets/js/list.js')}" defer></script>"""
-    return page("Species", body, "Species", f"All {n_species} bird species Afiq Yahya has confirmed in Brunei Darussalam.")
+    return page("Species", body, "Species", f"All {n_species} bird species Afiq Yahya has confirmed in Brunei Darussalam, and {n_world} worldwide.")
 
 # ---------------------------------------------------------------- home
+def recent_list(seq, key, date_of):
+    return "".join(
+        f'<li><a href="/species/{d["slug"]}/"><span class="r-no">#{d[key]}</span><span class="r-name">{esc(d["common"])}</span><span class="r-date">{fmt_date(date_of(d))}</span></a></li>'
+        for d in seq[-6:][::-1])
+
 def home():
     featured = [d for d in by_lifer if d["slug"] in profiles]
     feat_cards = "\n".join(card(d, eager=True) for d in sorted(featured, key=lambda d: -d["lifer_no"]))
-    recent = by_lifer[-6:][::-1]
-    recent_li = "".join(
-        f'<li><a href="/species/{d["slug"]}/"><span class="r-no">#{d["lifer_no"]}</span><span class="r-name">{esc(d["common"])}</span><span class="r-date">{fmt_date(d["first_date"])}</span></a></li>'
-        for d in recent)
+    recent_bn = recent_list(by_lifer, "lifer_no", lambda d: d["first_date"])
+    recent_w = recent_list(by_world, "world_no", lambda d: d["world"]["first_date"])
     hero_img = photo_path("northern-pintail")
     body = f"""<section class="hero">
   <img class="hero-img" src="{hero_img}" alt="Northern Pintail on a flooded paddy at Wasan, Brunei">
@@ -301,21 +329,22 @@ def home():
     <p class="kicker kicker--light">Birding Notebook · Brunei Darussalam</p>
     <h1>Paddies, peat swamps and the birds that pass through.</h1>
     <p>I am Afiq Yahya. I record every bird I can confirm in Brunei, and write about what each one is, where it comes from and why it matters here.</p>
-    <p class="hero-cta"><a class="btn" href="/species/">Explore the {n_species} species</a> <a class="btn btn--ghost" href="/advocacy/">Why it matters</a></p>
+    <p class="hero-cta"><a class="btn" href="/species/">Explore the {dual(n_species, n_world)} species</a> <a class="btn btn--ghost" href="/advocacy/">Why it matters</a></p>
   </div>
   <p class="hero-credit">Northern Pintail, Wasan · my 100th Brunei species</p>
 </section>
 <section class="wrap" aria-label="Life list in numbers"><div class="stats">
-  <div><strong>{n_species}</strong><span>species confirmed</span></div>
-  <div><strong>{n_families}</strong><span>bird families</span></div>
-  <div><strong>{n_sites}</strong><span>places birded</span></div>
+  <div><strong>{dual(n_species, n_world)}</strong><span>species confirmed{dual("", f" · {n_countries} countries")}</span></div>
+  <div><strong>{dual(n_families, n_families_w)}</strong><span>bird families</span></div>
+  <div><strong>{dual(n_sites, n_sites_w)}</strong><span>places birded</span></div>
   <div><strong>Jul 2026</strong><span>birding properly since</span></div>
 </div></section>
 <section class="wrap split">
   <div>
-    <p class="kicker">Latest lifers</p>
+    <p class="kicker">Latest lifers · {dual("Brunei", "World")}</p>
     <h2>New to the list</h2>
-    <ol class="recent">{recent_li}</ol>
+    <ol class="recent scope-bn">{recent_bn}</ol>
+    <ol class="recent scope-world">{recent_w}</ol>
     <p><a href="/species/">See the full list →</a></p>
   </div>
   <div class="callout">
@@ -332,52 +361,54 @@ def home():
 </section>"""
     return page("", body, "Home", og_image=hero_img or "", body_class="home")
 
-
 # ---------------------------------------------------------------- explore
 def explore():
     sites = json.loads((ROOT / "data" / "sites.json").read_text())
-    names = {d["slug"]: d["common"] for d in species}
-    lifers = [{"no": d["lifer_no"], "name": d["common"], "slug": d["slug"], "date": d["first_date"]} for d in by_lifer]
-    fam = {}
-    for d in species:
-        fam.setdefault(d["family_common"], {"family": d["family_common"], "sci": d["family"], "n": 0, "tax": d["taxon_order"]})
-        fam[d["family_common"]]["n"] += 1
-        fam[d["family_common"]]["tax"] = min(fam[d["family_common"]]["tax"], d["taxon_order"])
-    fams = sorted(fam.values(), key=lambda f: (-f["n"], f["tax"]))
-    payload = {"lifers": lifers, "sites": sites["sites"], "names": names, "families": fams}
-    fam_rows = "".join(f'<tr><td>{esc(f["family"])} (<i>{esc(f["sci"])}</i>)</td><td>{f["n"]}</td></tr>' for f in fams)
-    life_rows = "".join(f'<tr><td>{d["no"]}</td><td>{fmt_date(d["date"])}</td><td><a href="/species/{d["slug"]}/">{esc(d["name"])}</a></td></tr>' for d in lifers)
+    sp = [{"slug": d["slug"], "name": d["common"], "family": d["family_common"], "fsci": d["family"],
+           "tax": d["taxon_order"], "bn": d["bn"], "no": d["lifer_no"], "date": d["first_date"] if d["bn"] else None,
+           "wno": d["world_no"], "wdate": d["world"]["first_date"]} for d in species]
+    payload = {"species": sp, "sites": sites["sites"]}
+
+    def fam_table(rows):
+        fam = collections.Counter((d["family_common"], d["family"]) for d in rows)
+        trs = "".join(f'<tr><td>{esc(f)} (<i>{esc(s)}</i>)</td><td>{n}</td></tr>' for (f, s), n in sorted(fam.items(), key=lambda x: (-x[1], x[0][0])))
+        return f'<table><thead><tr><th>Family</th><th>Species</th></tr></thead><tbody>{trs}</tbody></table>'
+
+    def life_table(seq, key, date_of):
+        trs = "".join(f'<tr><td>{d[key]}</td><td>{fmt_date(date_of(d))}</td><td><a href="/species/{d["slug"]}/">{esc(d["common"])}</a></td></tr>' for d in seq)
+        return f'<table><thead><tr><th>#</th><th>First seen</th><th>Species</th></tr></thead><tbody>{trs}</tbody></table>'
+
     body = f"""<section class="wrap page-head">
-  <p class="kicker">Explore</p>
+  <p class="kicker">Explore · {dual("Brunei", "World")}</p>
   <h1>My list, three ways</h1>
-  <p class="lede">See how the list grew, where each bird was found, and which families make up the {n_species} species. Hover or tap anything to see the detail, then click through to the species pages.</p>
+  <p class="lede">See how the list grew, where each bird was found, and which families make up the {dual(f"{n_species} Brunei species", f"{n_world} species I have seen anywhere")}. Hover or tap anything to see the detail, then click through to the species pages. Use the Brunei / World switch at the top of the page to change what is shown.</p>
 </section>
 
 <section class="wrap ex-block" id="growth">
   <div class="ex-head"><div><p class="kicker">1 · Over time</p><h2>How the list grew</h2></div>
   <p class="ex-note">Each step is a new species. The flat stretches are weeks without a lifer, and the steep runs are new habitats or the start of migration season.</p></div>
-  <div class="chart-card"><p class="chart-title">Brunei species confirmed, cumulative</p><div id="growth-chart" class="chart" role="img" aria-label="Step chart of cumulative species confirmed from May to December 2026"></div></div>
-  <details class="table-view"><summary>View as table</summary><table><thead><tr><th>#</th><th>First seen</th><th>Species</th></tr></thead><tbody>{life_rows}</tbody></table></details>
+  <div class="chart-card"><p class="chart-title">{dual("Brunei species confirmed, cumulative", "Species confirmed worldwide, cumulative")}</p><div id="growth-chart" class="chart" role="img" aria-label="Step chart of cumulative species confirmed from May to December 2026"></div></div>
+  <details class="table-view"><summary>View as table</summary><div class="scope-bn">{life_table(by_lifer, "lifer_no", lambda d: d["first_date"])}</div><div class="scope-world">{life_table(by_world, "world_no", lambda d: d["world"]["first_date"])}</div></details>
 </section>
 
 <section class="wrap ex-block" id="map">
   <div class="ex-head"><div><p class="kicker">2 · By place</p><h2>Where I find them</h2></div>
-  <p class="ex-note">Each circle is a place I have birded, sized by how many species I have recorded there. Click a circle to see the species. Positions are rounded to about 1 km, and {sites["private_count"]} private or roadside locations are not shown.</p></div>
-  <div class="map-wrap"><div id="site-map" class="map" aria-label="Map of birding sites in Brunei"></div><aside id="site-panel" class="site-panel" aria-live="polite"><p class="muted">Select a site on the map to see the species recorded there.</p></aside></div>
+  <p class="ex-note">Each circle is a place I have birded, sized by how many species I have recorded there. Click a circle to see the species. Positions are rounded to about 1 km, and {dual(sites["private_count"], sites["private_count_world"])} private or roadside locations are not shown.</p></div>
+  <div class="map-wrap"><div id="site-map" class="map" aria-label="Map of birding sites"></div><aside id="site-panel" class="site-panel" aria-live="polite"><p class="muted">Select a site on the map to see the species recorded there.</p></aside></div>
 </section>
 
 <section class="wrap ex-block" id="families">
   <div class="ex-head"><div><p class="kicker">3 · By family</p><h2>Who is on the list</h2></div>
-  <p class="ex-note">{n_families} bird families so far. Herons and egrets lead, because so much of my birding is on paddies. Click a bar to open the species list filtered to that family.</p></div>
+  <p class="ex-note">{dual(n_families, n_families_w)} bird families so far. Herons and egrets lead, because so much of my birding is on paddies. Click a bar to open the species list filtered to that family.</p></div>
   <div class="chart-card"><p class="chart-title">Species per family (top 15)</p><div id="family-chart" class="chart" role="img" aria-label="Bar chart of species per bird family"></div></div>
-  <details class="table-view"><summary>View all {n_families} families as a table</summary><table><thead><tr><th>Family</th><th>Species</th></tr></thead><tbody>{fam_rows}</tbody></table></details>
+  <details class="table-view"><summary>View all families as a table</summary><div class="scope-bn">{fam_table(bn_species)}</div><div class="scope-world">{fam_table(species)}</div></details>
 </section>
 <div id="tip" class="tip" role="tooltip" hidden></div>
 <script>window.EXPLORE = {json.dumps(payload, ensure_ascii=False)};</script>
 <script src="/assets/vendor/leaflet/leaflet.js" defer></script>
 <script src="{v('/assets/js/explore.js')}" defer></script>"""
     head = '<link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css">'
-    return page("Explore", body, "Explore", f"Interactive views of Afiq Yahya's {n_species} Brunei bird species: growth over time, map of sites, families.", head_extra=head)
+    return page("Explore", body, "Explore", f"Interactive views of Afiq Yahya's bird list: growth over time, map of sites, families.", head_extra=head)
 
 # ---------------------------------------------------------------- simple pages
 def md_page(name, active, kicker):
@@ -416,7 +447,7 @@ def main():
     urls = ["/", "/species/", "/explore/", "/about/", "/advocacy/"] + [f"/species/{d['slug']}/" for d in species]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"<url><loc>{BASE_URL}{u}</loc></url>\n" for u in urls) + "</urlset>\n")
-    print(f"Built {len(species)} species pages ({len(profiles)} full profiles), {n_families} families, {n_sites} sites.")
+    print(f"Built {len(species)} species pages ({n_species} Brunei + {n_world - n_species} abroad; {len(profiles)} full profiles), {n_families}/{n_families_w} families, {n_sites}/{n_sites_w} sites.")
 
 if __name__ == "__main__":
     main()
