@@ -205,3 +205,4 @@ sup + sup::before { content: ","; }
   .map { height: 420px; }
   .site-panel { border-left: 0; border-top: 1px solid var(--line); max-height: 360px; }
 }
+.osm-tiles { filter: grayscale(0.85) contrast(0.92) brightness(1.04); }

@@ -14,7 +14,7 @@ A plain static site, no framework. `build.py` turns the data and Markdown into H
 | `src/pages/about.md`, `src/pages/advocacy.md` | The About and Advocacy pages. |
 | `assets/photos/<slug>.jpg` and `<slug>-sm.jpg` | My photos (1600 px and 640 px). A species gets a photo when both files exist. |
 | `assets/css`, `assets/js`, `assets/img` | Styles, the species-list filter (`list.js`), the Explore charts and map (`explore.js`), favicon. |
-| `assets/vendor/leaflet` | Leaflet 1.9.4 (BSD-2-Clause), self-hosted for the map. Map tiles © OpenStreetMap contributors, © CARTO. |
+| `assets/vendor/leaflet` | Leaflet 1.9.4 (BSD-2-Clause), self-hosted for the map. Map tiles © OpenStreetMap contributors (standard tile server, no API key). |
 
 ## Updating
 ```bash
