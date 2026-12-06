@@ -153,6 +153,7 @@ for p in sorted((ROOT / "src" / "species").glob("*.md")):
     meta, body = read_md(p)
     profiles[p.stem] = (meta, body)
 
+GALLERY = json.loads((ROOT / "data" / "gallery.json").read_text()) if (ROOT / "data" / "gallery.json").exists() else {}
 bn_species = [d for d in species if d["bn"]]
 by_lifer = sorted(bn_species, key=lambda d: d["lifer_no"])
 by_world = sorted(species, key=lambda d: d["world_no"])
@@ -222,6 +223,23 @@ def neighbours(d):
     b = f'<a href="/species/{next_d["slug"]}/">{label}#{next_d[key]} {esc(next_d["common"])} →</a>' if next_d else "<span></span>"
     return f'<nav class="pager" aria-label="Life list order">{a}{b}</nav>'
 
+def gallery_section(d):
+    items = GALLERY.get(d["slug"], [])
+    if not items:
+        return ""
+    figs = []
+    for i, it in enumerate(items):
+        full = f'/assets/gallery/{d["slug"]}/{it["src"]}.jpg'
+        thumb = f'/assets/gallery/{d["slug"]}/{it["src"]}-t.jpg'
+        when = fmt_date(it["date"]) if it.get("date") else ""
+        figs.append(f'<li class="g-item"><a href="{full}" data-index="{i}" data-w="{it["w"]}" data-h="{it["h"]}" data-date="{esc(when)}">'
+                    f'<img src="{thumb}" alt="{esc(d["common"])}, photo {i + 1} of {len(items)}" loading="lazy"></a></li>')
+    return f"""<section class="gallery" aria-label="Photo gallery">
+  <div class="g-head"><h2>Gallery</h2><p class="muted">{len(items)} more photo{"s" if len(items) != 1 else ""} by me · click to enlarge</p>
+    <div class="g-nav"><button type="button" class="g-prev" aria-label="Scroll gallery left">←</button><button type="button" class="g-next" aria-label="Scroll gallery right">→</button></div></div>
+  <ul class="g-track">{''.join(figs)}</ul>
+</section>"""
+
 def species_page(d):
     meta, body = profiles.get(d["slug"], ({}, None))
     img = photo_path(d["slug"])
@@ -229,6 +247,8 @@ def species_page(d):
     if img:
         hero = f"""<figure class="sp-hero"><img src="{img}" alt="{esc(d['common'])} photographed by Afiq Yahya" width="1600">
 <figcaption>{esc(meta.get('photo_caption', ''))} <span class="credit">© Afiq Yahya</span></figcaption></figure>"""
+        if d["slug"] in GALLERY:
+            hero = hero.replace('<figure class="sp-hero">', '<figure class="sp-hero has-gallery">')
     else:
         hero = f"""<div class="sp-hero sp-hero--empty" style="--tint:{tint(d['order'])}"><span>{monogram(d['common'])}</span>
 <p>Photo to come</p></div>"""
@@ -258,9 +278,12 @@ def species_page(d):
     </div>
     <div class="sp-side">{press_box(meta)}{record_box(d)}{facts_box(d, meta)}</div>
   </div>
+  {gallery_section(d)}
   {neighbours(d)}
 </article>"""
     desc = summary or f"{d['common']} ({d['sci']}): Afiq Yahya's record."
+    if d["slug"] in GALLERY:
+        html_body += f'<script src="{v("/assets/js/gallery.js")}" defer></script>'
     return page(d["common"], html_body, "Species", desc, img or "")
 
 # ---------------------------------------------------------------- species index

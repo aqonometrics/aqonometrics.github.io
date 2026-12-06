@@ -12,7 +12,8 @@ A plain static site, no framework. `build.py` turns the data and Markdown into H
 | `data/sites.json` | Public birding sites for the Explore map: coordinates rounded to ~1 km, species per site. Private/roadside locations are excluded. |
 | `src/species/<slug>.md` | Full species profiles: front matter (status, size, IUCN, photo caption, summary) + Markdown sections with footnote sources. |
 | `src/pages/about.md`, `src/pages/advocacy.md` | The About and Advocacy pages. |
-| `assets/photos/<slug>.jpg` and `<slug>-sm.jpg` | My photos (1600 px and 640 px). A species gets a photo when both files exist. |
+| `assets/photos/<slug>.jpg` and `<slug>-sm.jpg` | Featured photo per species, cropped on the bird (1600 px and 640 px). Used on the species page and as the card thumbnail. |
+| `assets/gallery/<slug>/NN.jpg` + `NN-t.jpg`, `data/gallery.json` | The rest of my photos of each species, shown in the Gallery strip and lightbox on its page. |
 | `assets/css`, `assets/js`, `assets/img` | Styles, the species-list filter (`list.js`), the Explore charts and map (`explore.js`), favicon. |
 | `assets/vendor/leaflet` | Leaflet 1.9.4 (BSD-2-Clause), self-hosted for the map. Map tiles © OpenStreetMap contributors (standard tile server, no API key). |
 
@@ -24,6 +25,7 @@ The header switch sets `<html data-scope="bn|world">` (remembered in the browser
 pip install markdown
 python3 build.py      # rebuilds index.html, species/, explore/, about/, advocacy/, 404.html, sitemap.xml
 ```
+- **New photos:** add them to `1 - website/Species/<Common Name>/` on my Mac, set the featured pick in `picks.json`, run `tools/process_photos.py`, copy the outputs in (see the script's header), rebuild.
 - **New profile:** add `src/species/<slug>.md` (copy an existing one), add photos as `assets/photos/<slug>.jpg` + `-sm.jpg`, rebuild.
 - **New lifer or new checklists:** regenerate the data from my eBird exports, then rebuild:
   ```bash
