@@ -5,7 +5,7 @@
    "lat": 4.84,
    "lon": 114.83,
    "bn": true,
-   "n": 53,
+   "n": 54,
    "species": [
     "ashy-tailorbird",
     "asian-glossy-starling",
@@ -21,6 +21,7 @@
     "chestnut-munia",
     "cinnamon-bittern",
     "collared-kingfisher",
+    "common-moorhen",
     "common-myna",
     "common-sandpiper",
     "dusky-munia",
@@ -67,8 +68,9 @@
    "lat": 4.8,
    "lon": 114.82,
    "bn": true,
-   "n": 39,
+   "n": 40,
    "species": [
+    "asian-glossy-starling",
     "barn-swallow",
     "black-crowned-night-heron",
     "black-winged-kite",
