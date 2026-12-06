@@ -1,4 +1,4 @@
-# aqonometrics.github.io — Birding Notebook
+# aqonometrics.github.io — Birding Journal
 
 Afiq Yahya's confirmed bird sightings in Brunei Darussalam, with species profiles and wetland advocacy.
 Live at **https://aqonometrics.github.io**.

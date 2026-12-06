@@ -14,7 +14,7 @@ import json, re, html, datetime, pathlib, shutil, collections
 import markdown
 
 ROOT = pathlib.Path(__file__).resolve().parent
-SITE_NAME = "Afiq Yahya · Birding Notebook"
+SITE_NAME = "Afiq Yahya · Birding Journal"
 BASE_URL = "https://aqonometrics.github.io"
 START_DATE = "20 July 2026"
 
@@ -108,7 +108,7 @@ def page(title, body, active="", desc="", og_image="", body_class="", head_extra
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
   <div class="wrap masthead-inner">
-    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span>Afiq Yahya<small>Birding Notebook</small></span></a>
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span>Afiq Yahya<small>Birding Journal</small></span></a>
     <div class="mast-right">
       <nav class="nav" aria-label="Main">{nav}</nav>
       <div class="scope-switch" role="group" aria-label="Show sightings from">
@@ -335,7 +335,7 @@ def home():
   <img class="hero-img" src="{hero_img}" alt="Northern Pintail on a flooded paddy at Wasan, Brunei">
   <div class="hero-shade"></div>
   <div class="wrap hero-text">
-    <p class="kicker kicker--light">Birding Notebook · Brunei Darussalam</p>
+    <p class="kicker kicker--light">Birding Journal · Brunei Darussalam</p>
     <h1>Paddies, peat swamps and the birds that pass through.</h1>
     <p>I am Afiq Yahya. I record every bird I can confirm in Brunei, and write about what each one is, where it comes from and why it matters here.</p>
     <p class="hero-cta"><a class="btn" href="/species/">Explore the {dual(n_species, n_world)} species</a> <a class="btn btn--ghost" href="/advocacy/">Why it matters</a></p>
