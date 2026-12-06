@@ -304,3 +304,8 @@ body.lb-open { overflow: hidden; }
 }
 .card-media { position: relative; overflow: hidden; }
 .card-media img { position: absolute; inset: 0; }
+.gw-compare { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+.gw-compare h3 { margin: 0 0 10px; font-size: 1.15rem; }
+.gw-compare ul { margin: 0; padding-left: 1.1em; }
+.gw-compare li { margin-bottom: 8px; }
+.gw-visitors-note { margin: 16px 0 0; max-width: 70ch; }

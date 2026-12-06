@@ -524,6 +524,30 @@ def goose_watch():
   </table></div>
 </section>
 
+<section class="wrap ex-block" id="visitors">
+  <div class="ex-head"><div><p class="kicker">Visitors, not invaders</p><h2>Why these geese are not an invasive species</h2></div>
+  <p class="ex-note">“Non-native” and “invasive” are often confused. They mean different things.</p></div>
+  <div class="gw-compare">
+    <div class="callout">
+      <h3>An invasive species</h3>
+      <ul>
+        <li><strong>Is brought in by people</strong>, on purpose or by accident: as pets, with crops or on ships.</li>
+        <li><strong>Settles and breeds</strong> in its new home.</li>
+        <li><strong>Spreads and causes harm</strong> to native wildlife, farming or people.</li>
+      </ul>
+    </div>
+    <div class="callout">
+      <h3>These five geese</h3>
+      <ul>
+        <li><strong>Arrived on their own</strong>, on a natural if unusual migration. Birds like this are called vagrants: wild birds far outside their normal range.</li>
+        <li><strong>Cannot breed here.</strong> The species nests only on Arctic tundra, so they cannot settle and multiply in Brunei.</li>
+        <li><strong>Are only staying a while.</strong> They will fly north again, and a family grazing harvested paddy for a few months does no meaningful harm.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="gw-visitors-note">The species is native to the Arctic and East Asia. In Brunei these birds are <strong>rare migratory visitors</strong>, a natural event worth protecting, not pests to be removed.</p>
+</section>
+
 <section class="wrap split gw-split">
   <div class="prose">
     <p class="kicker">If you go to see them</p>
