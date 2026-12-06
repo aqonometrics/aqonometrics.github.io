@@ -91,6 +91,15 @@
    "site": "Kulapis-Batong Farm",
    "behaviour": "Roosting",
    "by": "Afiq"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "15:23",
+   "minutes": 47,
+   "count": 5,
+   "site": "Kulapis-Batong Farm",
+   "behaviour": "Foraging, then flew to usual roost",
+   "by": "Afiq"
   }
  ]
 }
