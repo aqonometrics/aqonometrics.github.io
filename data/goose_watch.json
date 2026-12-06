@@ -1,0 +1,96 @@
+{
+ "updated": "2026-12-06",
+ "departed": null,
+ "visits": [
+  {
+   "date": "2026-12-01",
+   "time": "16:50",
+   "minutes": 14,
+   "count": 5,
+   "site": "Kulapis-Batong Farm",
+   "behaviour": "Feeding, then flew off",
+   "by": "Afiq"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "07:00",
+   "minutes": 38,
+   "count": 0,
+   "site": "Kulapis-Batong Farm",
+   "behaviour": "",
+   "by": "Afiq"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "08:30",
+   "minutes": 50,
+   "count": 0,
+   "site": "Wasan Rice Fields",
+   "behaviour": "",
+   "by": "Afiq"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "16:24",
+   "minutes": 55,
+   "count": 0,
+   "site": "Kulapis-Batong Farm",
+   "behaviour": "",
+   "by": "Afiq"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "16:24",
+   "minutes": 98,
+   "count": 5,
+   "site": "Kulapis-Batong Farm",
+   "behaviour": "Foraging; calling",
+   "by": "Afiq"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "16:32",
+   "minutes": 83,
+   "count": 5,
+   "site": "Kulapis-Batong Farm",
+   "behaviour": "Flew in and landed; probably roosting",
+   "by": "Afiq"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "07:54",
+   "minutes": 69,
+   "count": 5,
+   "site": "Kulapis-Batong Farm",
+   "behaviour": "",
+   "by": "Another birder"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "16:34",
+   "minutes": 20,
+   "count": 5,
+   "site": "Kulapis-Batong Farm",
+   "behaviour": "Roosting",
+   "by": "Afiq"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "07:00",
+   "minutes": 25,
+   "count": 5,
+   "site": "Kulapis-Batong Farm",
+   "behaviour": "Roosting; on high alert when approached",
+   "by": "Afiq"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "08:34",
+   "minutes": 10,
+   "count": 5,
+   "site": "Kulapis-Batong Farm",
+   "behaviour": "Roosting",
+   "by": "Afiq"
+  }
+ ]
+}

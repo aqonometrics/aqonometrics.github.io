@@ -76,7 +76,7 @@ def render_md(body):
     return out
 
 # ---------------------------------------------------------------- layout
-NAV = [("Home", "/"), ("Species", "/species/"), ("Explore", "/explore/"), ("Advocacy", "/advocacy/"), ("About", "/about/")]
+NAV = [("Home", "/"), ("Species", "/species/"), ("Explore", "/explore/"), ("Goose Watch", "/goose-watch/"), ("Advocacy", "/advocacy/"), ("About", "/about/")]
 INSTAGRAM = "pwoddiibordie"
 
 def page(title, body, active="", desc="", og_image="", body_class="", head_extra=""):
@@ -360,7 +360,7 @@ def home():
     <p class="kicker">In the news · December 2026</p>
     <h2>Arctic geese on a Brunei paddy</h2>
     <p>Five Greater White-fronted Geese from the Arctic spent weeks on a harvested paddy at Kulapis-Batong, a probable first for Brunei. The find made national news, and the <em>Borneo Bulletin</em> interviewed me about it.</p>
-    <p class="callout-links"><a href="https://borneobulletin.com.bn/arctic-geese-spotted-in-batong/" rel="noopener">Read the Borneo Bulletin story ↗</a><a href="/species/greater-white-fronted-goose/">Read the species profile →</a></p>
+    <p class="callout-links"><a href="/goose-watch/">Follow Goose Watch →</a><a href="https://borneobulletin.com.bn/arctic-geese-spotted-in-batong/" rel="noopener">Read the Borneo Bulletin story ↗</a><a href="/species/greater-white-fronted-goose/">Read the species profile →</a></p>
   </div>
 </section>
 <section class="wrap">
@@ -419,6 +419,113 @@ def explore():
     head = '<link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css">'
     return page("Explore", body, "Explore", f"Interactive views of Afiq Yahya's bird list: growth over time, map of sites, families.", head_extra=head)
 
+# ---------------------------------------------------------------- goose watch
+def short_date(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f"{d.day} {d.strftime('%b')}"
+
+def goose_watch():
+    gw = json.loads((ROOT / "data" / "goose_watch.json").read_text())
+    visits = gw["visits"]
+    seen = [x for x in visits if (x["count"] or 0) > 0]
+    first, last = seen[0], seen[-1]
+    misses = [x for x in visits if x["count"] == 0 and (x["date"], x["time"] or "") > (last["date"], last["time"] or "")]
+    if gw.get("departed"):
+        status, note, cls = "Departed", f"Judged to have left by {fmt_date(gw['departed'])}.", "gw-status--gone"
+    elif len(misses) >= 2:
+        status, note, cls = "Not seen lately", "Missed on my last checks. They may have moved fields, or begun their journey north.", "gw-status--maybe"
+    else:
+        status, note, cls = "Present", "All five still here at the last check.", "gw-status--here"
+    span = (datetime.date.fromisoformat(last["date"]) - datetime.date.fromisoformat(first["date"])).days + 1
+    last_n = last["count"]
+
+    # day strip: every date from the first sighting to the latest record
+    by_day = collections.defaultdict(list)
+    for x in visits:
+        by_day[x["date"]].append(x)
+    d0, d1 = datetime.date.fromisoformat(first["date"]), datetime.date.fromisoformat(visits[-1]["date"])
+    cells = []
+    for i in range((d1 - d0).days + 1):
+        d = d0 + datetime.timedelta(days=i)
+        xs = by_day.get(d.isoformat(), [])
+        best = max((x["count"] or 0 for x in xs), default=None)
+        if best is None:
+            k, lab = "none", "no check"
+        elif best >= 5:
+            k, lab = "all", "all 5 seen"
+        elif best > 0:
+            k, lab = "some", f"{best} of 5 seen"
+        else:
+            k, lab = "miss", "searched, not seen"
+        cells.append(f'<li class="gw-day gw-day--{k}" title="{d.day} {d.strftime("%b")}: {lab}"><span class="gw-day-n">{d.day}</span><span class="sr">{d.strftime("%B")}: {lab}</span></li>')
+    strip = "".join(cells)
+
+    def dots(n):
+        if n is None:
+            return "—"
+        return ('<span class="gw-dots" aria-label="' + f"{n} of 5" + '">' + "".join(
+            f'<i class="{"on" if i < n else ""}"></i>' for i in range(5)) + f'</span> <span class="gw-n">{n}</span>')
+    rows = "".join(
+        f'<tr><td>{short_date(x["date"])}</td><td>{esc(x["time"] or "")}</td><td>{dots(x["count"])}</td>'
+        f'<td>{esc(x["site"])}</td><td>{esc(x["behaviour"]) or ("Searched, not found" if x["count"] == 0 else "")}</td>'
+        f'<td>{esc(x["by"])}</td></tr>'
+        for x in reversed(visits))
+    n_checks, n_seen = len(visits), len(seen)
+
+    body = f"""<section class="wrap page-head">
+  <p class="kicker">Goose Watch · Kulapis-Batong, Brunei-Muara</p>
+  <h1>Goose Watch</h1>
+  <p class="lede">Five Greater White-fronted Geese from the Arctic have been spending the northern winter on paddy fields in Brunei since about November 2026, the first known record for Brunei. I check on them about twice a week to learn how long they stay and when they leave.</p>
+</section>
+<section class="wrap" aria-label="Current status"><div class="stats gw-stats">
+  <div class="gw-status {cls}"><strong>{status}</strong><span>{note}</span></div>
+  <div><strong>{short_date(last["date"])}</strong><span>last confirmed{f", {last['time']}" if last["time"] else ""} · {last_n} of 5</span></div>
+  <div><strong>{span}</strong><span>days on record, since {short_date(first["date"])}</span></div>
+  <div><strong>{n_seen}<small> / {n_checks}</small></strong><span>checks with geese present</span></div>
+</div>
+<p class="muted small gw-updated">Updated {fmt_date(gw["updated"])}. Exact locations are not published.</p></section>
+
+<section class="wrap ex-block">
+  <div class="ex-head"><div><p class="kicker">Day by day</p><h2>Every day since they were found</h2></div>
+  <p class="ex-note">One square per day. On some days the geese were present but roosting out of sight, so a missed check does not always mean they had gone.</p></div>
+  <ol class="gw-strip">{strip}</ol>
+  <ul class="gw-key"><li><i class="gw-day--all"></i>All 5 seen</li><li><i class="gw-day--some"></i>Some seen</li><li><i class="gw-day--miss"></i>Searched, not seen</li><li><i class="gw-day--none"></i>No check</li></ul>
+</section>
+
+<section class="wrap ex-block">
+  <div class="ex-head"><div><p class="kicker">The log</p><h2>Every check, newest first</h2></div>
+  <p class="ex-note">Counts out of five. Checks by other birders are included where I know the result; unverified reports are left out.</p></div>
+  <div class="gw-table-wrap"><table class="gw-table">
+    <thead><tr><th>Date</th><th>Time</th><th>Count</th><th>Site</th><th>What they were doing</th><th>Recorded by</th></tr></thead>
+    <tbody>{rows}</tbody>
+  </table></div>
+</section>
+
+<section class="wrap split gw-split">
+  <div class="prose">
+    <p class="kicker">If you go to see them</p>
+    <h2>Watch from a distance</h2>
+    <ul>
+      <li><strong>Stay at least 100 m away.</strong> At about 80 m the geese stop feeding and go on alert. Watch from your car or from the edge of the field.</li>
+      <li><strong>Never flush them.</strong> Every flight burns the reserves they need for the journey home.</li>
+      <li><strong>Mornings are for resting.</strong> They roost early in the day, so keep visits short and quiet.</li>
+      <li><strong>Don't feed, chase or catch them</strong>, and keep dogs away.</li>
+      <li><strong>This is a working farm.</strong> Keep to the bunds and respect the people who farm there.</li>
+    </ul>
+    <p>If you see them, or if you notice they have gone, please <a href="https://www.instagram.com/{INSTAGRAM}/">message me on Instagram</a> or add your sighting to <a href="https://ebird.org">eBird</a>.</p>
+  </div>
+  <div class="callout">
+    <p class="kicker">The story</p>
+    <h2>Arctic geese on a Brunei paddy</h2>
+    <p>I found the five on 1 December 2026, feeding on a harvested paddy at Kulapis-Batong. Experienced local birders helped confirm the identification, and the record made national news. One of the five is a young bird travelling with its family, which is typical of this species.</p>
+    <p class="callout-links"><a href="/species/greater-white-fronted-goose/">Read the species profile →</a><a href="https://borneobulletin.com.bn/arctic-geese-spotted-in-batong/" rel="noopener">Borneo Bulletin story ↗</a></p>
+  </div>
+</section>"""
+    img = photo_path("greater-white-fronted-goose")
+    return page("Goose Watch", body, "Goose Watch",
+                "Tracking five Greater White-fronted Geese from the Arctic during their stay in Brunei: status, day-by-day log and how to watch them responsibly.",
+                img or "")
+
 # ---------------------------------------------------------------- simple pages
 def md_page(name, active, kicker):
     meta, body = read_md(ROOT / "src" / "pages" / f"{name}.md")
@@ -450,10 +557,11 @@ def main():
     for d in species:
         write(f"species/{d['slug']}/index.html", species_page(d))
     write("explore/index.html", explore())
+    write("goose-watch/index.html", goose_watch())
     write("about/index.html", md_page("about", "About", "About me"))
     write("advocacy/index.html", md_page("advocacy", "Advocacy", "Advocacy"))
     write("404.html", not_found())
-    urls = ["/", "/species/", "/explore/", "/about/", "/advocacy/"] + [f"/species/{d['slug']}/" for d in species]
+    urls = ["/", "/species/", "/explore/", "/goose-watch/", "/about/", "/advocacy/"] + [f"/species/{d['slug']}/" for d in species]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"<url><loc>{BASE_URL}{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     print(f"Built {len(species)} species pages ({n_species} Brunei + {n_world - n_species} abroad; {len(profiles)} full profiles), {n_families}/{n_families_w} families, {n_sites}/{n_sites_w} sites.")

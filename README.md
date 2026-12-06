@@ -32,6 +32,13 @@ python3 build.py      # rebuilds index.html, species/, explore/, about/, advocac
   python3 build.py
   ```
 
+- **Goose Watch** (`/goose-watch/`): the page reads `data/goose_watch.json`, made from my Greater White-fronted Goose observation log. After adding a visit to the spreadsheet:
+  ```bash
+  python3 tools/goose_watch.py "GWFG observation log.xlsx"          # add --departed YYYY-MM-DD once they have gone
+  python3 build.py
+  ```
+  Only date, time, count, site name, behaviour and "Afiq / Another birder" are published. Coordinates, notes, other observers' names and unverified reports stay in the spreadsheet.
+
 Personal eBird locations (addresses, coordinates, postcodes, roadside spots) are shown only as "Private location, <district>".
 
 Photographs © Afiq Yahya, all rights reserved. Text sources are cited on each page.
