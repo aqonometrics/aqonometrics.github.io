@@ -76,7 +76,7 @@ def render_md(body):
     return out
 
 # ---------------------------------------------------------------- layout
-NAV = [("Home", "/"), ("Species", "/species/"), ("Explore", "/explore/"), ("Goose Watch", "/goose-watch/"), ("Advocacy", "/advocacy/"), ("Resources", "/resources/"), ("About", "/about/")]
+NAV = [("Home", "/"), ("Life List", "/species/"), ("Life Map", "/explore/"), ("Goose Watch", "/goose-watch/"), ("Advocacy", "/advocacy/"), ("Resources", "/resources/"), ("About", "/about/")]
 INSTAGRAM = "pwoddiibordie"
 # Drop-down menus in the header (label -> [(text, link), ...])
 NAV_MENUS = {"Resources": [("Ethical Birding", "/resources/#ethical-birding"),
@@ -276,7 +276,7 @@ def species_page(d):
     lede = f'<p class="lede">{esc(summary)}</p>' if summary else ""
     kicker = f"Lifer #{d['lifer_no']}" if d["bn"] else f"Seen outside Brunei · {esc(', '.join(d['abroad']))}"
     html_body = f"""<article class="species wrap">
-  <p class="crumbs"><a href="/species/">All species</a> / {esc(d['family_common'])}</p>
+  <p class="crumbs"><a href="/species/">Life List</a> / {esc(d['family_common'])}</p>
   <header class="sp-head">
     <p class="kicker">{kicker} · {esc(d['family_common'])} {status}</p>
     <h1>{esc(d['common'])}</h1>
@@ -296,7 +296,7 @@ def species_page(d):
     desc = summary or f"{d['common']} ({d['sci']}): Afiq Yahya's record."
     if d["slug"] in GALLERY:
         html_body += f'<script src="{v("/assets/js/gallery.js")}" defer></script>'
-    return page(d["common"], html_body, "Species", desc, img or "")
+    return page(d["common"], html_body, "Life List", desc, img or "")
 
 # ---------------------------------------------------------------- species index
 def card(d, eager=False):
@@ -352,7 +352,7 @@ def species_index():
 </section>
 <script>window.SPECIES = {json.dumps(data, ensure_ascii=False)};</script>
 <script src="{v('/assets/js/list.js')}" defer></script>"""
-    return page("Species", body, "Species", f"All {n_species} bird species Afiq Yahya has confirmed in Brunei Darussalam, and {n_world} worldwide.")
+    return page("Life List", body, "Life List", f"All {n_species} bird species Afiq Yahya has confirmed in Brunei Darussalam, and {n_world} worldwide.")
 
 # ---------------------------------------------------------------- home
 def recent_list(seq, key, date_of):
@@ -419,7 +419,7 @@ def home():
     <p class="kicker kicker--light">Birding Journal · Brunei Darussalam</p>
     <h1>Paddies, peat swamps and the birds that pass through.</h1>
     <p>I am Afiq Yahya. I record every bird I can confirm in Brunei, and write about what each one is, where it comes from and why it matters here.</p>
-    <p class="hero-cta"><a class="btn" href="/species/">Explore the {dual(n_species, n_world)} species</a> <a class="btn btn--ghost" href="/advocacy/">Why it matters</a></p>
+    <p class="hero-cta"><a class="btn" href="/species/">Browse my Life List ({dual(n_species, n_world)} species)</a> <a class="btn btn--ghost" href="/advocacy/">Why it matters</a></p>
   </div>
   <p class="hero-credit">Northern Pintail, Wasan · my 100th Brunei species</p>
 </section>
@@ -468,7 +468,7 @@ def explore():
 
 
     body = f"""<section class="wrap page-head">
-  <p class="kicker">Explore · {dual("Brunei", "World")}</p>
+  <p class="kicker">Life Map · {dual("Brunei", "World")}</p>
   <h1>My list, three ways</h1>
   <p class="lede">See how the list grew, where each bird was found, and which families make up the {dual(f"{n_species} Brunei species", f"{n_world} species I have seen anywhere")}. Hover or tap anything to see the detail, then click through to the species pages. Use the Brunei / World switch at the top of the page to change what is shown.</p>
 </section>
@@ -495,7 +495,7 @@ def explore():
 <script src="/assets/vendor/leaflet/leaflet.js" defer></script>
 <script src="{v('/assets/js/explore.js')}" defer></script>"""
     head = '<link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css">'
-    return page("Explore", body, "Explore", f"Interactive views of Afiq Yahya's bird list: growth over time, map of sites, families.", head_extra=head)
+    return page("Life Map", body, "Life Map", f"Interactive views of Afiq Yahya's bird list: growth over time, map of sites, families.", head_extra=head)
 
 # ---------------------------------------------------------------- goose watch
 def short_date(iso):
@@ -641,7 +641,7 @@ def md_page(name, active, kicker):
 
 def not_found():
     body = """<section class="wrap narrow page-head"><p class="kicker">404</p><h1>This page flew off.</h1>
-<p class="lede">It may have moved. Try the <a href="/species/">species list</a> or go <a href="/">home</a>.</p></section>"""
+<p class="lede">It may have moved. Try my <a href="/species/">Life List</a> or go <a href="/">home</a>.</p></section>"""
     return page("Not found", body)
 
 # ---------------------------------------------------------------- write

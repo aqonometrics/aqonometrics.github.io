@@ -48,7 +48,7 @@ Much of Brunei's best birding is on someone's farm, paddy or kampong land. The A
 
 ### 7. Record honestly
 
-Bird and report with honesty and integrity.[^aba] Only count what you are sure of, and mark uncertain identifications as uncertain. My [species list](/species/) includes only birds I'm confident about. When you post a photo, caption it truthfully, and say so if the bird was captive.[^audubon-captive]
+Bird and report with honesty and integrity.[^aba] Only count what you are sure of, and mark uncertain identifications as uncertain. My [Life List](/species/) includes only birds I'm confident about. When you post a photo, caption it truthfully, and say so if the bird was captive.[^audubon-captive]
 
 ### 8. Know the law in Brunei
 
