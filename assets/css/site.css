@@ -199,7 +199,6 @@ section { margin-bottom: 72px; }
   .map { height: 420px; }
   .site-panel { border-left: 0; border-top: 1px solid var(--line); max-height: 360px; }
 }
-.osm-tiles { filter: grayscale(0.85) contrast(0.92) brightness(1.04); }
 
 /* Brunei / World switch */
 .mast-right { display: flex; align-items: center; gap: 14px; }
@@ -363,3 +362,19 @@ body.lb-open { overflow: hidden; }
   .page-head--portrait { grid-template-columns: 1fr; gap: 20px; }
   .portrait { order: -1; width: 160px; }
 }
+
+/* life map: species in view */
+.site-list--thumbs { columns: 1; }
+.site-list--thumbs li { padding: 0; border-bottom: 1px solid var(--line); }
+.site-list--thumbs a { display: flex; align-items: center; gap: 12px; padding: 7px 0; color: var(--ink); }
+.site-list--thumbs a:hover .site-name span { text-decoration: underline; }
+.site-thumb { flex: 0 0 44px; width: 44px; height: 44px; border-radius: 8px; overflow: hidden; background: var(--paper-2); }
+.site-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.site-thumb--mono { display: flex; align-items: center; justify-content: center; background: var(--tint); font: 600 .85rem var(--serif); color: rgba(28,36,32,.55); }
+.site-name { display: flex; flex-direction: column; line-height: 1.25; }
+.site-name small { color: var(--muted); font-size: .78rem; }
+.site-back { background: none; border: 0; padding: 0; margin: 0 0 10px; color: var(--forest); font: 500 .9rem var(--sans); cursor: pointer; }
+.site-back:hover { text-decoration: underline; }
+
+/* keep Leaflet panes and controls under the sticky menu */
+.leaflet-container { z-index: 0; isolation: isolate; }

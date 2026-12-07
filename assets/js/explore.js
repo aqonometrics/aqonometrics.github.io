@@ -150,39 +150,135 @@
   }
 
   // ------------------------------------------------------------ 2. map
-  let map = null, layers = [];
+  // Base map: OpenFreeMap "Liberty" vector style (OpenStreetMap data) through MapLibre GL,
+  // with plain OpenStreetMap tiles as a fallback where WebGL is unavailable.
+  // Scrolling over the map zooms it. The side panel lists every species recorded at the
+  // sites inside the visible area, and updates as the map moves; clicking a circle shows one site.
+  const SP = Object.fromEntries(D.species.map(d => [d.slug, d]));
+  let map = null, layers = [], selected = null;
+  const panel = () => document.getElementById('site-panel');
+  const visibleSites = () => D.sites.filter(s => scope() === 'world' || s.bn);
+
+  function addBase() {
+    const osmAttr = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
+    try {
+      const cv = document.createElement('canvas');
+      const gl = cv.getContext('webgl2') || cv.getContext('webgl');
+      if (!L.maplibreGL || !window.maplibregl || !gl) throw new Error('no webgl');
+      const vector = L.maplibreGL({
+        style: 'https://tiles.openfreemap.org/styles/liberty',
+        attribution: '<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> &copy; <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> Data from ' + osmAttr
+      }).addTo(map);
+      // If the style never loads (service down, blocked network), swap to plain OSM tiles.
+      const ml = vector.getMaplibreMap();
+      let loaded = false, swapped = false;
+      ml.once('load', () => { loaded = true; });
+      ml.on('error', () => {
+        if (loaded || swapped) return;
+        swapped = true; map.removeLayer(vector);
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: osmAttr }).addTo(map).bringToBack();
+      });
+    } catch (e) {
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: osmAttr }).addTo(map);
+    }
+  }
+
+  function thumb(d) {
+    const box = document.createElement('span');
+    box.className = 'site-thumb';
+    if (d.img) {
+      const im = document.createElement('img');
+      im.src = d.img; im.alt = ''; im.loading = 'lazy';
+      box.appendChild(im);
+    } else {
+      box.classList.add('site-thumb--mono');
+      box.style.setProperty('--tint', d.tint);
+      box.textContent = d.mono;
+    }
+    return box;
+  }
+
+  function renderList(title, sub, entries, back) {
+    const p = panel();
+    p.replaceChildren();
+    if (back) {
+      const bt = document.createElement('button');
+      bt.type = 'button'; bt.className = 'site-back'; bt.textContent = '← Everything in view';
+      bt.addEventListener('click', () => { selected = null; restyle(); renderView(); });
+      p.appendChild(bt);
+    }
+    const k = document.createElement('p'); k.className = 'kicker'; k.textContent = back ? 'Site' : 'In this view';
+    const h = document.createElement('h3'); h.textContent = title;
+    const m = document.createElement('p'); m.className = 'muted'; m.textContent = sub;
+    p.append(k, h, m);
+    if (!entries.length) return;
+    const ul = document.createElement('ul'); ul.className = 'site-list site-list--thumbs';
+    entries.forEach(({ d, note }) => {
+      const li = document.createElement('li');
+      const a = document.createElement('a'); a.href = `/species/${d.slug}/`;
+      const txt = document.createElement('span'); txt.className = 'site-name';
+      const nm = document.createElement('span'); nm.textContent = d.name; txt.appendChild(nm);
+      if (note) { const n = document.createElement('small'); n.textContent = note; txt.appendChild(n); }
+      a.append(thumb(d), txt);
+      li.appendChild(a); ul.appendChild(li);
+    });
+    p.appendChild(ul);
+  }
+
+  function renderView() {
+    if (!map || selected) return;
+    const bounds = map.getBounds();
+    const inView = visibleSites().filter(s => bounds.contains([s.lat, s.lon]));
+    const count = new Map();
+    inView.forEach(s => s.species.forEach(slug => {
+      if (!SP[slug] || (scope() !== 'world' && !SP[slug].bn)) return;
+      count.set(slug, (count.get(slug) || 0) + 1);
+    }));
+    const entries = [...count.entries()]
+      .map(([slug, n]) => ({ d: SP[slug], n }))
+      .sort((x, y) => y.n - x.n || x.d.name.localeCompare(y.d.name))
+      .map(({ d, n }) => ({ d, note: inView.length > 1 ? `${n} of ${inView.length} sites` : '' }));
+    if (!inView.length) {
+      renderList('No sites here', 'Zoom out or move the map to bring a circle into view.', [], false);
+    } else {
+      renderList(`${entries.length} species`, `Recorded at ${inView.length} site${inView.length === 1 ? '' : 's'} in the area shown`, entries, false);
+    }
+  }
+
+  function renderSite(s) {
+    const entries = s.species.filter(slug => SP[slug] && (scope() === 'world' || SP[slug].bn))
+      .map(slug => ({ d: SP[slug], note: '' }))
+      .sort((x, y) => x.d.name.localeCompare(y.d.name));
+    renderList(s.name, `${entries.length} species recorded`, entries, true);
+  }
+
+  function restyle() {
+    layers.forEach(l => l.setStyle({ fillColor: l._site === selected ? '#8A6400' : '#1F4D3A' }));
+  }
+
+  let moveTimer;
   function drawMap() {
     if (!window.L) { setTimeout(drawMap, 100); return; }
-    const S = D.sites.filter(s => scope() === 'world' || s.bn);
-    const panel = document.getElementById('site-panel');
+    const S = visibleSites();
     if (!map) {
-      map = L.map('site-map', { scrollWheelZoom: false, attributionControl: true });
-      // OpenStreetMap standard tiles: no API key; attribution required by the OSM tile policy.
-      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        maxZoom: 18, className: 'osm-tiles',
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-      }).addTo(map);
+      map = L.map('site-map', { scrollWheelZoom: true, attributionControl: true });
+      addBase();
+      map.on('moveend zoomend', () => { clearTimeout(moveTimer); moveTimer = setTimeout(renderView, 120); });
     }
-    layers.forEach(l => l.remove()); layers = [];
-    panel.innerHTML = '<p class="muted">Select a site on the map to see the species recorded there.</p>';
+    layers.forEach(l => l.remove()); layers = []; selected = null;
     const maxN = Math.max(...S.map(s => s.n));
     S.slice().sort((a, b) => b.n - a.n).forEach(s => {
       const c = L.circleMarker([s.lat, s.lon], {
         radius: 5 + 17 * Math.sqrt(s.n / maxN), color: '#FFFFFF', weight: 2,
         fillColor: '#1F4D3A', fillOpacity: 0.62
       }).addTo(map);
+      c._site = s;
       c.bindTooltip(`<b>${s.name}</b><br>${s.n} species`, { direction: 'top', offset: [0, -6] });
-      c.on('click', () => {
-        layers.forEach(l => l.setStyle({ fillColor: '#1F4D3A' }));
-        c.setStyle({ fillColor: '#8A6400' });
-        const items = s.species.map(slug => ({ slug, name: NAMES[slug] || slug }))
-          .sort((a, b) => a.name.localeCompare(b.name))
-          .map(d => `<li><a href="/species/${d.slug}/">${d.name}</a></li>`).join('');
-        panel.innerHTML = `<p class="kicker">Site</p><h3>${s.name}</h3><p class="muted">${s.n} species recorded</p><ul class="site-list">${items}</ul>`;
-      });
+      c.on('click', () => { selected = s; restyle(); renderSite(s); });
       layers.push(c);
     });
     map.fitBounds(L.latLngBounds(S.map(s => [s.lat, s.lon])).pad(0.12));
+    renderView();
   }
 
   drawGrowth(); drawFamilies(); drawMap();

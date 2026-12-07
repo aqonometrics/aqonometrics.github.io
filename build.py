@@ -510,7 +510,8 @@ def explore():
     sites = json.loads((ROOT / "data" / "sites.json").read_text())
     sp = [{"slug": d["slug"], "name": d["common"], "family": d["family_common"], "fsci": d["family"],
            "tax": d["taxon_order"], "bn": d["bn"], "no": d["lifer_no"], "date": d["first_date"] if d["bn"] else None,
-           "wno": d["world_no"], "wdate": d["world"]["first_date"]} for d in species]
+           "wno": d["world_no"], "wdate": d["world"]["first_date"],
+           "img": photo_path(d["slug"], small=True) or "", "mono": monogram(d["common"]), "tint": tint(d["order"])} for d in species]
     payload = {"species": sp, "sites": sites["sites"]}
 
 
@@ -529,8 +530,8 @@ def explore():
 
 <section class="wrap ex-block" id="map">
   <div class="ex-head"><div><p class="kicker">2 · By place</p><h2>Where I find them</h2></div>
-  <p class="ex-note">Each circle is a place I have birded, sized by how many species I have recorded there. Click a circle to see the species. Positions are rounded to about 1 km, and {dual(sites["private_count"], sites["private_count_world"])} private or roadside locations are not shown.</p></div>
-  <div class="map-wrap"><div id="site-map" class="map" aria-label="Map of birding sites"></div><aside id="site-panel" class="site-panel" aria-live="polite"><p class="muted">Select a site on the map to see the species recorded there.</p></aside></div>
+  <p class="ex-note">Each circle is a place I have birded, sized by how many species I have recorded there. Scroll over the map to zoom and drag to move: the panel lists every species recorded in the area on screen. Click a circle to see one site. Positions are rounded to about 1 km, and {dual(sites["private_count"], sites["private_count_world"])} private or roadside locations are not shown.</p></div>
+  <div class="map-wrap"><div id="site-map" class="map" aria-label="Map of birding sites"></div><aside id="site-panel" class="site-panel" aria-live="polite"><p class="muted">The species recorded in the area shown on the map appear here.</p></aside></div>
 </section>
 
 <section class="wrap ex-block" id="families">
@@ -541,8 +542,10 @@ def explore():
 <div id="tip" class="tip" role="tooltip" hidden></div>
 <script>window.EXPLORE = {json.dumps(payload, ensure_ascii=False)};</script>
 <script src="/assets/vendor/leaflet/leaflet.js" defer></script>
+<script src="/assets/vendor/maplibre/maplibre-gl.js" defer></script>
+<script src="/assets/vendor/maplibre/leaflet-maplibre-gl.js" defer></script>
 <script src="{v('/assets/js/explore.js')}" defer></script>"""
-    head = '<link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css">'
+    head = '<link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css"><link rel="stylesheet" href="/assets/vendor/maplibre/maplibre-gl.css">'
     return page("Life Map", body, "Life Map", f"Interactive views of Afiq Yahya's bird list: growth over time, map of sites, families.", head_extra=head)
 
 # ---------------------------------------------------------------- goose watch
