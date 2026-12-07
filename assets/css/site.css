@@ -321,3 +321,15 @@ body.lb-open { overflow: hidden; }
 .lotd-more { margin: 0; color: var(--forest); font-weight: 500; font-size: .9rem; }
 @media (max-width: 480px) { .lotd { grid-template-columns: 1fr; } .lotd-media { height: 180px; } }
 .prose h3 { font-size: 1.22rem; margin-top: 1.6em; }
+
+/* header drop-down */
+.nav-dd { position: relative; display: inline-flex; }
+.nav-dd-top { display: inline-flex; align-items: center; gap: 6px; }
+.caret { width: 7px; height: 7px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); opacity: .7; }
+.nav-menu { position: absolute; top: 100%; left: 0; min-width: 200px; padding: 8px; margin-top: 6px; background: #fff; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 12px 28px rgba(28,36,32,.12); display: flex; flex-direction: column; gap: 2px; z-index: 20;
+  opacity: 0; visibility: hidden; transform: translateY(-4px); transition: opacity .15s ease, transform .15s ease, visibility .15s; }
+.nav-menu::before { content: ""; position: absolute; left: 0; right: 0; top: -10px; height: 10px; } /* hover bridge */
+.nav .nav-menu a { border-radius: 8px; padding: 9px 12px; color: var(--ink); background: transparent; white-space: nowrap; }
+.nav .nav-menu a:hover, .nav .nav-menu a:focus-visible { background: var(--paper-2); color: var(--forest); }
+.nav-dd:hover .nav-menu, .nav-dd:focus-within .nav-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+@media (max-width: 760px) { .nav-menu { right: 0; left: auto; } }

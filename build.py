@@ -78,12 +78,24 @@ def render_md(body):
 # ---------------------------------------------------------------- layout
 NAV = [("Home", "/"), ("Species", "/species/"), ("Explore", "/explore/"), ("Goose Watch", "/goose-watch/"), ("Advocacy", "/advocacy/"), ("Resources", "/resources/"), ("About", "/about/")]
 INSTAGRAM = "pwoddiibordie"
+# Drop-down menus in the header (label -> [(text, link), ...])
+NAV_MENUS = {"Resources": [("Ethical Birding", "/resources/#ethical-birding"),
+                           ("Further reading", "/resources/#further-reading")]}
 
 def page(title, body, active="", desc="", og_image="", body_class="", head_extra=""):
     full_title = f"{title} · {SITE_NAME}" if title else SITE_NAME
     desc = desc or "Afiq Yahya's confirmed bird sightings in Brunei Darussalam, with species profiles and wetland advocacy."
     cur = ' aria-current="page"'
-    nav = "".join(f'<a href="{href}"{cur if label == active else ""}>{label}</a>' for label, href in NAV)
+    def nav_item(label, href):
+        a = f'<a href="{href}"{cur if label == active else ""}>{label}</a>'
+        kids = NAV_MENUS.get(label)
+        if not kids:
+            return a
+        menu = "".join(f'<a href="{h}">{t}</a>' for t, h in kids)
+        a = (f'<a href="{href}" class="nav-dd-top" aria-haspopup="true"{cur if label == active else ""}>'
+             f'{label}<span class="caret" aria-hidden="true"></span></a>')
+        return f'<div class="nav-dd">{a}<div class="nav-menu" aria-label="{label}">{menu}</div></div>'
+    nav = "".join(nav_item(label, href) for label, href in NAV)
     og = f'<meta property="og:image" content="{BASE_URL}{og_image}">' if og_image else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
