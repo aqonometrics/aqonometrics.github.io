@@ -378,3 +378,17 @@ body.lb-open { overflow: hidden; }
 
 /* keep Leaflet panes and controls under the sticky menu */
 .leaflet-container { z-index: 0; isolation: isolate; }
+
+/* Life Map full screen: map and species panel together */
+.map-fs a { display: flex; align-items: center; justify-content: center; }
+.map-fs svg { width: 16px; height: 16px; fill: none; stroke: #1C2420; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.map-wrap.is-full { position: fixed; inset: 0; z-index: 2000; border: 0; border-radius: 0; grid-template-columns: minmax(0, 1fr) 340px; }
+.map-wrap.is-full .map { height: 100%; min-height: 100vh; min-height: 100dvh; }
+.map-wrap.is-full .site-panel { max-height: 100vh; max-height: 100dvh; }
+.map-wrap:fullscreen { width: 100%; height: 100%; }
+html.map-full-open, html.map-full-open body { overflow: hidden; }
+@media (max-width: 900px) {
+  .map-wrap.is-full { grid-template-columns: 1fr; grid-template-rows: minmax(0, 62fr) minmax(0, 38fr); height: 100vh; height: 100dvh; }
+  .map-wrap.is-full .map { min-height: 0; height: 100%; }
+  .map-wrap.is-full .site-panel { max-height: none; height: 100%; }
+}

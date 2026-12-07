@@ -257,6 +257,53 @@
   }
 
   let moveTimer;
+  // Full screen: the map and the species panel expand together. Uses the browser's
+  // full-screen mode where it exists, and a fixed overlay where it does not (iPhone).
+  function addFullscreen() {
+    const wrap = document.querySelector('.map-wrap');
+    const nativeFs = !!(wrap.requestFullscreen || wrap.webkitRequestFullscreen);
+    const fsEl = () => document.fullscreenElement || document.webkitFullscreenElement;
+    let btn;
+    const sync = on => {
+      wrap.classList.toggle('is-full', on);
+      document.documentElement.classList.toggle('map-full-open', on);
+      btn.title = on ? 'Exit full screen (Esc)' : 'Full screen';
+      btn.setAttribute('aria-label', btn.title);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.innerHTML = on
+        ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>'
+        : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+      setTimeout(() => { map.invalidateSize(); renderView(); }, 60);
+    };
+    const open = () => {
+      sync(true);
+      if (nativeFs) {
+        const r = (wrap.requestFullscreen || wrap.webkitRequestFullscreen).call(wrap);
+        if (r && r.catch) r.catch(() => {});
+      }
+    };
+    const close = () => {
+      if (fsEl()) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      sync(false);
+    };
+    const Ctl = L.Control.extend({
+      options: { position: 'topleft' },
+      onAdd() {
+        const box = L.DomUtil.create('div', 'leaflet-bar map-fs');
+        btn = L.DomUtil.create('a', '', box);
+        btn.href = '#'; btn.setAttribute('role', 'button');
+        L.DomEvent.disableClickPropagation(box);
+        L.DomEvent.on(btn, 'click', e => { L.DomEvent.preventDefault(e); wrap.classList.contains('is-full') ? close() : open(); });
+        return box;
+      }
+    });
+    map.addControl(new Ctl());
+    sync(false);
+    ['fullscreenchange', 'webkitfullscreenchange'].forEach(ev =>
+      document.addEventListener(ev, () => { if (!fsEl() && wrap.classList.contains('is-full')) sync(false); }));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && wrap.classList.contains('is-full')) close(); });
+  }
+
   function drawMap() {
     if (!window.L) { setTimeout(drawMap, 100); return; }
     const S = visibleSites();
@@ -264,6 +311,7 @@
       map = L.map('site-map', { scrollWheelZoom: true, attributionControl: true });
       addBase();
       map.on('moveend zoomend', () => { clearTimeout(moveTimer); moveTimer = setTimeout(renderView, 120); });
+      addFullscreen();
     }
     layers.forEach(l => l.remove()); layers = []; selected = null;
     const maxN = Math.max(...S.map(s => s.n));
