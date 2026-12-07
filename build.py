@@ -88,7 +88,7 @@ def tldr_box(meta):
         items, labels = [items[i] for i in order], [labels[i] for i in order]
     lis = "".join(f'<li><span class="tldr-k">{labels[i] if i < len(labels) else ""}</span>'
                   f'<span>{markdown.markdown(x)[3:-4]}</span></li>' for i, x in enumerate(items))
-    return f'<aside class="tldr" aria-label="At a glance"><p class="record-kicker">At a glance</p><ul>{lis}</ul></aside>'
+    return f'<aside class="tldr" aria-label="TLDR summary"><p class="record-kicker">TLDR</p><ul>{lis}</ul></aside>'
 
 def render_md(body):
     md = markdown.Markdown(extensions=["footnotes", "sane_lists", "attr_list"],
