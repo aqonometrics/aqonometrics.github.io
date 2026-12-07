@@ -1,0 +1,436 @@
+{
+ "_meta": {
+  "source": "IUCN Red List (BirdLife International assessments for birds), read from Wikidata on 7 Dec 2026; Lesser Adjutant, Green Imperial-pigeon and Javan Myna checked against BirdLife DataZone factsheets.",
+  "retrieved": "2026-12-07"
+ },
+ "species": {
+  "Acridotheres javanicus": {
+   "cat": "VU",
+   "id": "103871334"
+  },
+  "Acridotheres tristis": {
+   "cat": "LC",
+   "id": "22710921"
+  },
+  "Actitis hypoleucos": {
+   "cat": "LC",
+   "id": "22693264"
+  },
+  "Aegithina tiphia": {
+   "cat": "LC",
+   "id": "22707433"
+  },
+  "Aegithina viridissima": {
+   "cat": "NT",
+   "id": "22707440"
+  },
+  "Aethopyga siparaja": {
+   "cat": "LC",
+   "id": "103804411"
+  },
+  "Amaurornis phoenicurus": {
+   "cat": "LC",
+   "id": "22692640"
+  },
+  "Anas acuta": {
+   "cat": "LC",
+   "id": "22680301"
+  },
+  "Anhinga melanogaster": {
+   "cat": "LC",
+   "id": "22696712"
+  },
+  "Anser albifrons": {
+   "cat": "LC",
+   "id": "22679881"
+  },
+  "Anthracoceros albirostris": {
+   "cat": "LC",
+   "id": "22682437"
+  },
+  "Anthracoceros malayanus": {
+   "cat": "VU",
+   "id": "22682441"
+  },
+  "Anthreptes malacensis": {
+   "cat": "LC",
+   "id": "103792612"
+  },
+  "Aplonis panayensis": {
+   "cat": "LC",
+   "id": "22710550"
+  },
+  "Arachnothera longirostra": {
+   "cat": "LC",
+   "id": "103778625"
+  },
+  "Ardea alba": {
+   "cat": "LC",
+   "id": "22697043"
+  },
+  "Ardea coromanda": {
+   "cat": "LC",
+   "id": "22697109",
+   "as": "Bubulcus ibis"
+  },
+  "Ardea intermedia": {
+   "cat": "LC",
+   "id": "22727668"
+  },
+  "Ardea purpurea": {
+   "cat": "LC",
+   "id": "22697031"
+  },
+  "Artamus leucorynchus": {
+   "cat": "LC",
+   "id": "22706305"
+  },
+  "Botaurus cinnamomeus": {
+   "cat": "LC",
+   "id": "22697323",
+   "as": "Ixobrychus cinnamomeus"
+  },
+  "Botaurus sinensis": {
+   "cat": "LC",
+   "id": "22697303",
+   "as": "Ixobrychus sinensis"
+  },
+  "Buceros rhinoceros": {
+   "cat": "VU",
+   "id": "22682450"
+  },
+  "Butorides atricapilla": {
+   "cat": "LC",
+   "id": "22728182",
+   "as": "Butorides striata"
+  },
+  "Cacomantis merulinus": {
+   "cat": "LC",
+   "id": "22683923"
+  },
+  "Calidris subminuta": {
+   "cat": "LC",
+   "id": "22693392"
+  },
+  "Centropus bengalensis": {
+   "cat": "LC",
+   "id": "22684254"
+  },
+  "Centropus sinensis": {
+   "cat": "LC",
+   "id": "22684229"
+  },
+  "Chalcophaps indica": {
+   "cat": "LC",
+   "id": "22725538"
+  },
+  "Chlidonias hybrida": {
+   "cat": "LC",
+   "id": "22694764"
+  },
+  "Cinnyris ornatus": {
+   "cat": "LC",
+   "id": "103804139",
+   "as": "Cinnyris jugularis"
+  },
+  "Collocalia affinis": {
+   "cat": "LC",
+   "id": "22686495",
+   "as": "Collocalia esculenta"
+  },
+  "Columba livia": {
+   "cat": "LC",
+   "id": "22690066"
+  },
+  "Copsychus saularis": {
+   "cat": "LC",
+   "id": "103893432"
+  },
+  "Corvus enca": {
+   "cat": "LC",
+   "id": "103727499"
+  },
+  "Cyanoderma bicolor": {
+   "cat": "LC",
+   "id": "103895765"
+  },
+  "Cymbirhynchus macrorhynchos": {
+   "cat": "LC",
+   "id": "103656920"
+  },
+  "Cyornis umbratilis": {
+   "cat": "NT",
+   "id": "22709156"
+  },
+  "Dendrocygna arcuata": {
+   "cat": "LC",
+   "id": "22679753"
+  },
+  "Dicaeum cruentatum": {
+   "cat": "LC",
+   "id": "22717584"
+  },
+  "Dicaeum trigonostigma": {
+   "cat": "LC",
+   "id": "22717519"
+  },
+  "Dicrurus paradiseus": {
+   "cat": "LC",
+   "id": "103711122"
+  },
+  "Ducula aenea": {
+   "cat": "NT",
+   "id": "22725586"
+  },
+  "Egretta garzetta": {
+   "cat": "LC",
+   "id": "62774969"
+  },
+  "Egretta sacra": {
+   "cat": "LC",
+   "id": "22696980"
+  },
+  "Elanus caeruleus": {
+   "cat": "LC",
+   "id": "22695028"
+  },
+  "Eudynamys scolopaceus": {
+   "cat": "LC",
+   "id": "22684049"
+  },
+  "Eurystomus orientalis": {
+   "cat": "LC",
+   "id": "22682920"
+  },
+  "Gallinula chloropus": {
+   "cat": "LC",
+   "id": "62120190"
+  },
+  "Geopelia striata": {
+   "cat": "LC",
+   "id": "22690708"
+  },
+  "Gracula religiosa": {
+   "cat": "LC",
+   "id": "103878755"
+  },
+  "Haliastur indus": {
+   "cat": "LC",
+   "id": "22695094"
+  },
+  "Hemiprocne longipennis": {
+   "cat": "LC",
+   "id": "22686894"
+  },
+  "Himantopus himantopus": {
+   "cat": "LC",
+   "id": "22727969"
+  },
+  "Hirundo javanica": {
+   "cat": "LC",
+   "id": "104006526"
+  },
+  "Hirundo rustica": {
+   "cat": "LC",
+   "id": "22712252"
+  },
+  "Ketupa ketupu": {
+   "cat": "LC",
+   "id": "22689024"
+  },
+  "Lalage nigra": {
+   "cat": "LC",
+   "id": "22706651"
+  },
+  "Lanius schach": {
+   "cat": "LC",
+   "id": "22705029"
+  },
+  "Leptoptilos javanicus": {
+   "cat": "NT",
+   "id": "22697713"
+  },
+  "Lonchura atricapilla": {
+   "cat": "LC",
+   "id": "22729138"
+  },
+  "Lonchura fuscans": {
+   "cat": "LC",
+   "id": "22719812"
+  },
+  "Lonchura punctulata": {
+   "cat": "LC",
+   "id": "22719821"
+  },
+  "Lophura ignita": {
+   "cat": "VU",
+   "id": "22727431"
+  },
+  "Megalurus palustris": {
+   "cat": "LC",
+   "id": "22715494"
+  },
+  "Merops viridis": {
+   "cat": "LC",
+   "id": "22725900"
+  },
+  "Microtarsus melanocephalos": {
+   "cat": "LC",
+   "id": "103836079",
+   "as": "Brachypodius melanocephalos"
+  },
+  "Mixornis bornensis": {
+   "cat": "LC",
+   "id": "22734568"
+  },
+  "Motacilla cinerea": {
+   "cat": "LC",
+   "id": "22718392"
+  },
+  "Motacilla tschutschensis": {
+   "cat": "LC",
+   "id": "103822471"
+  },
+  "Nisaetus cirrhatus": {
+   "cat": "LC",
+   "id": "22732090"
+  },
+  "Nisaetus nanus": {
+   "cat": "VU",
+   "id": "22696186"
+  },
+  "Nycticorax nycticorax": {
+   "cat": "LC",
+   "id": "22697211"
+  },
+  "Orthotomus ruficeps": {
+   "cat": "LC",
+   "id": "22715000"
+  },
+  "Padda oryzivora": {
+   "cat": "EN",
+   "id": "22719912"
+  },
+  "Pandion haliaetus": {
+   "cat": "LC",
+   "id": "22694938"
+  },
+  "Passer montanus": {
+   "cat": "LC",
+   "id": "22718270"
+  },
+  "Pelargopsis capensis": {
+   "cat": "LC",
+   "id": "22683227"
+  },
+  "Pellorneum malaccense": {
+   "cat": "NT",
+   "id": "22715834"
+  },
+  "Pellorneum rostratum": {
+   "cat": "NT",
+   "id": "22715792"
+  },
+  "Prinia flaviventris": {
+   "cat": "LC",
+   "id": "103777145"
+  },
+  "Prionochilus maculatus": {
+   "cat": "LC",
+   "id": "22717454"
+  },
+  "Prionochilus xanthopygius": {
+   "cat": "LC",
+   "id": "22717463"
+  },
+  "Psilopogon duvaucelii": {
+   "cat": "LC",
+   "id": "22726136"
+  },
+  "Psilopogon mystacophanos": {
+   "cat": "NT",
+   "id": "22681619"
+  },
+  "Pycnonotus brunneus": {
+   "cat": "LC",
+   "id": "22712743"
+  },
+  "Pycnonotus goiavier": {
+   "cat": "LC",
+   "id": "22712731"
+  },
+  "Pycnonotus plumosus": {
+   "cat": "LC",
+   "id": "103834549"
+  },
+  "Rhabdotorrhinus corrugatus": {
+   "cat": "EN",
+   "id": "22682514"
+  },
+  "Rhinortha chlorophaea": {
+   "cat": "LC",
+   "id": "22684107"
+  },
+  "Rhipidura javanica": {
+   "cat": "LC",
+   "id": "103709500"
+  },
+  "Sasia abnormis": {
+   "cat": "LC",
+   "id": "22680789"
+  },
+  "Spatula querquedula": {
+   "cat": "LC",
+   "id": "22680313"
+  },
+  "Spilopelia chinensis": {
+   "cat": "LC",
+   "id": "60482887"
+  },
+  "Spilornis cheela": {
+   "cat": "LC",
+   "id": "22695293"
+  },
+  "Sternula albifrons": {
+   "cat": "LC",
+   "id": "22694656"
+  },
+  "Thinornis dubius": {
+   "cat": "LC",
+   "id": "22693770",
+   "as": "Charadrius dubius"
+  },
+  "Todiramphus chloris": {
+   "cat": "LC",
+   "id": "22683399"
+  },
+  "Treron olax": {
+   "cat": "LC",
+   "id": "22691132"
+  },
+  "Treron vernans": {
+   "cat": "LC",
+   "id": "22691137"
+  },
+  "Tringa glareola": {
+   "cat": "LC",
+   "id": "22693247"
+  },
+  "Tringa stagnatilis": {
+   "cat": "LC",
+   "id": "22693216"
+  },
+  "Tringa totanus": {
+   "cat": "LC",
+   "id": "22693211"
+  },
+  "Yungipicus moluccensis": {
+   "cat": "LC",
+   "id": "22681064"
+  },
+  "Zosterops auriventer": {
+   "cat": "LC",
+   "id": "155156040"
+  }
+ }
+}

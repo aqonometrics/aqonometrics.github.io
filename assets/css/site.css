@@ -416,3 +416,20 @@ html.map-full-open, html.map-full-open body { overflow: hidden; }
 @keyframes gw-fade { from { opacity: .35; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .gw-slide.is-on { animation: none; } }
 @media (max-width: 900px) { .page-head--slides { grid-template-columns: 1fr; gap: 22px; } }
+
+/* IUCN Red List chips (official category colours) */
+.iucn { display: inline-flex; align-items: center; justify-content: center; min-width: 2.1em; padding: 2px 6px; border-radius: 4px; font: 700 .72rem/1.2 var(--sans, system-ui, sans-serif); letter-spacing: .04em; vertical-align: 1px; }
+.iucn-CR { background: #D81E05; color: #fff; }
+.iucn-EN { background: #FC7F3F; color: #1c1c1c; }
+.iucn-VU { background: #F9E814; color: #1c1c1c; }
+.iucn-NT { background: #CCE226; color: #1c1c1c; }
+.iucn-LC { background: #60C659; color: #1c1c1c; }
+.iucn-DD { background: #D1D1C6; color: #1c1c1c; }
+.iucn-NE { background: #fff; color: #555; border: 1px solid #bbb; }
+.iucn--card { position: absolute; top: 8px; right: 8px; z-index: 1; box-shadow: 0 1px 3px rgba(0,0,0,.25); }
+.iucn-key { margin: -4px 0 16px; }
+.iucn-key ul { list-style: none; padding: 0; margin: 0 0 4px; display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .85rem; color: var(--ink-2); }
+.iucn-key li { display: inline-flex; align-items: center; gap: 6px; }
+.iucn-key p { margin: 0; max-width: 70ch; }
+.filters select, .filters input[type=search] { max-width: 100%; }
+@media (max-width: 560px) { .filters > label:not(.f-check) { flex: 1 1 100%; } .filters select { width: 100%; } }

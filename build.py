@@ -213,6 +213,18 @@ for p in sorted((ROOT / "src" / "species").glob("*.md")):
     meta, body = read_md(p)
     profiles[p.stem] = (meta, body)
 
+_iucn = json.loads((ROOT / "data" / "iucn.json").read_text()) if (ROOT / "data" / "iucn.json").exists() else {"species": {}, "_meta": {}}
+IUCN, IUCN_META = _iucn["species"], _iucn["_meta"]
+IUCN_NAMES = {"CR": "Critically Endangered", "EN": "Endangered", "VU": "Vulnerable", "NT": "Near Threatened",
+              "LC": "Least Concern", "DD": "Data Deficient", "NE": "Not Evaluated"}
+IUCN_ORDER = ["CR", "EN", "VU", "NT", "LC", "DD", "NE"]
+
+def iucn_cat(d):
+    return IUCN.get(d["sci"], {}).get("cat", "NE")
+
+def iucn_chip(cat, extra=""):
+    return f'<span class="iucn iucn-{cat}{extra}" title="IUCN Red List: {IUCN_NAMES[cat]}">{cat}</span>'
+
 GALLERY = json.loads((ROOT / "data" / "gallery.json").read_text()) if (ROOT / "data" / "gallery.json").exists() else {}
 bn_species = [d for d in species if d["bn"]]
 by_lifer = sorted(bn_species, key=lambda d: d["lifer_no"])
@@ -270,7 +282,14 @@ def facts_box(d, meta):
             ("Order", f"<i>{esc(d['order'])}</i>")]
     if meta.get("size"): rows.append(("Length", esc(meta["size"])))
     if meta.get("brunei_status"): rows.append(("In Brunei", esc(meta["brunei_status"])))
-    if meta.get("iucn"): rows.append(("IUCN Red List", esc(meta["iucn"])))
+    rec = IUCN.get(d["sci"])
+    if rec:
+        cat = rec["cat"]
+        label = esc(meta.get("iucn") or IUCN_NAMES[cat])
+        link = f' · <a href="https://www.iucnredlist.org/species/{esc(rec["id"])}" rel="noopener">Red List ↗</a>' if rec.get("id") else ""
+        note = f'<br><span class="muted small">Assessed by IUCN as part of <i>{esc(rec["as"])}</i></span>' if rec.get("as") else ""
+        rows.append(("IUCN Red List", f'{iucn_chip(cat)} {label}{link}{note}'))
+    elif meta.get("iucn"): rows.append(("IUCN Red List", esc(meta["iucn"])))
     dl = "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows)
     return f'<aside class="facts" aria-label="Quick facts"><p class="record-kicker">Quick facts</p><dl>{dl}</dl></aside>'
 
@@ -359,7 +378,7 @@ def card(d, eager=False):
     w_no = f"#{d['world_no']} · {fmt_date(w['first_date'])}"
     cls = "card" if d["bn"] else "card world-only"
     return f"""<a class="{cls}" href="/species/{d['slug']}/">
-  <div class="card-media">{media}</div>
+  <div class="card-media">{media}{iucn_chip(iucn_cat(d), " iucn--card")}</div>
   <div class="card-body">
     <p class="card-no">{dual(bn_no, w_no)}</p>
     <h3>{esc(d['common'])}</h3>
@@ -377,7 +396,12 @@ def species_index():
             fam_opts.append(f'<option value="{esc(d["family_common"])}">{esc(d["family_common"])}</option>')
     data = [{"slug": d["slug"], "common": d["common"], "sci": d["sci"], "family": d["family_common"],
              "no": d["lifer_no"], "wno": d["world_no"], "tax": d["taxon_order"], "bn": d["bn"],
-             "profile": d["slug"] in profiles} for d in species]
+             "profile": d["slug"] in profiles, "iucn": iucn_cat(d)} for d in species]
+    present = [c for c in IUCN_ORDER if any(iucn_cat(d) == c for d in species)]
+    iucn_opts = ('<option value="">All IUCN categories</option>'
+                 + ('<option value="threatened">Threatened (CR, EN, VU)</option>' if any(c in present for c in ("CR", "EN", "VU")) else "")
+                 + "".join(f'<option value="{c}">{IUCN_NAMES[c]} ({c})</option>' for c in present))
+    legend = "".join(f'<li>{iucn_chip(c)} {IUCN_NAMES[c]}</li>' for c in present)
     cards = "\n".join(card(d) for d in sorted(species, key=lambda d: -d["world_no"]))
     body = f"""<section class="wrap page-head">
   <p class="kicker">Life list · {dual("Brunei Darussalam", "World")}</p>
@@ -391,9 +415,11 @@ def species_index():
     <label><span class="sr">Sort</span><select id="sort">
       <option value="new">Newest lifers first</option><option value="old">Oldest lifers first</option>
       <option value="tax">Taxonomic order</option><option value="az">A–Z</option></select></label>
+    <label><span class="sr">IUCN Red List category</span><select id="iucn">{iucn_opts}</select></label>
     <label class="f-check"><input id="prof" type="checkbox"> Full profiles only</label>
   </form>
   <p class="count" id="count" aria-live="polite"></p>
+  <div class="iucn-key"><ul>{legend}</ul><p class="muted small">Global <a href="https://www.iucnredlist.org/" rel="noopener">IUCN Red List</a> category for each species (BirdLife International assesses birds for IUCN), checked {fmt_date(IUCN_META.get("retrieved", ""))}. It describes the species' extinction risk worldwide, not its status in Brunei.</p></div>
   <div class="grid" id="grid">
 {cards}
   </div>
