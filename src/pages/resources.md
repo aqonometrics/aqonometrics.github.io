@@ -19,7 +19,7 @@ Every birder disturbs birds to some degree, because just being there has an effe
 ### 2. Nests, roosts and night birds
 
 - **Leave nests alone.** Don't approach them, cut back vegetation to get a better view, or stay so long that the parents can't return. Your presence alone can lead predators to a nest that was well hidden.[^nests]
-- **Go easy with light.** Never use direct flash on owls, which can be temporarily blinded by it. Avoid flash on nightjars and other nocturnal birds at night, because it can limit their ability to hunt and avoid obstacles.[^audubon-flash][^audubon] When I watched a pair of Buffy Fish-Owls at UBD, a brief, dim torch was all we needed.
+- **Go easy with light.** Never use direct flash on owls, which can be temporarily blinded by it. Avoid flash on nightjars and other nocturnal birds at night, because it can limit their ability to hunt and avoid obstacles.[^audubon-flash][^audubon] For owls at night, a brief, dim torch is usually all you need.
 - **Never bait owls or raptors** with live mice or lures. Baiting changes their behaviour in harmful ways. Birds that get used to people and roads are more likely to be hit by cars.[^audubon-bait][^bannick]
 
 ### 3. Use playback sparingly, or not at all
