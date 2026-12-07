@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "departed": null,
  "visits": [
   {
@@ -99,6 +99,15 @@
    "count": 5,
    "site": "Kulapis-Batong Farm",
    "behaviour": "Foraging, then flew to usual roost",
+   "by": "Afiq"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "16:20",
+   "minutes": null,
+   "count": 5,
+   "site": "Kulapis-Batong Farm",
+   "behaviour": "Foraging; flushed by farm worker, flew to usual roost; high alert at roost",
    "by": "Afiq"
   }
  ]
