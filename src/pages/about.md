@@ -1,6 +1,8 @@
 ---
 title: About me
 lede: I'm Afiq Yahya. I'm a birder in Brunei Darussalam, I record what I see on eBird, and I believe our paddies and wetlands deserve far more attention than they get.
+portrait: /assets/img/afiq-yahya.jpg
+portrait_alt: Afiq Yahya scanning for birds through binoculars from a boat on the river
 ---
 
 ## How it started

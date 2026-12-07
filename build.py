@@ -699,9 +699,13 @@ def recommendations_html():
 def md_page(name, active, kicker):
     meta, body = read_md(ROOT / "src" / "pages" / f"{name}.md")
     content = render_md(body).replace("<!-- RECOMMENDATIONS -->", recommendations_html())
+    head = (f'<p class="kicker">{esc(kicker)}</p><h1>{esc(meta.get("title", active))}</h1>'
+            + (f'<p class="lede">{esc(meta["lede"])}</p>' if meta.get("lede") else ""))
+    if meta.get("portrait"):
+        head = (f'<div class="page-head-text">{head}</div>'
+                f'<figure class="portrait"><img src="{esc(meta["portrait"])}" alt="{esc(meta.get("portrait_alt", ""))}" width="900" height="900"></figure>')
     html_body = f"""<article class="wrap narrow">
-  <header class="page-head"><p class="kicker">{esc(kicker)}</p><h1>{esc(meta.get('title', active))}</h1>
-  {f'<p class="lede">{esc(meta["lede"])}</p>' if meta.get('lede') else ''}</header>
+  <header class="page-head{' page-head--portrait' if meta.get('portrait') else ''}">{head}</header>
   <div class="prose">{content}</div>
 </article>"""
     return page(meta.get("title", active), html_body, active, meta.get("lede", ""))

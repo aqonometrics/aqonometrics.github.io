@@ -354,3 +354,12 @@ body.lb-open { overflow: hidden; }
 .rec-title { font: 600 1rem/1.3 var(--serif); }
 .rec-by { font-size: .82rem; color: var(--muted); }
 .rec-note { font-size: .9rem; color: var(--ink-2); margin: 4px 0 0; }
+
+/* about: portrait beside the intro */
+.page-head--portrait { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 36px; align-items: center; }
+.portrait { margin: 0; }
+.portrait img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 24px; border: 4px solid #fff; box-shadow: 0 6px 24px rgba(28, 36, 32, .14); }
+@media (max-width: 640px) {
+  .page-head--portrait { grid-template-columns: 1fr; gap: 20px; }
+  .portrait { order: -1; width: 160px; }
+}
