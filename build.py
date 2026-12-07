@@ -76,7 +76,7 @@ def render_md(body):
     return out
 
 # ---------------------------------------------------------------- layout
-NAV = [("Home", "/"), ("Species", "/species/"), ("Explore", "/explore/"), ("Goose Watch", "/goose-watch/"), ("Advocacy", "/advocacy/"), ("About", "/about/")]
+NAV = [("Home", "/"), ("Species", "/species/"), ("Explore", "/explore/"), ("Goose Watch", "/goose-watch/"), ("Advocacy", "/advocacy/"), ("Resources", "/resources/"), ("About", "/about/")]
 INSTAGRAM = "pwoddiibordie"
 
 def page(title, body, active="", desc="", og_image="", body_class="", head_extra=""):
@@ -650,8 +650,9 @@ def main():
     write("goose-watch/index.html", goose_watch())
     write("about/index.html", md_page("about", "About", "About me"))
     write("advocacy/index.html", md_page("advocacy", "Advocacy", "Advocacy"))
+    write("resources/index.html", md_page("resources", "Resources", "Resources"))
     write("404.html", not_found())
-    urls = ["/", "/species/", "/explore/", "/goose-watch/", "/about/", "/advocacy/"] + [f"/species/{d['slug']}/" for d in species]
+    urls = ["/", "/species/", "/explore/", "/resources/", "/goose-watch/", "/about/", "/advocacy/"] + [f"/species/{d['slug']}/" for d in species]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"<url><loc>{BASE_URL}{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     print(f"Built {len(species)} species pages ({n_species} Brunei + {n_world - n_species} abroad; {len(profiles)} full profiles), {n_families}/{n_families_w} families, {n_sites}/{n_sites_w} sites.")
