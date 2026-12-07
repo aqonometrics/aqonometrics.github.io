@@ -63,7 +63,8 @@ p { margin: 0 0 1em; }
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; margin-top: -40px; position: relative; }
 .stats div { background: var(--paper); padding: 22px 24px; }
 .stats strong { display: block; font: 600 2.2rem/1 var(--serif); color: var(--forest); }
-.stats span { color: var(--muted); font-size: .9rem; }
+.stats div > span { color: var(--muted); font-size: .9rem; }
+.stats strong span { font: inherit; color: inherit; }
 
 section { margin-bottom: 72px; }
 .stats + * {}
