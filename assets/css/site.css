@@ -392,3 +392,27 @@ html.map-full-open, html.map-full-open body { overflow: hidden; }
   .map-wrap.is-full .map { min-height: 0; height: 100%; }
   .map-wrap.is-full .site-panel { max-height: none; height: 100%; }
 }
+
+/* Goose Watch photo slideshow beside the page heading */
+.page-head--slides { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 480px); gap: 40px; align-items: center; }
+.gw-show { outline: none; }
+.gw-show:focus-visible .gw-slide.is-on img { box-shadow: 0 0 0 3px #8A6400; }
+.gw-frame { position: relative; }
+.gw-slide img { border-radius: var(--r); background: #E7E4DC; }
+.gw-slide { margin: 0; display: none; }
+.gw-slide.is-on { display: block; animation: gw-fade .5s ease; }
+.gw-slide img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.gw-slide figcaption { padding: 10px 2px 0; color: var(--ink); font-size: .88rem; line-height: 1.45; min-height: 3.6em; }
+.gw-slide figcaption span { display: block; margin-top: 2px; font-size: .75rem; color: var(--muted, #6B716D); }
+.gw-nav { position: absolute; top: calc((100% - 3.6em - 10px) / 2); transform: translateY(-50%); width: 38px; height: 38px; border: 0; border-radius: 50%; cursor: pointer;
+  background: rgba(255, 255, 255, .86); color: #1C2420; font-size: 1.6rem; line-height: 1; display: flex; align-items: center; justify-content: center;
+  opacity: 0; transition: opacity .2s; }
+.gw-prev { left: 10px; } .gw-next { right: 10px; }
+.gw-show:hover .gw-nav, .gw-nav:focus-visible { opacity: 1; }
+@media (hover: none) { .gw-nav { opacity: .9; } }
+.gw-dots { display: flex; justify-content: center; gap: 6px; margin-top: 8px; }
+.gw-dot { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 50%; background: #CFCAC0; cursor: pointer; }
+.gw-dot.is-on { background: #1F4D3A; width: 20px; border-radius: 4px; }
+@keyframes gw-fade { from { opacity: .35; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .gw-slide.is-on { animation: none; } }
+@media (max-width: 900px) { .page-head--slides { grid-template-columns: 1fr; gap: 22px; } }

@@ -601,11 +601,47 @@ def goose_watch():
         for x in reversed(visits))
     n_checks, n_seen = len(visits), len(seen)
 
-    body = f"""<section class="wrap page-head">
+    slides = [
+        ("gw-01", "4 Dec 2026", "An adult: the white patch at the base of the bill and the orange-pink bill give the species its name.",
+         "Greater White-fronted Goose standing in green paddy, showing its white forehead patch and orange-pink bill"),
+        ("gw-02", "4 Dec 2026", "Feeding together on young rice.",
+         "Several Greater White-fronted Geese feeding in a grassy paddy field at the edge of tall grass"),
+        ("gw-03", "1 Dec 2026", "All five in flight on the day they were found.",
+         "Five geese flying across a pale blue sky"),
+        ("gw-04", "4 Dec 2026", "A wing stretch between bouts of grazing.",
+         "A goose raising both wings in a paddy field while two others stand beside it"),
+        ("gw-05", "3 Dec 2026", "Grazing among rice shoots.",
+         "Geese walking through bright green rice shoots"),
+        ("gw-06", "4 Dec 2026", "Two of the group at the field edge.",
+         "Two Greater White-fronted Geese at the grassy edge of a paddy field"),
+        ("gw-07", "4 Dec 2026", "Another wing flap in the evening light.",
+         "A goose flapping its wings among others in a sunlit paddy field"),
+        ("gw-08", "1 Dec 2026", "The first sighting: feeding in a harvested, partly flooded field.",
+         "Geese feeding on a muddy, recently harvested paddy field"),
+    ]
+    slide_html = "".join(
+        f'<figure class="gw-slide{" is-on" if i == 0 else ""}" data-i="{i}"{"" if i == 0 else " aria-hidden=\"true\""}>'
+        f'<img src="/assets/photos/goose-watch/{f}.jpg" width="1200" height="800" alt="{esc(alt)}"{"" if i == 0 else " loading=\"lazy\""}>'
+        f'<figcaption>{esc(cap)} <span>{d} · © Afiq Yahya</span></figcaption></figure>'
+        for i, (f, d, cap, alt) in enumerate(slides))
+    dots = "".join(f'<button type="button" class="gw-dot{" is-on" if i == 0 else ""}" aria-label="Photo {i + 1} of {len(slides)}"></button>'
+                   for i in range(len(slides)))
+
+    body = f"""<section class="wrap page-head page-head--slides">
+  <div>
   <p class="kicker">Goose Watch · Kulapis-Batong, Brunei-Muara</p>
   <h1>Goose Watch</h1>
   <p class="lede">Five Greater White-fronted Geese from the Arctic have been spending the northern winter on paddy fields in Brunei since about November 2026, the first known record for Brunei. This page follows their stay, from the day they were found to the day they leave.</p>
+  </div>
+  <div class="gw-show" role="region" aria-roledescription="carousel" aria-label="Photos of the geese">
+    <div class="gw-frame">{slide_html}
+      <button type="button" class="gw-nav gw-prev" aria-label="Previous photo">&#8249;</button>
+      <button type="button" class="gw-nav gw-next" aria-label="Next photo">&#8250;</button>
+    </div>
+    <div class="gw-dots">{dots}</div>
+  </div>
 </section>
+<script src="/assets/js/gw-slides.js" defer></script>
 <section class="wrap" aria-label="Current status"><div class="stats gw-stats">
   <div class="gw-status {cls}"><strong>{status}</strong><span>{note}</span></div>
   <div><strong>{short_date(last["date"])}</strong><span>last confirmed{f", {last['time']}" if last["time"] else ""} · {last_n} of 5</span></div>
