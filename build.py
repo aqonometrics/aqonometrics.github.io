@@ -348,12 +348,58 @@ def recent_list(seq, key, date_of):
         f'<li><a href="/species/{d["slug"]}/"><span class="r-no">#{d[key]}</span><span class="r-name">{esc(d["common"])}</span><span class="r-date">{fmt_date(date_of(d))}</span></a></li>'
         for d in seq[-6:][::-1])
 
+# ---------------------------------------------------------------- lifer of the day
+def fnv1a(text):
+    h = 0x811C9DC5
+    for ch in text.encode("utf-8"):
+        h ^= ch
+        h = (h * 0x01000193) & 0xFFFFFFFF
+    return h
+
+def lotd_payload():
+    """Every species on the list, in a fixed shuffled order (by a hash of its slug).
+    lotd.js shows entry (day number in Brunei time) mod n, so the pick changes at
+    midnight and runs through the whole list before any species repeats."""
+    rows = []
+    for d in sorted(species, key=lambda d: fnv1a(d["slug"])):
+        w = d["world"]
+        rows.append({
+            "slug": d["slug"], "name": d["common"], "sci": d["sci"], "family": d["family_common"],
+            "img": photo_path(d["slug"]) or "", "bn": d["bn"],
+            "bn_no": d.get("lifer_no"), "bn_date": d.get("first_date") if d["bn"] else None, "bn_loc": d.get("first_loc") if d["bn"] else None,
+            "w_no": d["world_no"], "w_date": w["first_date"], "w_loc": w["first_loc"],
+            "n": d.get("n_checklists") if d["bn"] else w.get("n_checklists"),
+            "mono": monogram(d["common"]), "tint": tint(d["order"]),
+        })
+    return rows
+
+def lotd_static(rows, scope):
+    pool = [r for r in rows if r["bn"]] if scope == "bn" else rows
+    day = (datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).date() - datetime.date(1970, 1, 1)).days
+    r = pool[day % len(pool)]
+    no, date, loc = (r["bn_no"], r["bn_date"], r["bn_loc"]) if scope == "bn" else (r["w_no"], r["w_date"], r["w_loc"])
+    media = (f'<img src="{r["img"]}" alt="{esc(r["name"])}" loading="lazy">' if r["img"]
+             else f'<span class="mono" style="--tint:{r["tint"]}">{esc(r["mono"])}</span>')
+    label = "Brunei lifer" if scope == "bn" else "Lifer"
+    n = r["n"]
+    return f"""<a class="lotd scope-{'bn' if scope == 'bn' else 'world'}" href="/species/{r['slug']}/" data-lotd="{scope}">
+    <div class="lotd-media" data-lotd-media>{media}</div>
+    <div class="lotd-body">
+      <p class="kicker">Lifer of the day</p>
+      <h3 data-lotd-name>{esc(r['name'])}</h3>
+      <p class="lotd-sci"><i data-lotd-sci>{esc(r['sci'])}</i> · <span data-lotd-family>{esc(r['family'])}</span></p>
+      <p class="lotd-meta" data-lotd-meta>{label} #{no} · first seen {fmt_date(date)} at {esc(loc)}{f" · on {n} checklists" if n else ""}</p>
+      <p class="lotd-more">Read about it →</p>
+    </div>
+  </a>"""
+
 def home():
     featured = [d for d in by_lifer if d["slug"] in profiles]
     feat_cards = "\n".join(card(d, eager=True) for d in sorted(featured, key=lambda d: -d["lifer_no"]))
     recent_bn = recent_list(by_lifer, "lifer_no", lambda d: d["first_date"])
     recent_w = recent_list(by_world, "world_no", lambda d: d["world"]["first_date"])
     hero_img = photo_path("northern-pintail")
+    lotd_rows = lotd_payload()
     body = f"""<section class="hero">
   <img class="hero-img" src="{hero_img}" alt="Northern Pintail on a flooded paddy at Wasan, Brunei">
   <div class="hero-shade"></div>
@@ -379,11 +425,16 @@ def home():
     <ol class="recent scope-world">{recent_w}</ol>
     <p><a href="/species/">See the full list →</a></p>
   </div>
+  <div class="home-side">
   <div class="callout">
     <p class="kicker">In the news · December 2026</p>
     <h2>Arctic geese on a Brunei paddy</h2>
     <p>Five Greater White-fronted Geese from the Arctic spent weeks on a harvested paddy at Kulapis-Batong, a probable first for Brunei. The find made national news, and the <em>Borneo Bulletin</em> interviewed me about it.</p>
     <p class="callout-links"><a href="/goose-watch/">Follow Goose Watch →</a><a href="https://borneobulletin.com.bn/arctic-geese-spotted-in-batong/" rel="noopener">Read the Borneo Bulletin story ↗</a><a href="/species/greater-white-fronted-goose/">Read the species profile →</a></p>
+  </div>
+  {lotd_static(lotd_rows, "bn")}
+  {lotd_static(lotd_rows, "world")}
+  <script type="application/json" id="lotd-data">{json.dumps(lotd_rows, ensure_ascii=False).replace("</", "<\\/")}</script>
   </div>
 </section>
 <section class="wrap">
@@ -391,7 +442,8 @@ def home():
   <h2>Start here</h2>
   <div class="grid grid--feature">{feat_cards}</div>
 </section>"""
-    return page("", body, "Home", og_image=hero_img or "", body_class="home")
+    return page("", body, "Home", og_image=hero_img or "", body_class="home",
+                head_extra=f'<script src="{v("/assets/js/lotd.js")}" defer></script>')
 
 # ---------------------------------------------------------------- explore
 def explore():
@@ -401,14 +453,7 @@ def explore():
            "wno": d["world_no"], "wdate": d["world"]["first_date"]} for d in species]
     payload = {"species": sp, "sites": sites["sites"]}
 
-    def fam_table(rows):
-        fam = collections.Counter((d["family_common"], d["family"]) for d in rows)
-        trs = "".join(f'<tr><td>{esc(f)} (<i>{esc(s)}</i>)</td><td>{n}</td></tr>' for (f, s), n in sorted(fam.items(), key=lambda x: (-x[1], x[0][0])))
-        return f'<table><thead><tr><th>Family</th><th>Species</th></tr></thead><tbody>{trs}</tbody></table>'
 
-    def life_table(seq, key, date_of):
-        trs = "".join(f'<tr><td>{d[key]}</td><td>{fmt_date(date_of(d))}</td><td><a href="/species/{d["slug"]}/">{esc(d["common"])}</a></td></tr>' for d in seq)
-        return f'<table><thead><tr><th>#</th><th>First seen</th><th>Species</th></tr></thead><tbody>{trs}</tbody></table>'
 
     body = f"""<section class="wrap page-head">
   <p class="kicker">Explore · {dual("Brunei", "World")}</p>
@@ -420,7 +465,6 @@ def explore():
   <div class="ex-head"><div><p class="kicker">1 · Over time</p><h2>How the list grew</h2></div>
   <p class="ex-note">Each step is a new species. The flat stretches are weeks without a lifer, and the steep runs are new habitats or the start of migration season.</p></div>
   <div class="chart-card"><p class="chart-title">{dual("Brunei species confirmed, cumulative", "Species confirmed worldwide, cumulative")}</p><div id="growth-chart" class="chart" role="img" aria-label="Step chart of cumulative species confirmed from May to December 2026"></div></div>
-  <details class="table-view"><summary>View as table</summary><div class="scope-bn">{life_table(by_lifer, "lifer_no", lambda d: d["first_date"])}</div><div class="scope-world">{life_table(by_world, "world_no", lambda d: d["world"]["first_date"])}</div></details>
 </section>
 
 <section class="wrap ex-block" id="map">
@@ -433,7 +477,6 @@ def explore():
   <div class="ex-head"><div><p class="kicker">3 · By family</p><h2>Who is on the list</h2></div>
   <p class="ex-note">{dual(n_families, n_families_w)} bird families so far. Herons and egrets lead, because so much of my birding is on paddies. Click a bar to open the species list filtered to that family.</p></div>
   <div class="chart-card"><p class="chart-title">Species per family (top 15)</p><div id="family-chart" class="chart" role="img" aria-label="Bar chart of species per bird family"></div></div>
-  <details class="table-view"><summary>View all families as a table</summary><div class="scope-bn">{fam_table(bn_species)}</div><div class="scope-world">{fam_table(species)}</div></details>
 </section>
 <div id="tip" class="tip" role="tooltip" hidden></div>
 <script>window.EXPLORE = {json.dumps(payload, ensure_ascii=False)};</script>
