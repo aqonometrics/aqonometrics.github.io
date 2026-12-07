@@ -3,7 +3,7 @@ title: Resources
 lede: Guides, codes of conduct and references I use and recommend. This page starts with how to watch and photograph birds without harming them.
 ---
 
-**On this page:** [Ethical Birding](#ethical-birding) · [Further reading](#further-reading)
+**On this page:** [Ethical Birding](#ethical-birding) · [Recommendations](#recommendations) · [Further reading](#further-reading)
 
 ## Ethical Birding {#ethical-birding}
 
@@ -55,6 +55,10 @@ Bird and report with honesty and integrity.[^aba] Only count what you are sure o
 - **Wild Life Protection Act (Cap. 102).** It is an offence to hunt, kill or capture any animal listed as protected without a licence. In a declared Wildlife Sanctuary, a range of activities is restricted.[^cap102] The Act's definition of a "trophy" includes feathers, eggs and nests, as well as other parts of an animal.[^cap102]
 - **Wild Fauna and Flora Act (Cap. 286).** It puts CITES into effect in Brunei, the international convention on trade in endangered species.[^cap286] Trading, importing or exporting species listed by CITES requires a permit from the Director of the Forestry Department.[^cap286-permits]
 - **Neither law protects every bird.** Many species, including most migrants, aren't on the protected list, so their safety depends mostly on how people treat them. If you see birds being trapped or sold, note what you saw and where, and report it to the authorities. The Forestry Department handles CITES permits.
+
+## Recommendations {#recommendations}
+
+<!-- RECOMMENDATIONS -->
 
 ## Further reading {#further-reading}
 

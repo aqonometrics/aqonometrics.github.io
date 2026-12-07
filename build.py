@@ -90,10 +90,30 @@ def tldr_box(meta):
                   f'<span>{markdown.markdown(x)[3:-4]}</span></li>' for i, x in enumerate(items))
     return f'<aside class="tldr" aria-label="TLDR summary"><p class="record-kicker">TLDR</p><ul>{lis}</ul></aside>'
 
+def renumber_footnotes(html_out):
+    """Number footnotes in reading order and sort the source list to match."""
+    order = []
+    for fid in re.findall(r'class="footnote-ref" href="#fn:([^"]+)"', html_out):
+        if fid not in order:
+            order.append(fid)
+    if not order:
+        return html_out
+    num = {fid: i + 1 for i, fid in enumerate(order)}
+    html_out = re.sub(r'(class="footnote-ref" href="#fn:([^"]+)">)\d+(</a>)',
+                      lambda m: f"{m.group(1)}{num.get(m.group(2), '?')}{m.group(3)}", html_out)
+    m = re.search(r'(<div class="footnote">\s*<hr\s*/?>\s*<ol>)(.*?)(</ol>\s*</div>)', html_out, re.S)
+    if m:
+        items = re.findall(r'<li id="fn:([^"]+)">.*?</li>', m.group(2), re.S)
+        blocks = {fid: blk for fid, blk in zip(items, re.findall(r'<li id="fn:[^"]+">.*?</li>', m.group(2), re.S))}
+        ordered = [blocks[f] for f in order if f in blocks] + [blocks[f] for f in items if f not in num]
+        html_out = html_out[:m.start(2)] + "\n".join(ordered) + html_out[m.end(2):]
+    return html_out
+
 def render_md(body):
     md = markdown.Markdown(extensions=["footnotes", "sane_lists", "attr_list"],
                            extension_configs={"footnotes": {"BACKLINK_TEXT": "↩", "USE_DEFINITION_ORDER": False}})
     out = md.convert(body)
+    out = renumber_footnotes(out)
     out = re.sub(r"</sup>(\s*)<sup", r"</sup>,<sup", out)   # comma between adjacent footnote refs
     # Drop the empty "Sources" heading; footnotes render as the sources list.
     out = re.sub(r"<h2[^>]*>Sources</h2>\s*", "", out)
@@ -107,6 +127,7 @@ NAV = [("Home", "/"), ("Life List", "/species/"), ("Life Map", "/explore/"), ("G
 INSTAGRAM = "pwoddiibordie"
 # Drop-down menus in the header (label -> [(text, link), ...])
 NAV_MENUS = {"Resources": [("Ethical Birding", "/resources/#ethical-birding"),
+                           ("Recommendations", "/resources/#recommendations"),
                            ("Further reading", "/resources/#further-reading")]}
 
 def page(title, body, active="", desc="", og_image="", body_class="", head_extra=""):
@@ -656,9 +677,28 @@ def goose_watch():
                 img or "")
 
 # ---------------------------------------------------------------- simple pages
+def recommendations_html():
+    f = ROOT / "data" / "recommendations.json"
+    if not f.exists():
+        return ""
+    rec = json.loads(f.read_text())
+    out = [f'<p>{esc(rec.get("intro", ""))}</p>']
+    for g in rec["groups"]:
+        cards = []
+        for it in g["items"]:
+            url = f'https://www.youtube.com/watch?v={it["id"]}'
+            note = f'<p class="rec-note">{esc(it["note"])}</p>' if it.get("note") else ""
+            cards.append(f'<a class="rec-card" href="{url}" target="_blank" rel="noopener">'
+                         f'<span class="rec-thumb"><img src="https://i.ytimg.com/vi/{it["id"]}/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">'
+                         f'<span class="rec-play" aria-hidden="true"></span></span>'
+                         f'<span class="rec-body"><span class="rec-title">{esc(it["title"])}</span>'
+                         f'<span class="rec-by">{esc(it["by"])} · YouTube ↗</span>{note}</span></a>')
+        out.append(f'<h3>{esc(g["title"])}</h3><div class="rec-grid">{"".join(cards)}</div>')
+    return "".join(out)
+
 def md_page(name, active, kicker):
     meta, body = read_md(ROOT / "src" / "pages" / f"{name}.md")
-    content = render_md(body)
+    content = render_md(body).replace("<!-- RECOMMENDATIONS -->", recommendations_html())
     html_body = f"""<article class="wrap narrow">
   <header class="page-head"><p class="kicker">{esc(kicker)}</p><h1>{esc(meta.get('title', active))}</h1>
   {f'<p class="lede">{esc(meta["lede"])}</p>' if meta.get('lede') else ''}</header>
