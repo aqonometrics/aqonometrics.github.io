@@ -363,9 +363,9 @@
    "first_loc": "Pantai Jerudong",
    "first_locid": "L74663341",
    "first_sub": "S377943262",
-   "n_checklists": 51,
+   "n_checklists": 52,
    "max_count": 50,
-   "last_date": "2026-12-06",
+   "last_date": "2026-12-07",
    "sites": [
     "Adin Bisa",
     "Badas",
@@ -393,9 +393,9 @@
   "first_loc": "Pantai Jerudong",
   "first_locid": "L74663341",
   "first_sub": "S377943262",
-  "n_checklists": 50,
+  "n_checklists": 51,
   "max_count": 50,
-  "last_date": "2026-12-06",
+  "last_date": "2026-12-07",
   "sites": [
    "Adin Bisa",
    "Badas",
@@ -934,9 +934,9 @@
    "first_loc": "Kg Katimahar Agripark",
    "first_locid": "L73999558",
    "first_sub": "S378610591",
-   "n_checklists": 27,
+   "n_checklists": 28,
    "max_count": 50,
-   "last_date": "2026-12-06",
+   "last_date": "2026-12-07",
    "sites": [
     "Adin Bisa",
     "Badas",
@@ -955,9 +955,9 @@
   "first_loc": "Kg Katimahar Agripark",
   "first_locid": "L73999558",
   "first_sub": "S378610591",
-  "n_checklists": 27,
+  "n_checklists": 28,
   "max_count": 50,
-  "last_date": "2026-12-06",
+  "last_date": "2026-12-07",
   "sites": [
    "Adin Bisa",
    "Badas",
@@ -993,9 +993,9 @@
    "first_loc": "Luagan Lalak",
    "first_locid": "L3624665",
    "first_sub": "S385593794",
-   "n_checklists": 8,
+   "n_checklists": 9,
    "max_count": 80,
-   "last_date": "2026-12-06",
+   "last_date": "2026-12-07",
    "sites": [
     "Kg Kulapis-Batong Farm",
     "Luagan Lalak",
@@ -1006,9 +1006,9 @@
   "first_loc": "Luagan Lalak",
   "first_locid": "L3624665",
   "first_sub": "S385593794",
-  "n_checklists": 8,
+  "n_checklists": 9,
   "max_count": 80,
-  "last_date": "2026-12-06",
+  "last_date": "2026-12-07",
   "sites": [
    "Kg Kulapis-Batong Farm",
    "Luagan Lalak",
@@ -1509,9 +1509,9 @@
    "first_loc": "Kg Kulapis-Batong Farm",
    "first_locid": "L75782493",
    "first_sub": "S414470460",
-   "n_checklists": 2,
+   "n_checklists": 3,
    "max_count": 1,
-   "last_date": "2026-12-02",
+   "last_date": "2026-12-07",
    "sites": [
     "Kg Kulapis-Batong Farm",
     "Wasan Rice Fields"
@@ -1521,9 +1521,9 @@
   "first_loc": "Kg Kulapis-Batong Farm",
   "first_locid": "L75782493",
   "first_sub": "S414470460",
-  "n_checklists": 2,
+  "n_checklists": 3,
   "max_count": 1,
-  "last_date": "2026-12-02",
+  "last_date": "2026-12-07",
   "sites": [
    "Kg Kulapis-Batong Farm",
    "Wasan Rice Fields"
@@ -4660,9 +4660,9 @@
    "first_loc": "Kg Katimahar Agripark",
    "first_locid": "L73999558",
    "first_sub": "S378610591",
-   "n_checklists": 34,
+   "n_checklists": 35,
    "max_count": 200,
-   "last_date": "2026-12-06",
+   "last_date": "2026-12-07",
    "sites": [
     "Adin Bisa",
     "Badas",
@@ -4682,9 +4682,9 @@
   "first_loc": "Kg Katimahar Agripark",
   "first_locid": "L73999558",
   "first_sub": "S378610591",
-  "n_checklists": 34,
+  "n_checklists": 35,
   "max_count": 200,
-  "last_date": "2026-12-06",
+  "last_date": "2026-12-07",
   "sites": [
    "Adin Bisa",
    "Badas",
@@ -4780,9 +4780,9 @@
    "first_loc": "Kg Kulapis-Batong Farm",
    "first_locid": "L75782493",
    "first_sub": "S398546307",
-   "n_checklists": 6,
+   "n_checklists": 7,
    "max_count": 20,
-   "last_date": "2026-12-06",
+   "last_date": "2026-12-07",
    "sites": [
     "Kg Katimahar Agripark",
     "Kg Kulapis-Batong Farm",
@@ -4793,9 +4793,9 @@
   "first_loc": "Kg Kulapis-Batong Farm",
   "first_locid": "L75782493",
   "first_sub": "S398546307",
-  "n_checklists": 6,
+  "n_checklists": 7,
   "max_count": 20,
-  "last_date": "2026-12-06",
+  "last_date": "2026-12-07",
   "sites": [
    "Kg Katimahar Agripark",
    "Kg Kulapis-Batong Farm",
@@ -4850,5 +4850,44 @@
   ],
   "lifer_no": 71,
   "world_no": 69
+ },
+ {
+  "common": "Paddyfield Pipit",
+  "sci": "Anthus rufulus",
+  "slug": "paddyfield-pipit",
+  "code": "oripip1",
+  "order": "Passeriformes",
+  "family": "Motacillidae",
+  "family_common": "Wagtails and Pipits",
+  "taxon_order": 31998.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-12-07",
+   "first_loc": "Kg Kulapis-Batong Farm",
+   "first_locid": "L75782493",
+   "first_sub": "S415652458",
+   "n_checklists": 1,
+   "max_count": 2,
+   "last_date": "2026-12-07",
+   "sites": [
+    "Kg Kulapis-Batong Farm"
+   ]
+  },
+  "first_date": "2026-12-07",
+  "first_loc": "Kg Kulapis-Batong Farm",
+  "first_locid": "L75782493",
+  "first_sub": "S415652458",
+  "n_checklists": 1,
+  "max_count": 2,
+  "last_date": "2026-12-07",
+  "sites": [
+   "Kg Kulapis-Batong Farm"
+  ],
+  "lifer_no": 104,
+  "world_no": 106
  }
 ]
