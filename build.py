@@ -64,10 +64,37 @@ def read_md(path):
         body = text
     return meta, body
 
+SECTION_ORDER = ["Ecological importance", "Origin", "Lineage", "Identification", "Behaviour"]
+
+def reorder_sections(body):
+    """Put species-profile sections in SECTION_ORDER (unknown sections keep their place, Sources last)."""
+    parts = re.split(r"(?m)^(?=## )", body)
+    head, secs = parts[0], parts[1:]
+    def title(sec):
+        return sec.splitlines()[0][3:].strip()
+    known = {title(x): x for x in secs}
+    ordered = [known[t] for t in SECTION_ORDER if t in known]
+    others = [x for x in secs if title(x) not in SECTION_ORDER and title(x) != "Sources"]
+    tail = [x for x in secs if title(x) == "Sources"]
+    return head + "".join(x if x.endswith("\n\n") else x.rstrip("\n") + "\n\n" for x in ordered + others + tail)
+
+def tldr_box(meta):
+    items = [x.strip() for x in meta.get("tldr", "").split("||") if x.strip()]
+    if not items:
+        return ""
+    labels = ["Origin", "Lineage", "Identification", "Behaviour", "Ecological importance"]
+    if len(items) == len(labels):   # show in page order: ecological importance first
+        order = [4, 0, 1, 2, 3]
+        items, labels = [items[i] for i in order], [labels[i] for i in order]
+    lis = "".join(f'<li><span class="tldr-k">{labels[i] if i < len(labels) else ""}</span>'
+                  f'<span>{markdown.markdown(x)[3:-4]}</span></li>' for i, x in enumerate(items))
+    return f'<aside class="tldr" aria-label="At a glance"><p class="record-kicker">At a glance</p><ul>{lis}</ul></aside>'
+
 def render_md(body):
     md = markdown.Markdown(extensions=["footnotes", "sane_lists", "attr_list"],
-                           extension_configs={"footnotes": {"BACKLINK_TEXT": "↩"}})
+                           extension_configs={"footnotes": {"BACKLINK_TEXT": "↩", "USE_DEFINITION_ORDER": False}})
     out = md.convert(body)
+    out = re.sub(r"</sup>(\s*)<sup", r"</sup>,<sup", out)   # comma between adjacent footnote refs
     # Drop the empty "Sources" heading; footnotes render as the sources list.
     out = re.sub(r"<h2[^>]*>Sources</h2>\s*", "", out)
     out = out.replace('<div class="footnote">', '<section class="sources"><h2>Sources</h2><div class="footnote">', 1)
@@ -265,7 +292,7 @@ def species_page(d):
         hero = f"""<div class="sp-hero sp-hero--empty" style="--tint:{tint(d['order'])}"><span>{monogram(d['common'])}</span>
 <p>Photo to come</p></div>"""
     if body:
-        content, status = render_md(body), ""
+        content, status = tldr_box(meta) + render_md(reorder_sections(body)), ""
     else:
         content = f"""<div class="stub">
 <h2>Profile in progress</h2>

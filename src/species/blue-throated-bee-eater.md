@@ -5,6 +5,7 @@ brunei_status: Common
 size: about 21 cm plus tail streamers
 photo: blue-throated-bee-eater
 photo_caption: Adult with its long central tail feathers, Kg Katimahar Agripark, 5 December 2026.
+tldr: Found from southern China to the Greater Sunda Islands. Some flocks cross the Strait of Malacca each spring to breed. || Belongs to the bee-eater family (Meropidae), in the same order as the kingfishers and rollers. It has no subspecies. || Chestnut cap, black mask, blue throat and green body, with long streamers on the tail. || Catches insects in flight and beats out bee and wasp stings before eating them. Nests in tunnels dug into flat, sandy ground. || Keeps flying insects in check, but its nesting colonies are lost when open sandy ground is cleared. Least Concern.
 summary: A green, chestnut and blue aerial hunter that catches bees and wasps on the wing, then beats out their stings before eating them.
 ---
 

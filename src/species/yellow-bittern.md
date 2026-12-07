@@ -5,6 +5,7 @@ brunei_status: Uncommon; status in Borneo poorly known
 size: 36–38 cm
 photo: yellow-bittern
 photo_caption: Yellow Bittern at the edge of a paddy, 2 December 2026.
+tldr: Breeds from India to Japan and Indonesia, and northern birds migrate south. Whether it breeds in Borneo is poorly known. || A small heron, moved from *Ixobrychus* to *Botaurus* (the large bitterns) in 2023. || 36–38 cm and buff, with black flight feathers that flash when it flies. || Hunts alone in reeds and grass. When alarmed it freezes with its bill pointing at the sky. || A small predator in the paddies that needs the uncut, reedy edges of ditches and bunds to hunt and nest.
 summary: The smallest heron in Brunei's paddies. Buff and black, it is easy to overlook until it flies, and a master of standing perfectly still.
 ---
 

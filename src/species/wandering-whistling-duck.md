@@ -5,6 +5,7 @@ brunei_status: Resident
 size: 54–60 cm
 photo: wandering-whistling-duck
 photo_caption: Wandering Whistling-Ducks among flowering water plants, 2 December 2026.
+tldr: Lives year-round from the Philippines and Borneo to Australia and the Pacific islands. || Belongs to an old, separate branch of the waterfowl, and is the reference species for its genus, *Dendrocygna*. || Tall and upright, rich red-brown with a pale face, a dark crown stripe and a spotted breast. Flocks whistle constantly. || Very sociable, sometimes in flocks of thousands. It eats water plants and nests on the ground in the wet season. || Carries seeds between wetlands, and the size of its flocks shows how much wetland is left. Rarer ducks often hide among them.
 summary: Brunei's resident wetland duck. Its flocks of long-legged, upright birds hold the paddies together, and rarer migrant ducks are usually found among them.
 ---
 

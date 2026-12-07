@@ -5,6 +5,7 @@ brunei_status: Scarce winter visitor
 size: about 41 cm
 photo: garganey
 photo_caption: Garganey (centre, striped face) resting with Wandering Whistling-Ducks at Wasan rice fields, 4 December 2026. Three were present.
+tldr: Every bird migrates. It winters in Africa, South Asia and Australasia, and it is the migrant duck most widely recorded in Borneo. || Moved from *Anas* to *Spatula* after a 2009 DNA study, so it now shares a genus with the shovelers and blue-winged teals. || A small duck, about 41 cm. Females and non-breeding birds have a strongly striped face. || Feeds by skimming the surface and takes off in a fast, twisting flight. Here it mixes with whistling-duck flocks. || Spreads seeds and links wetlands thousands of kilometres apart. Least Concern, but declining.
 summary: A small duck that spends the summer far to the north and the winter in the tropics. It is the migrant duck most often found across Borneo, usually on flooded paddies.
 ---
 

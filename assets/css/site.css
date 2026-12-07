@@ -168,7 +168,6 @@ section { margin-bottom: 72px; }
   .r-date { grid-column: 2; }
 }
 .card[hidden] { display: none; }
-sup + sup::before { content: ","; }
 .home main > section:nth-of-type(2) { margin-bottom: 64px; }
 
 /* explore */
@@ -333,3 +332,11 @@ body.lb-open { overflow: hidden; }
 .nav .nav-menu a:hover, .nav .nav-menu a:focus-visible { background: var(--paper-2); color: var(--forest); }
 .nav-dd:hover .nav-menu, .nav-dd:focus-within .nav-menu { opacity: 1; visibility: visible; transform: translateY(0); }
 @media (max-width: 760px) { .nav-menu { right: 0; left: auto; } }
+
+/* species TL;DR box */
+.tldr { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--forest); border-radius: var(--r); padding: 18px 22px 8px; margin: 0 0 32px; }
+.tldr ul { list-style: none; margin: 0; padding: 0; }
+.tldr li { display: grid; grid-template-columns: 150px 1fr; gap: 14px; padding: 9px 0; border-top: 1px solid var(--line); font-size: .98rem; line-height: 1.5; }
+.tldr li:first-child { border-top: 0; }
+.tldr-k { font: 600 .72rem/1.7 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
+@media (max-width: 600px) { .tldr li { grid-template-columns: 1fr; gap: 2px; } }

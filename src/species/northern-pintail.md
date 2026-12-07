@@ -5,6 +5,7 @@ brunei_status: Rare winter visitor
 size: 51–76 cm
 photo: northern-pintail
 photo_caption: Non-breeding male among whistling-ducks and egrets, Wasan rice fields, 4 December 2026. This bird was my 100th Brunei species.
+tldr: Breeds across the far north of Europe, Asia and North America. In Borneo it is a rare winter visitor, and this one was my 100th Brunei species. || A typical dabbling duck (*Anas*). Its closest relatives are the other pintails. || Look for the long, slim neck, grey bill and pointed tail. Non-breeding males keep the green wing patch. || Feeds mostly at dusk and at night, reaching about 30 cm below the surface, and joins mixed flocks of ducks. || Spreads the seeds of wetland plants. Globally Least Concern, but Endangered in Europe.
 summary: A slender, long-necked duck from the far north that reaches Borneo only in small numbers in winter, usually alone among flocks of local ducks.
 ---
 

@@ -6,6 +6,7 @@ size: 65–78 cm
 photo: greater-white-fronted-goose
 press: Borneo Bulletin|Arctic geese spotted in Batong|https://borneobulletin.com.bn/arctic-geese-spotted-in-batong/|December 2026
 photo_caption: Part of the group of five at Kg Kulapis-Batong Farm, 4 December 2026.
+tldr: Breeds on the Arctic tundra. East Asian birds winter in China, Korea and Japan, and five reached a Brunei paddy in December 2026, a probable first record for Brunei. || A grey goose (*Anser*). *Albifrons* means "white forehead", and its closest relative is the Lesser White-fronted Goose. || 65–78 cm. Adults have a white blaze around a pink-orange bill and black bars on the belly. Juveniles have neither. || Families stay together for years, and they graze in flocks on farmland. || A grazer that carries seeds between sites. Least Concern, although its flyway has lost much of its habitat.
 summary: A goose from the Arctic tundra. Five turned up on a harvested paddy in Brunei-Muara in December 2026, roughly 7,500 km south of where they breed.
 ---
 
