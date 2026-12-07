@@ -3328,9 +3328,9 @@
    "first_loc": "Kg Kulapis-Batong Farm",
    "first_locid": "L75782493",
    "first_sub": "S398546307",
-   "n_checklists": 5,
+   "n_checklists": 6,
    "max_count": 2,
-   "last_date": "2026-12-06",
+   "last_date": "2026-12-07",
    "sites": [
     "Kg Kulapis-Batong Farm"
    ]
@@ -3339,9 +3339,9 @@
   "first_loc": "Kg Kulapis-Batong Farm",
   "first_locid": "L75782493",
   "first_sub": "S398546307",
-  "n_checklists": 5,
+  "n_checklists": 6,
   "max_count": 2,
-  "last_date": "2026-12-06",
+  "last_date": "2026-12-07",
   "sites": [
    "Kg Kulapis-Batong Farm"
   ],
@@ -4850,44 +4850,5 @@
   ],
   "lifer_no": 71,
   "world_no": 69
- },
- {
-  "common": "Paddyfield Pipit",
-  "sci": "Anthus rufulus",
-  "slug": "paddyfield-pipit",
-  "code": "oripip1",
-  "order": "Passeriformes",
-  "family": "Motacillidae",
-  "family_common": "Wagtails and Pipits",
-  "taxon_order": 31998.0,
-  "countries": [
-   "Brunei"
-  ],
-  "abroad": [],
-  "bn": true,
-  "world": {
-   "first_date": "2026-12-07",
-   "first_loc": "Kg Kulapis-Batong Farm",
-   "first_locid": "L75782493",
-   "first_sub": "S415652458",
-   "n_checklists": 1,
-   "max_count": 2,
-   "last_date": "2026-12-07",
-   "sites": [
-    "Kg Kulapis-Batong Farm"
-   ]
-  },
-  "first_date": "2026-12-07",
-  "first_loc": "Kg Kulapis-Batong Farm",
-  "first_locid": "L75782493",
-  "first_sub": "S415652458",
-  "n_checklists": 1,
-  "max_count": 2,
-  "last_date": "2026-12-07",
-  "sites": [
-   "Kg Kulapis-Batong Farm"
-  ],
-  "lifer_no": 104,
-  "world_no": 106
  }
 ]
