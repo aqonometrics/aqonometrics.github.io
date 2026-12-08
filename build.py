@@ -598,7 +598,9 @@ def goose_watch():
     by_day = collections.defaultdict(list)
     for x in visits:
         by_day[x["date"]].append(x)
-    d0, d1 = datetime.date.fromisoformat(first["date"]), datetime.date.fromisoformat(visits[-1]["date"])
+    # The strip runs to the date the log was last brought up to date, so a day with no visit shows as "no check".
+    d0 = datetime.date.fromisoformat(first["date"])
+    d1 = max(datetime.date.fromisoformat(visits[-1]["date"]), datetime.date.fromisoformat(gw["updated"]))
     cells = []
     for i in range((d1 - d0).days + 1):
         d = d0 + datetime.timedelta(days=i)

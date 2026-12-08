@@ -52,7 +52,7 @@ def main():
             "by": "Afiq" if row[col["Observer type"]] == "Personal" else "Another birder",
         })
     visits.sort(key=lambda v: (v["date"], v["time"] or ""))
-    out = {"updated": datetime.date.today().isoformat(), "departed": a.departed, "visits": visits}
+    out = {"updated": datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).date().isoformat(), "departed": a.departed, "visits": visits}
     path = ROOT / "data" / "goose_watch.json"
     path.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"Wrote {len(visits)} records to {path.relative_to(ROOT)}")
