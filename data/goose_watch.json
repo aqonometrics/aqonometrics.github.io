@@ -127,6 +127,15 @@
    "site": "Kulapis-Batong Farm",
    "behaviour": "Feeding on high alert; flushed twice by a farm worker, landed again nearby",
    "by": "Afiq"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:43",
+   "minutes": 9,
+   "count": 5,
+   "site": "Kulapis-Batong Farm",
+   "behaviour": "Flushed twice by farm worker(s); circled twice and landed",
+   "by": "Afiq"
   }
  ]
 }
