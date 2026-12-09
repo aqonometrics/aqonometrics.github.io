@@ -107,6 +107,22 @@ def renumber_footnotes(html_out):
         blocks = {fid: blk for fid, blk in zip(items, re.findall(r'<li id="fn:[^"]+">.*?</li>', m.group(2), re.S))}
         ordered = [blocks[f] for f in order if f in blocks] + [blocks[f] for f in items if f not in num]
         html_out = html_out[:m.start(2)] + "\n".join(ordered) + html_out[m.end(2):]
+    # adjacent refs in ascending order ("1,2", not "2,1")
+    sup = r'<sup id="fnref[^"]*"><a class="footnote-ref" href="#fn:[^"]+">(\d+)</a></sup>'
+    def sort_run(mm):
+        parts = re.findall(r'<sup id="fnref[^"]*"><a class="footnote-ref" href="#fn:[^"]+">\d+</a></sup>', mm.group(0))
+        return "".join(sorted(parts, key=lambda x: int(re.search(r'>(\d+)</a>', x).group(1))))
+    html_out = re.sub(rf'(?:{sup}\s*){{2,}}', sort_run, html_out)
+    # one back-link per source, not one per citation
+    def one_backref(mm):
+        links = re.findall(r'\s*<a class="footnote-backref"[^>]*>.*?</a>', mm.group(0))
+        if len(links) <= 1:
+            return mm.group(0)
+        out = mm.group(0)
+        for l in links[1:]:
+            out = out.replace(l, "", 1)
+        return out
+    html_out = re.sub(r'<li id="fn:[^"]+">.*?</li>', one_backref, html_out, flags=re.S)
     return html_out
 
 def render_md(body):
