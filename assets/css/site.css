@@ -433,3 +433,9 @@ html.map-full-open, html.map-full-open body { overflow: hidden; }
 .iucn-key p { margin: 0; max-width: 70ch; }
 .filters select, .filters input[type=search] { max-width: 100%; }
 @media (max-width: 560px) { .filters > label:not(.f-check) { flex: 1 1 100%; } .filters select { width: 100%; } }
+.stats--5 { grid-template-columns: repeat(5, 1fr); }
+.stats--flat { margin-top: 0; }
+.stats-note { margin: 8px 0 36px; }
+@media (max-width: 900px) { .stats--5 { grid-template-columns: repeat(2, 1fr); } .stats--5 > div:last-child { grid-column: 1 / -1; } }
+/* Photos: no drag-out, no iOS long-press save sheet, no accidental selection */
+img { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: none; }

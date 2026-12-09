@@ -115,7 +115,7 @@ def main():
     (ROOT / "data" / "species.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
 
     # public sites, grouped by rounded coordinates
-    groups = collections.defaultdict(lambda: {"names": collections.Counter(), "species": set(), "bn": True})
+    groups = collections.defaultdict(lambda: {"names": collections.Counter(), "species": set(), "subs": set(), "bn": True})
     private = set()
     for r in rows:
         loc = r["Location"].strip()
@@ -125,14 +125,22 @@ def main():
         key = (round(float(r["Latitude"]), 2), round(float(r["Longitude"]), 2))
         g = groups[key]
         g["names"][loc] += 1
+        g["subs"].add(r["Submission ID"])
         g["species"].add(slugify(canon(r["Common Name"])))
         g["bn"] = r["State/Province"].startswith("BN")
     sites = [{"name": g["names"].most_common(1)[0][0], "lat": la, "lon": lo, "bn": g["bn"],
-              "n": len(g["species"]), "species": sorted(g["species"])} for (la, lo), g in groups.items()]
+              "n": len(g["species"]), "cl": len(g["subs"]), "species": sorted(g["species"])} for (la, lo), g in groups.items()]
     sites.sort(key=lambda s: -s["n"])
     priv_bn = len({l for l in private if any(r["Location"].strip() == l and r["State/Province"].startswith("BN") for r in rows)})
     (ROOT / "data" / "sites.json").write_text(json.dumps(
         {"sites": sites, "private_count": priv_bn, "private_count_world": len(private)}, indent=1, ensure_ascii=False))
+    # checklist totals (unique eBird submissions holding at least one confident record)
+    def tally(rs):
+        subs = {r["Submission ID"]: r["Date"] for r in rs}
+        return {"checklists": len(subs), "first": min(subs.values()), "last": max(subs.values())}
+    stats = {"bn": tally([r for r in rows if r["State/Province"].startswith("BN")]), "world": tally(rows)}
+    (ROOT / "data" / "stats.json").write_text(json.dumps(stats, indent=1))
+    print(f"checklists: {stats['bn']['checklists']} in Brunei, {stats['world']['checklists']} worldwide")
     print(f"{len(out)} species ({sum(d['bn'] for d in out)} in Brunei); {len(sites)} public site groups; "
           f"{len(private)} private locations withheld")
 

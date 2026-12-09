@@ -241,7 +241,8 @@
     if (!inView.length) {
       renderList('No sites here', 'Zoom out or move the map to bring a circle into view.', [], false);
     } else {
-      renderList(`${entries.length} species`, `Recorded at ${inView.length} site${inView.length === 1 ? '' : 's'} in the area shown`, entries, false);
+      const cl = inView.reduce((t, s) => t + (s.cl || 0), 0);
+      renderList(`${entries.length} species`, `Recorded at ${inView.length} site${inView.length === 1 ? '' : 's'} on ${cl} checklist${cl === 1 ? '' : 's'} in the area shown`, entries, false);
     }
   }
 
@@ -249,7 +250,7 @@
     const entries = s.species.filter(slug => SP[slug] && (scope() === 'world' || SP[slug].bn))
       .map(slug => ({ d: SP[slug], note: '' }))
       .sort((x, y) => x.d.name.localeCompare(y.d.name));
-    renderList(s.name, `${entries.length} species recorded`, entries, true);
+    renderList(s.name, `${entries.length} species recorded on ${s.cl} checklist${s.cl === 1 ? '' : 's'}`, entries, true);
   }
 
   function restyle() {
@@ -321,7 +322,7 @@
         fillColor: '#1F4D3A', fillOpacity: 0.62
       }).addTo(map);
       c._site = s;
-      c.bindTooltip(`<b>${s.name}</b><br>${s.n} species`, { direction: 'top', offset: [0, -6] });
+      c.bindTooltip(`<b>${s.name}</b><br>${s.n} species · ${s.cl} checklist${s.cl === 1 ? '' : 's'}`, { direction: 'top', offset: [0, -6] });
       c.on('click', () => { selected = s; restyle(); renderSite(s); });
       layers.push(c);
     });

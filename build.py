@@ -162,6 +162,7 @@ def page(title, body, active="", desc="", og_image="", body_class="", head_extra
 <script>(function(){{var s='bn';try{{s=localStorage.getItem('scope')||'bn'}}catch(e){{}}var u=new URLSearchParams(location.search).get('scope');if(u==='bn'||u==='world')s=u;document.documentElement.dataset.scope=s;}})();</script>
 <link rel="stylesheet" href="{v('/assets/css/site.css')}">
 <script src="{v('/assets/js/scope.js')}" defer></script>
+<script src="{v('/assets/js/protect.js')}" defer></script>
 {head_extra}
 </head>
 <body class="{body_class}">
@@ -224,6 +225,10 @@ def iucn_cat(d):
 
 def iucn_chip(cat, extra=""):
     return f'<span class="iucn iucn-{cat}{extra}" title="IUCN Red List: {IUCN_NAMES[cat]}">{cat}</span>'
+
+STATS = json.loads((ROOT / "data" / "stats.json").read_text()) if (ROOT / "data" / "stats.json").exists() else {}
+n_cl = STATS.get("bn", {}).get("checklists", 0)
+n_cl_w = STATS.get("world", {}).get("checklists", 0)
 
 GALLERY = json.loads((ROOT / "data" / "gallery.json").read_text()) if (ROOT / "data" / "gallery.json").exists() else {}
 bn_species = [d for d in species if d["bn"]]
@@ -497,10 +502,11 @@ def home():
   </div>
   <p class="hero-credit">Northern Pintail, Wasan · my 100th Brunei species</p>
 </section>
-<section class="wrap" aria-label="Life list in numbers"><div class="stats">
+<section class="wrap" aria-label="Life list in numbers"><div class="stats stats--5">
   <div><strong>{dual(n_species, n_world)}</strong><span>species confirmed{dual("", f" · {n_countries} countries")}</span></div>
   <div><strong>{dual(n_families, n_families_w)}</strong><span>bird families</span></div>
   <div><strong>{dual(n_sites, n_sites_w)}</strong><span>places birded</span></div>
+  <div><strong>{dual(n_cl, n_cl_w)}</strong><span>eBird checklists</span></div>
   <div><strong>Jul 2026</strong><span>birding properly since</span></div>
 </div></section>
 <section class="wrap split">
@@ -547,6 +553,12 @@ def explore():
   <h1>My list, three ways</h1>
   <p class="lede">See how the list grew, where each bird was found, and which families make up the {dual(f"{n_species} Brunei species", f"{n_world} species I have seen anywhere")}. Hover or tap anything to see the detail, then click through to the species pages. Use the Brunei / World switch at the top of the page to change what is shown.</p>
 </section>
+<section class="wrap" aria-label="Life Map in numbers"><div class="stats stats--flat">
+  <div><strong>{dual(n_species, n_world)}</strong><span>species confirmed</span></div>
+  <div><strong>{dual(n_cl, n_cl_w)}</strong><span>eBird checklists</span></div>
+  <div><strong>{dual(n_sites, n_sites_w)}</strong><span>places birded</span></div>
+  <div><strong>{dual(n_families, n_families_w)}</strong><span>bird families</span></div>
+</div><p class="muted small stats-note">Checklists counted from {fmt_date(STATS.get("world", {}).get("first", ""))} to {fmt_date(STATS.get("world", {}).get("last", ""))}, including those at private or roadside locations that the map does not show.</p></section>
 
 <section class="wrap ex-block" id="growth">
   <div class="ex-head"><div><p class="kicker">1 · Over time</p><h2>How the list grew</h2></div>
