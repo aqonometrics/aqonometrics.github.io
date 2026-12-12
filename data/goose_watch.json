@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "departed": null,
  "visits": [
   {
@@ -136,6 +136,15 @@
    "site": "Kulapis-Batong Farm",
    "behaviour": "Flushed twice by farm worker(s); circled twice and landed",
    "by": "Afiq"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "17:24",
+   "minutes": null,
+   "count": 0,
+   "site": "Kulapis-Batong Farm",
+   "behaviour": "",
+   "by": "Another birder"
   }
  ]
 }
