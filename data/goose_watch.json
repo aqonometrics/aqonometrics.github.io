@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "departed": null,
  "visits": [
   {
@@ -145,6 +145,15 @@
    "site": "Kulapis-Batong Farm",
    "behaviour": "",
    "by": "Another birder"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "16:45",
+   "minutes": 60,
+   "count": 0,
+   "site": "Kulapis-Batong Farm",
+   "behaviour": "",
+   "by": "Afiq"
   }
  ]
 }

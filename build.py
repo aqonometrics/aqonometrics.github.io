@@ -616,7 +616,7 @@ def goose_watch():
     if gw.get("departed"):
         status, note, cls = "Departed", f"Judged to have left by {fmt_date(gw['departed'])}.", "gw-status--gone"
     elif len(misses) >= 2:
-        status, note, cls = "Not seen lately", "Missed on the last checks. They may have moved fields, or begun their journey north.", "gw-status--maybe"
+        status, note, cls = "Not seen lately", "Missed on the last checks. They may be keeping out of sight of farm work, have moved to quieter fields nearby, or have left.", "gw-status--maybe"
     elif misses:
         status, note, cls = "Missed last check", f"Not found on {short_date(misses[-1]['date'])}; all five were last seen on {short_date(last['date'])}. A single miss is common, as they often feed on other fields.", "gw-status--maybe"
     else:
