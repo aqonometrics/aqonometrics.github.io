@@ -993,9 +993,9 @@
    "first_loc": "Luagan Lalak",
    "first_locid": "L3624665",
    "first_sub": "S385593794",
-   "n_checklists": 9,
+   "n_checklists": 10,
    "max_count": 80,
-   "last_date": "2026-12-07",
+   "last_date": "2026-12-14",
    "sites": [
     "Kg Kulapis-Batong Farm",
     "Luagan Lalak",
@@ -1006,9 +1006,9 @@
   "first_loc": "Luagan Lalak",
   "first_locid": "L3624665",
   "first_sub": "S385593794",
-  "n_checklists": 9,
+  "n_checklists": 10,
   "max_count": 80,
-  "last_date": "2026-12-07",
+  "last_date": "2026-12-14",
   "sites": [
    "Kg Kulapis-Batong Farm",
    "Luagan Lalak",
@@ -1235,6 +1235,45 @@
   ],
   "lifer_no": 57,
   "world_no": 57
+ },
+ {
+  "common": "Common Greenshank",
+  "sci": "Tringa nebularia",
+  "slug": "common-greenshank",
+  "code": "comgre",
+  "order": "Charadriiformes",
+  "family": "Scolopacidae",
+  "family_common": "Sandpipers and Allies",
+  "taxon_order": 6193.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-12-14",
+   "first_loc": "Kg Kulapis-Batong Farm",
+   "first_locid": "L75782493",
+   "first_sub": "S417825479",
+   "n_checklists": 1,
+   "max_count": 2,
+   "last_date": "2026-12-14",
+   "sites": [
+    "Kg Kulapis-Batong Farm"
+   ]
+  },
+  "first_date": "2026-12-14",
+  "first_loc": "Kg Kulapis-Batong Farm",
+  "first_locid": "L75782493",
+  "first_sub": "S417825479",
+  "n_checklists": 1,
+  "max_count": 2,
+  "last_date": "2026-12-14",
+  "sites": [
+   "Kg Kulapis-Batong Farm"
+  ],
+  "lifer_no": 104,
+  "world_no": 106
  },
  {
   "common": "Long-toed Stint",
@@ -2511,9 +2550,9 @@
    "first_loc": "Meragang Beach",
    "first_locid": "L75100114",
    "first_sub": "S380419772",
-   "n_checklists": 17,
+   "n_checklists": 18,
    "max_count": 8,
-   "last_date": "2026-11-19",
+   "last_date": "2026-12-14",
    "sites": [
     "Kg Kulapis-Batong Farm",
     "Luagan Lalak",
@@ -2534,9 +2573,9 @@
   "first_loc": "Meragang Beach",
   "first_locid": "L75100114",
   "first_sub": "S380419772",
-  "n_checklists": 17,
+  "n_checklists": 18,
   "max_count": 8,
-  "last_date": "2026-11-19",
+  "last_date": "2026-12-14",
   "sites": [
    "Kg Kulapis-Batong Farm",
    "Luagan Lalak",
@@ -3991,9 +4030,9 @@
    "first_loc": "Jalan Gadong, Kampong Kilanas BN-Brunei And Muara (4.8782,114.8612)",
    "first_locid": "L70580910",
    "first_sub": "S359410773",
-   "n_checklists": 18,
+   "n_checklists": 19,
    "max_count": 23,
-   "last_date": "2026-12-02",
+   "last_date": "2026-12-14",
    "sites": [
     "Brunei International Airport",
     "Jalan Gadong, Kampong Kilanas BN-Brunei And Muara (4.8782,114.8612)",
@@ -4011,9 +4050,9 @@
   "first_loc": "Jalan Gadong, Kampong Kilanas BN-Brunei And Muara (4.8782,114.8612)",
   "first_locid": "L70580910",
   "first_sub": "S359410773",
-  "n_checklists": 17,
+  "n_checklists": 18,
   "max_count": 23,
-  "last_date": "2026-12-02",
+  "last_date": "2026-12-14",
   "sites": [
    "Brunei International Airport",
    "Jalan Gadong, Kampong Kilanas BN-Brunei And Muara (4.8782,114.8612)",
@@ -4668,9 +4707,9 @@
    "first_loc": "Kg Katimahar Agripark",
    "first_locid": "L73999558",
    "first_sub": "S378610591",
-   "n_checklists": 35,
+   "n_checklists": 36,
    "max_count": 200,
-   "last_date": "2026-12-07",
+   "last_date": "2026-12-14",
    "sites": [
     "Adin Bisa",
     "Badas",
@@ -4690,9 +4729,9 @@
   "first_loc": "Kg Katimahar Agripark",
   "first_locid": "L73999558",
   "first_sub": "S378610591",
-  "n_checklists": 35,
+  "n_checklists": 36,
   "max_count": 200,
-  "last_date": "2026-12-07",
+  "last_date": "2026-12-14",
   "sites": [
    "Adin Bisa",
    "Badas",

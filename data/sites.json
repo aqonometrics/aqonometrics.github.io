@@ -5,8 +5,8 @@
    "lat": 4.84,
    "lon": 114.83,
    "bn": true,
-   "n": 54,
-   "cl": 12,
+   "n": 55,
+   "cl": 13,
    "species": [
     "ashy-tailorbird",
     "asian-glossy-starling",
@@ -22,6 +22,7 @@
     "chestnut-munia",
     "cinnamon-bittern",
     "collared-kingfisher",
+    "common-greenshank",
     "common-moorhen",
     "common-myna",
     "common-sandpiper",
