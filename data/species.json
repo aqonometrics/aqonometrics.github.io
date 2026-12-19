@@ -2871,14 +2871,14 @@
   "world_no": 72
  },
  {
-  "common": "Maroon Woodpecker",
-  "sci": "Blythipicus rubiginosus",
-  "slug": "maroon-woodpecker",
-  "code": "marwoo1",
+  "common": "Great Slaty Woodpecker",
+  "sci": "Mulleripicus pulverulentus",
+  "slug": "great-slaty-woodpecker",
+  "code": "grswoo1",
   "order": "Piciformes",
   "family": "Picidae",
   "family_common": "Woodpeckers",
-  "taxon_order": 11594.0,
+  "taxon_order": 11828.0,
   "countries": [
    "Brunei"
   ],

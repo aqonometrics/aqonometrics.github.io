@@ -85,10 +85,6 @@
    "cat": "LC",
    "id": "22706305"
   },
-  "Blythipicus rubiginosus": {
-   "cat": "LC",
-   "id": "22681543"
-  },
   "Botaurus cinnamomeus": {
    "cat": "LC",
    "id": "22697323",
@@ -298,6 +294,10 @@
   "Motacilla tschutschensis": {
    "cat": "LC",
    "id": "103822471"
+  },
+  "Mulleripicus pulverulentus": {
+   "cat": "VU",
+   "id": "22681585"
   },
   "Nisaetus cirrhatus": {
    "cat": "LC",
