@@ -85,6 +85,10 @@
    "cat": "LC",
    "id": "22706305"
   },
+  "Blythipicus rubiginosus": {
+   "cat": "LC",
+   "id": "22681543"
+  },
   "Botaurus cinnamomeus": {
    "cat": "LC",
    "id": "22697323",
@@ -233,6 +237,10 @@
   "Hirundo rustica": {
    "cat": "LC",
    "id": "22712252"
+  },
+  "Icthyophaga ichthyaetus": {
+   "cat": "NT",
+   "id": "22695163"
   },
   "Ketupa ketupu": {
    "cat": "LC",
