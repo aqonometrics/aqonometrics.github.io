@@ -242,6 +242,7 @@ def iucn_cat(d):
 def iucn_chip(cat, extra=""):
     return f'<span class="iucn iucn-{cat}{extra}" title="IUCN Red List: {IUCN_NAMES[cat]}">{cat}</span>'
 
+HEARD = json.loads((ROOT / "data" / "heard_only.json").read_text()) if (ROOT / "data" / "heard_only.json").exists() else []
 STATS = json.loads((ROOT / "data" / "stats.json").read_text()) if (ROOT / "data" / "stats.json").exists() else {}
 n_cl = STATS.get("bn", {}).get("checklists", 0)
 n_cl_w = STATS.get("world", {}).get("checklists", 0)
@@ -424,10 +425,15 @@ def species_index():
                  + "".join(f'<option value="{c}">{IUCN_NAMES[c]} ({c})</option>' for c in present))
     legend = "".join(f'<li>{iucn_chip(c)} {IUCN_NAMES[c]}</li>' for c in present)
     cards = "\n".join(card(d) for d in sorted(species, key=lambda d: -d["world_no"]))
+    heard_html = ""
+    if HEARD:
+        items = "".join(f'<li><strong>{esc(h["common"])}</strong> <em>{esc(h["sci"])}</em> <span class="muted">· heard {fmt_date(h["date"])}, {esc(h["loc"])}</span></li>' for h in HEARD)
+        heard_html = (f'  <aside class="heard-only" aria-label="Heard only"><h2>Heard, not yet seen</h2>'
+                      f'<p class="muted small">I am confident of the identification by call, but these stay off the count until I see the bird.</p><ul>{items}</ul></aside>')
     body = f"""<section class="wrap page-head">
   <p class="kicker">Life list · {dual("Brunei Darussalam", "World")}</p>
   <h1>{dual(f"{n_species} species, confirmed", f"{n_world} species, confirmed")}</h1>
-  <p class="lede">Every bird here is one I am confident I saw (or, for a few, heard clearly) {dual("in Brunei", "in Brunei or on trips abroad")}. Each has a page with my record; the ones marked <span class="pill">Full profile</span> also cover origin, lineage, identification, behaviour and ecological importance.</p>
+  <p class="lede">Every bird here is one I am confident I saw {dual("in Brunei", "in Brunei or on trips abroad")}. A bird I have only heard does not count until I see it. Each has a page with my record; the ones marked <span class="pill">Full profile</span> also cover origin, lineage, identification, behaviour and ecological importance.</p>
 </section>
 <section class="wrap">
   <form class="filters" role="search" onsubmit="return false">
@@ -444,6 +450,7 @@ def species_index():
   <div class="grid" id="grid">
 {cards}
   </div>
+{heard_html}
 </section>
 <script>window.SPECIES = {json.dumps(data, ensure_ascii=False)};</script>
 <script src="{v('/assets/js/list.js')}" defer></script>"""

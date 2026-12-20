@@ -793,45 +793,6 @@
   "world_no": 84
  },
  {
-  "common": "Large-tailed Nightjar",
-  "sci": "Caprimulgus macrurus",
-  "slug": "large-tailed-nightjar",
-  "code": "latnig2",
-  "order": "Caprimulgiformes",
-  "family": "Caprimulgidae",
-  "family_common": "Nightjars and Allies",
-  "taxon_order": 3699.0,
-  "countries": [
-   "Brunei"
-  ],
-  "abroad": [],
-  "bn": true,
-  "world": {
-   "first_date": "2026-12-20",
-   "first_loc": "Universiti Brunei Darussalam",
-   "first_locid": "L75102008",
-   "first_sub": "S418307504",
-   "n_checklists": 1,
-   "max_count": 1,
-   "last_date": "2026-12-20",
-   "sites": [
-    "Universiti Brunei Darussalam"
-   ]
-  },
-  "first_date": "2026-12-20",
-  "first_loc": "Universiti Brunei Darussalam",
-  "first_locid": "L75102008",
-  "first_sub": "S418307504",
-  "n_checklists": 1,
-  "max_count": 1,
-  "last_date": "2026-12-20",
-  "sites": [
-   "Universiti Brunei Darussalam"
-  ],
-  "lifer_no": 108,
-  "world_no": 110
- },
- {
   "common": "Plume-toed Swiftlet",
   "sci": "Collocalia affinis",
   "slug": "plume-toed-swiftlet",

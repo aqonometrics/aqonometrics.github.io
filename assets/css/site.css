@@ -439,3 +439,9 @@ html.map-full-open, html.map-full-open body { overflow: hidden; }
 @media (max-width: 900px) { .stats--5 { grid-template-columns: repeat(2, 1fr); } .stats--5 > div:last-child { grid-column: 1 / -1; } }
 /* Photos: no drag-out, no iOS long-press save sheet, no accidental selection */
 img { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: none; }
+
+/* heard-only species, kept off the count until seen */
+.heard-only { margin: 40px 0 56px; padding: 18px 20px; border: 1px dashed var(--line, #cfd6cf); border-radius: 10px; }
+.heard-only h2 { font-size: 1.05rem; margin: 0 0 4px; }
+.heard-only ul { margin: 10px 0 0; padding-left: 18px; }
+.heard-only li { margin: 4px 0; }

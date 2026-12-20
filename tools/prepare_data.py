@@ -16,7 +16,7 @@ Usage:
 Privacy: personal/roadside locations (names with digits, or starting "Jalan"/"Simpang")
 are never written as site names or map points; map coordinates are rounded to 2 dp (~1 km).
 """
-import argparse, collections, csv, json, pathlib, re
+import argparse, datetime, collections, csv, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 COUNTRY = {"BN": "Brunei", "MY": "Malaysia"}
@@ -63,6 +63,7 @@ def main():
     ap.add_argument("--ebird", required=True)
     ap.add_argument("--lifelist", required=True)
     ap.add_argument("--taxonomy", required=True)
+    ap.add_argument("--heard-only", help="CSV of species heard but not yet seen; kept off the life list until seen")
     a = ap.parse_args()
 
     tax_sci, tax_com = {}, {}
@@ -70,7 +71,14 @@ def main():
         tax_sci[r["scientific_name"]] = r
         tax_com[r["common_name"]] = r
 
-    rows = list(csv.DictReader(open(a.ebird, encoding="utf-8")))
+    all_rows = list(csv.DictReader(open(a.ebird, encoding="utf-8")))
+    heard = list(csv.DictReader(open(a.heard_only, encoding="utf-8"))) if a.heard_only else []
+    heard_names = {h["Common Name"] for h in heard}
+    # a lifer needs a sighting: heard-only species stay out of the species list and site tallies
+    rows = [r for r in all_rows if r["Common Name"] not in heard_names]
+    (ROOT / "data" / "heard_only.json").write_text(json.dumps(
+        [{"common": h["Common Name"], "sci": h["Scientific Name"], "date": datetime.datetime.strptime(h["First heard"], "%d %b %Y").date().isoformat(),
+          "loc": h["Location"], "note": h.get("Note", "")} for h in heard], indent=1, ensure_ascii=False))
     by_sp = collections.defaultdict(list)
     for r in rows:
         by_sp[canon(r["Common Name"])].append(r)
@@ -138,7 +146,7 @@ def main():
     def tally(rs):
         subs = {r["Submission ID"]: r["Date"] for r in rs}
         return {"checklists": len(subs), "first": min(subs.values()), "last": max(subs.values())}
-    stats = {"bn": tally([r for r in rows if r["State/Province"].startswith("BN")]), "world": tally(rows)}
+    stats = {"bn": tally([r for r in all_rows if r["State/Province"].startswith("BN")]), "world": tally(all_rows)}
     (ROOT / "data" / "stats.json").write_text(json.dumps(stats, indent=1))
     print(f"checklists: {stats['bn']['checklists']} in Brunei, {stats['world']['checklists']} worldwide")
     print(f"{len(out)} species ({sum(d['bn'] for d in out)} in Brunei); {len(sites)} public site groups; "

@@ -394,32 +394,6 @@
    ]
   },
   {
-   "name": "Universiti Brunei Darussalam",
-   "lat": 4.97,
-   "lon": 114.89,
-   "bn": true,
-   "n": 16,
-   "cl": 4,
-   "species": [
-    "brahminy-kite",
-    "brown-throated-sunbird",
-    "buffy-fish-owl",
-    "collared-kingfisher",
-    "common-hill-myna",
-    "common-iora",
-    "humes-white-eye",
-    "large-tailed-nightjar",
-    "little-tern",
-    "ornate-sunbird",
-    "pied-triller",
-    "pink-necked-green-pigeon",
-    "sunda-pygmy-woodpecker",
-    "white-breasted-woodswallow",
-    "yellow-vented-bulbul",
-    "zebra-dove"
-   ]
-  },
-  {
    "name": "Tamoi",
    "lat": 4.88,
    "lon": 114.93,
@@ -441,6 +415,31 @@
     "spotted-dove",
     "white-breasted-waterhen",
     "yellow-bellied-prinia",
+    "zebra-dove"
+   ]
+  },
+  {
+   "name": "Universiti Brunei Darussalam",
+   "lat": 4.97,
+   "lon": 114.89,
+   "bn": true,
+   "n": 15,
+   "cl": 3,
+   "species": [
+    "brahminy-kite",
+    "brown-throated-sunbird",
+    "buffy-fish-owl",
+    "collared-kingfisher",
+    "common-hill-myna",
+    "common-iora",
+    "humes-white-eye",
+    "little-tern",
+    "ornate-sunbird",
+    "pied-triller",
+    "pink-necked-green-pigeon",
+    "sunda-pygmy-woodpecker",
+    "white-breasted-woodswallow",
+    "yellow-vented-bulbul",
     "zebra-dove"
    ]
   },
