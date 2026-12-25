@@ -451,6 +451,18 @@
   "Zosterops auriventer": {
    "cat": "LC",
    "id": "155156040"
+  },
+  "Numenius phaeopus": {
+   "cat": "LC",
+   "id": "22693178"
+  },
+  "Nycticorax caledonicus": {
+   "cat": "LC",
+   "id": "22697219"
+  },
+  "Falco peregrinus": {
+   "cat": "LC",
+   "id": "45354964"
   }
  }
 }
