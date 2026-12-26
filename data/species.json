@@ -220,15 +220,16 @@
    "first_loc": "Brunei International Airport",
    "first_locid": "L6135133",
    "first_sub": "S378282731",
-   "n_checklists": 13,
+   "n_checklists": 14,
    "max_count": 74,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-26",
    "sites": [
     "Brunei International Airport",
     "Damuan River",
     "Kampong Katimahar",
     "Kg Kulapis-Batong Farm",
     "Kuching Riverfront",
+    "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
     "Taman Jubli Perak Sultan Haji Hassanal Bolkiah"
    ]
   },
@@ -236,14 +237,15 @@
   "first_loc": "Brunei International Airport",
   "first_locid": "L6135133",
   "first_sub": "S378282731",
-  "n_checklists": 12,
+  "n_checklists": 13,
   "max_count": 74,
-  "last_date": "2026-12-25",
+  "last_date": "2026-12-26",
   "sites": [
    "Brunei International Airport",
    "Damuan River",
    "Kampong Katimahar",
    "Kg Kulapis-Batong Farm",
+   "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah"
   ],
   "lifer_no": 11,
@@ -365,9 +367,9 @@
    "first_loc": "Pantai Jerudong",
    "first_locid": "L74663341",
    "first_sub": "S377943262",
-   "n_checklists": 55,
+   "n_checklists": 57,
    "max_count": 50,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-26",
    "sites": [
     "Adin Bisa",
     "Badas",
@@ -384,6 +386,7 @@
     "Meragang Beach",
     "Pantai Jerudong",
     "Serasa Beach",
+    "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
     "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
     "Taman Rekreasi Persiaran Damuan",
     "Tamoi",
@@ -396,9 +399,9 @@
   "first_loc": "Pantai Jerudong",
   "first_locid": "L74663341",
   "first_sub": "S377943262",
-  "n_checklists": 54,
+  "n_checklists": 56,
   "max_count": 50,
-  "last_date": "2026-12-25",
+  "last_date": "2026-12-26",
   "sites": [
    "Adin Bisa",
    "Badas",
@@ -414,6 +417,7 @@
    "Meragang Beach",
    "Pantai Jerudong",
    "Serasa Beach",
+   "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
    "Taman Rekreasi Persiaran Damuan",
    "Tamoi",
@@ -598,15 +602,16 @@
    "first_loc": "Wasai Bedanu area",
    "first_locid": "L74762750",
    "first_sub": "S378516275",
-   "n_checklists": 6,
+   "n_checklists": 7,
    "max_count": 2,
-   "last_date": "2026-12-19",
+   "last_date": "2026-12-26",
    "sites": [
     "Badas",
     "Jalan Lamaling",
     "Kampong Katimahar",
     "Kg Kulapis-Batong Farm",
     "Luagan Lalak",
+    "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
     "Wasai Bedanu area"
    ]
   },
@@ -614,15 +619,16 @@
   "first_loc": "Wasai Bedanu area",
   "first_locid": "L74762750",
   "first_sub": "S378516275",
-  "n_checklists": 6,
+  "n_checklists": 7,
   "max_count": 2,
-  "last_date": "2026-12-19",
+  "last_date": "2026-12-26",
   "sites": [
    "Badas",
    "Jalan Lamaling",
    "Kampong Katimahar",
    "Kg Kulapis-Batong Farm",
    "Luagan Lalak",
+   "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
    "Wasai Bedanu area"
   ],
   "lifer_no": 14,
@@ -762,9 +768,9 @@
    "first_loc": "Badas",
    "first_locid": "L78101505",
    "first_sub": "S398867872",
-   "n_checklists": 12,
+   "n_checklists": 14,
    "max_count": 5,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-26",
    "sites": [
     "Adin Bisa",
     "Badas",
@@ -772,6 +778,7 @@
     "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
     "Kg Katimahar Agripark",
     "Luagan Lalak",
+    "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
     "Tasik Sarubing Recreational Park",
     "Wasan Rice field area"
    ]
@@ -780,9 +787,9 @@
   "first_loc": "Badas",
   "first_locid": "L78101505",
   "first_sub": "S398867872",
-  "n_checklists": 12,
+  "n_checklists": 14,
   "max_count": 5,
-  "last_date": "2026-12-20",
+  "last_date": "2026-12-26",
   "sites": [
    "Adin Bisa",
    "Badas",
@@ -790,6 +797,7 @@
    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Kg Katimahar Agripark",
    "Luagan Lalak",
+   "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
    "Tasik Sarubing Recreational Park",
    "Wasan Rice field area"
   ],
@@ -948,9 +956,9 @@
    "first_loc": "Kg Katimahar Agripark",
    "first_locid": "L73999558",
    "first_sub": "S378610591",
-   "n_checklists": 30,
+   "n_checklists": 32,
    "max_count": 50,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-26",
    "sites": [
     "Adin Bisa",
     "Badas",
@@ -960,6 +968,7 @@
     "Kg Katimahar Agripark",
     "Kg Kulapis-Batong Farm",
     "Luagan Lalak",
+    "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
     "Tamoi",
     "Tasik Sarubing Recreational Park",
     "Wasai Bedanu area",
@@ -970,9 +979,9 @@
   "first_loc": "Kg Katimahar Agripark",
   "first_locid": "L73999558",
   "first_sub": "S378610591",
-  "n_checklists": 30,
+  "n_checklists": 32,
   "max_count": 50,
-  "last_date": "2026-12-25",
+  "last_date": "2026-12-26",
   "sites": [
    "Adin Bisa",
    "Badas",
@@ -982,6 +991,7 @@
    "Kg Katimahar Agripark",
    "Kg Kulapis-Batong Farm",
    "Luagan Lalak",
+   "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
    "Tamoi",
    "Tasik Sarubing Recreational Park",
    "Wasai Bedanu area",
@@ -2077,12 +2087,13 @@
    "first_loc": "Jalan E-Kerajaan, Bandar Seri Begawan BN-Brunei And Muara",
    "first_locid": "L79942936",
    "first_sub": "S412528230",
-   "n_checklists": 4,
+   "n_checklists": 5,
    "max_count": 1,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-26",
    "sites": [
     "Damuan River",
     "Jalan E-Kerajaan, Bandar Seri Begawan BN-Brunei And Muara",
+    "Kg Katimahar Agripark",
     "Luagan Lalak",
     "Menteri Besar Recreational Park"
    ]
@@ -2091,12 +2102,13 @@
   "first_loc": "Jalan E-Kerajaan, Bandar Seri Begawan BN-Brunei And Muara",
   "first_locid": "L79942936",
   "first_sub": "S412528230",
-  "n_checklists": 4,
+  "n_checklists": 5,
   "max_count": 1,
-  "last_date": "2026-12-20",
+  "last_date": "2026-12-26",
   "sites": [
    "Damuan River",
    "Jalan E-Kerajaan, Bandar Seri Begawan BN-Brunei And Muara",
+   "Kg Katimahar Agripark",
    "Luagan Lalak",
    "Menteri Besar Recreational Park"
   ],
@@ -2347,24 +2359,26 @@
    "first_loc": "Luagan Lalak",
    "first_locid": "L3624665",
    "first_sub": "S417948588",
-   "n_checklists": 2,
+   "n_checklists": 3,
    "max_count": 1,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-26",
    "sites": [
     "Damuan River",
-    "Luagan Lalak"
+    "Luagan Lalak",
+    "Simpang 59 67–77, Sengkurong BN-Brunei And Muara"
    ]
   },
   "first_date": "2026-12-19",
   "first_loc": "Luagan Lalak",
   "first_locid": "L3624665",
   "first_sub": "S417948588",
-  "n_checklists": 2,
+  "n_checklists": 3,
   "max_count": 1,
-  "last_date": "2026-12-20",
+  "last_date": "2026-12-26",
   "sites": [
    "Damuan River",
-   "Luagan Lalak"
+   "Luagan Lalak",
+   "Simpang 59 67–77, Sengkurong BN-Brunei And Muara"
   ],
   "lifer_no": 106,
   "world_no": 108
@@ -2466,9 +2480,9 @@
    "first_loc": "Kg Katimahar Agripark",
    "first_locid": "L73999558",
    "first_sub": "S386056352",
-   "n_checklists": 15,
+   "n_checklists": 17,
    "max_count": 3,
-   "last_date": "2026-12-19",
+   "last_date": "2026-12-26",
    "sites": [
     "Badas",
     "Bukit Patoi",
@@ -2479,16 +2493,17 @@
     "Kampong Katimahar",
     "Kg Katimahar Agripark",
     "Kg Kulapis",
-    "Luagan Lalak"
+    "Luagan Lalak",
+    "Simpang 59 67–77, Sengkurong BN-Brunei And Muara"
    ]
   },
   "first_date": "2026-08-23",
   "first_loc": "Kg Katimahar Agripark",
   "first_locid": "L73999558",
   "first_sub": "S386056352",
-  "n_checklists": 15,
+  "n_checklists": 17,
   "max_count": 3,
-  "last_date": "2026-12-19",
+  "last_date": "2026-12-26",
   "sites": [
    "Badas",
    "Bukit Patoi",
@@ -2499,7 +2514,8 @@
    "Kampong Katimahar",
    "Kg Katimahar Agripark",
    "Kg Kulapis",
-   "Luagan Lalak"
+   "Luagan Lalak",
+   "Simpang 59 67–77, Sengkurong BN-Brunei And Muara"
   ],
   "lifer_no": 48,
   "world_no": 48
@@ -2609,9 +2625,9 @@
    "first_loc": "Kg Kulapis-Batong Farm",
    "first_locid": "L75782493",
    "first_sub": "S387769605",
-   "n_checklists": 12,
+   "n_checklists": 13,
    "max_count": 12,
-   "last_date": "2026-12-05",
+   "last_date": "2026-12-26",
    "sites": [
     "Adin Bisa",
     "Badas",
@@ -2629,9 +2645,9 @@
   "first_loc": "Kg Kulapis-Batong Farm",
   "first_locid": "L75782493",
   "first_sub": "S387769605",
-  "n_checklists": 12,
+  "n_checklists": 13,
   "max_count": 12,
-  "last_date": "2026-12-05",
+  "last_date": "2026-12-26",
   "sites": [
    "Adin Bisa",
    "Badas",
@@ -2821,33 +2837,74 @@
    "first_loc": "Luagan Lalak",
    "first_locid": "L3624665",
    "first_sub": "S385593794",
-   "n_checklists": 6,
+   "n_checklists": 7,
    "max_count": 4,
-   "last_date": "2026-11-15",
+   "last_date": "2026-12-26",
    "sites": [
     "Adin Bisa",
     "Badas",
     "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
     "Kg Kulapis-Batong Farm",
-    "Luagan Lalak"
+    "Luagan Lalak",
+    "Simpang 59 67–77, Sengkurong BN-Brunei And Muara"
    ]
   },
   "first_date": "2026-08-22",
   "first_loc": "Luagan Lalak",
   "first_locid": "L3624665",
   "first_sub": "S385593794",
-  "n_checklists": 6,
+  "n_checklists": 7,
   "max_count": 4,
-  "last_date": "2026-11-15",
+  "last_date": "2026-12-26",
   "sites": [
    "Adin Bisa",
    "Badas",
    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
    "Kg Kulapis-Batong Farm",
-   "Luagan Lalak"
+   "Luagan Lalak",
+   "Simpang 59 67–77, Sengkurong BN-Brunei And Muara"
   ],
   "lifer_no": 45,
   "world_no": 45
+ },
+ {
+  "common": "Bornean Brown Barbet",
+  "sci": "Caloramphus fuliginosus",
+  "slug": "bornean-brown-barbet",
+  "code": "brnbar2",
+  "order": "Piciformes",
+  "family": "Megalaimidae",
+  "family_common": "Asian Barbets",
+  "taxon_order": 10760.0,
+  "countries": [
+   "Brunei"
+  ],
+  "abroad": [],
+  "bn": true,
+  "world": {
+   "first_date": "2026-12-26",
+   "first_loc": "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
+   "first_locid": "L80946784",
+   "first_sub": "S419710733",
+   "n_checklists": 1,
+   "max_count": 4,
+   "last_date": "2026-12-26",
+   "sites": [
+    "Simpang 59 67–77, Sengkurong BN-Brunei And Muara"
+   ]
+  },
+  "first_date": "2026-12-26",
+  "first_loc": "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
+  "first_locid": "L80946784",
+  "first_sub": "S419710733",
+  "n_checklists": 1,
+  "max_count": 4,
+  "last_date": "2026-12-26",
+  "sites": [
+   "Simpang 59 67–77, Sengkurong BN-Brunei And Muara"
+  ],
+  "lifer_no": 111,
+  "world_no": 113
  },
  {
   "common": "Black-eared Barbet",
@@ -2868,9 +2925,9 @@
    "first_loc": "Tasek Lama Recreational Park",
    "first_locid": "L51401945",
    "first_sub": "S378635153",
-   "n_checklists": 8,
+   "n_checklists": 9,
    "max_count": 3,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-26",
    "sites": [
     "Badas",
     "Damuan River",
@@ -2879,6 +2936,7 @@
     "Kampong Katimahar",
     "Kg Kulapis-Batong Farm",
     "Menteri Besar Recreational Park",
+    "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
     "Tasek Lama Recreational Park"
    ]
   },
@@ -2886,9 +2944,9 @@
   "first_loc": "Tasek Lama Recreational Park",
   "first_locid": "L51401945",
   "first_sub": "S378635153",
-  "n_checklists": 8,
+  "n_checklists": 9,
   "max_count": 3,
-  "last_date": "2026-12-25",
+  "last_date": "2026-12-26",
   "sites": [
    "Badas",
    "Damuan River",
@@ -2897,6 +2955,7 @@
    "Kampong Katimahar",
    "Kg Kulapis-Batong Farm",
    "Menteri Besar Recreational Park",
+   "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
    "Tasek Lama Recreational Park"
   ],
   "lifer_no": 28,
@@ -3130,22 +3189,24 @@
    "first_loc": "Kg Katimahar Agripark",
    "first_locid": "L73999558",
    "first_sub": "S415045843",
-   "n_checklists": 1,
-   "max_count": 1,
-   "last_date": "2026-12-05",
+   "n_checklists": 2,
+   "max_count": 3,
+   "last_date": "2026-12-26",
    "sites": [
-    "Kg Katimahar Agripark"
+    "Kg Katimahar Agripark",
+    "Simpang 59 67–77, Sengkurong BN-Brunei And Muara"
    ]
   },
   "first_date": "2026-12-05",
   "first_loc": "Kg Katimahar Agripark",
   "first_locid": "L73999558",
   "first_sub": "S415045843",
-  "n_checklists": 1,
-  "max_count": 1,
-  "last_date": "2026-12-05",
+  "n_checklists": 2,
+  "max_count": 3,
+  "last_date": "2026-12-26",
   "sites": [
-   "Kg Katimahar Agripark"
+   "Kg Katimahar Agripark",
+   "Simpang 59 67–77, Sengkurong BN-Brunei And Muara"
   ],
   "lifer_no": 102,
   "world_no": 104
@@ -3277,9 +3338,9 @@
    "first_loc": "Kg Katimahar Agripark",
    "first_locid": "L73999558",
    "first_sub": "S387844061",
-   "n_checklists": 22,
+   "n_checklists": 23,
    "max_count": 9,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-26",
    "sites": [
     "Badas",
     "Damuan River",
@@ -3297,9 +3358,9 @@
   "first_loc": "Kg Katimahar Agripark",
   "first_locid": "L73999558",
   "first_sub": "S387844061",
-  "n_checklists": 22,
+  "n_checklists": 23,
   "max_count": 9,
-  "last_date": "2026-12-25",
+  "last_date": "2026-12-26",
   "sites": [
    "Badas",
    "Damuan River",
@@ -3375,9 +3436,9 @@
    "first_loc": "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
    "first_locid": "L76605601",
    "first_sub": "S389303438",
-   "n_checklists": 8,
+   "n_checklists": 9,
    "max_count": 7,
-   "last_date": "2026-11-10",
+   "last_date": "2026-12-26",
    "sites": [
     "Badas",
     "Kg Katimahar Agripark",
@@ -3390,9 +3451,9 @@
   "first_loc": "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
   "first_locid": "L76605601",
   "first_sub": "S389303438",
-  "n_checklists": 8,
+  "n_checklists": 9,
   "max_count": 7,
-  "last_date": "2026-11-10",
+  "last_date": "2026-12-26",
   "sites": [
    "Badas",
    "Kg Katimahar Agripark",
@@ -3463,10 +3524,11 @@
    "first_loc": "Stadium Negara Hassanal Bolkiah",
    "first_locid": "L76180463",
    "first_sub": "S386661313",
-   "n_checklists": 9,
+   "n_checklists": 10,
    "max_count": 5,
-   "last_date": "2026-12-06",
+   "last_date": "2026-12-26",
    "sites": [
+    "Kg Katimahar Agripark",
     "Kg Kulapis-Batong Farm",
     "Menteri Besar Recreational Park",
     "Stadium Negara Hassanal Bolkiah",
@@ -3479,10 +3541,11 @@
   "first_loc": "Stadium Negara Hassanal Bolkiah",
   "first_locid": "L76180463",
   "first_sub": "S386661313",
-  "n_checklists": 9,
+  "n_checklists": 10,
   "max_count": 5,
-  "last_date": "2026-12-06",
+  "last_date": "2026-12-26",
   "sites": [
+   "Kg Katimahar Agripark",
    "Kg Kulapis-Batong Farm",
    "Menteri Besar Recreational Park",
    "Stadium Negara Hassanal Bolkiah",
@@ -3610,9 +3673,9 @@
    "first_loc": "Wasan Rice field area",
    "first_locid": "L23878592",
    "first_sub": "S378537609",
-   "n_checklists": 23,
+   "n_checklists": 24,
    "max_count": 40,
-   "last_date": "2026-12-19",
+   "last_date": "2026-12-26",
    "sites": [
     "Adin Bisa",
     "Badas",
@@ -3631,9 +3694,9 @@
   "first_loc": "Wasan Rice field area",
   "first_locid": "L23878592",
   "first_sub": "S378537609",
-  "n_checklists": 23,
+  "n_checklists": 24,
   "max_count": 40,
-  "last_date": "2026-12-19",
+  "last_date": "2026-12-26",
   "sites": [
    "Adin Bisa",
    "Badas",
@@ -3896,24 +3959,26 @@
    "first_loc": "Menteri Besar Recreational Park",
    "first_locid": "L77252228",
    "first_sub": "S402891103",
-   "n_checklists": 2,
+   "n_checklists": 3,
    "max_count": 3,
-   "last_date": "2026-12-05",
+   "last_date": "2026-12-26",
    "sites": [
     "Kg Katimahar Agripark",
-    "Menteri Besar Recreational Park"
+    "Menteri Besar Recreational Park",
+    "Simpang 59 67–77, Sengkurong BN-Brunei And Muara"
    ]
   },
   "first_date": "2026-10-17",
   "first_loc": "Menteri Besar Recreational Park",
   "first_locid": "L77252228",
   "first_sub": "S402891103",
-  "n_checklists": 2,
+  "n_checklists": 3,
   "max_count": 3,
-  "last_date": "2026-12-05",
+  "last_date": "2026-12-26",
   "sites": [
    "Kg Katimahar Agripark",
-   "Menteri Besar Recreational Park"
+   "Menteri Besar Recreational Park",
+   "Simpang 59 67–77, Sengkurong BN-Brunei And Muara"
   ],
   "lifer_no": 88,
   "world_no": 89
@@ -3937,9 +4002,9 @@
    "first_loc": "Eco Ponies Garden",
    "first_locid": "L75303829",
    "first_sub": "S381567897",
-   "n_checklists": 44,
+   "n_checklists": 46,
    "max_count": 50,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-26",
    "sites": [
     "Adin Bisa",
     "Badas",
@@ -3952,6 +4017,7 @@
     "Luagan Lalak",
     "Menteri Besar Recreational Park",
     "Pantai Jerudong",
+    "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
     "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
     "Tasik Sarubing Recreational Park",
     "Universiti Brunei Darussalam",
@@ -3962,9 +4028,9 @@
   "first_loc": "Eco Ponies Garden",
   "first_locid": "L75303829",
   "first_sub": "S381567897",
-  "n_checklists": 44,
+  "n_checklists": 46,
   "max_count": 50,
-  "last_date": "2026-12-25",
+  "last_date": "2026-12-26",
   "sites": [
    "Adin Bisa",
    "Badas",
@@ -3977,6 +4043,7 @@
    "Luagan Lalak",
    "Menteri Besar Recreational Park",
    "Pantai Jerudong",
+   "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
    "Tasik Sarubing Recreational Park",
    "Universiti Brunei Darussalam",
@@ -4043,22 +4110,26 @@
    "first_loc": "Menteri Besar Recreational Park",
    "first_locid": "L77252228",
    "first_sub": "S402891103",
-   "n_checklists": 2,
-   "max_count": 2,
-   "last_date": "2026-10-22",
+   "n_checklists": 4,
+   "max_count": 5,
+   "last_date": "2026-12-26",
    "sites": [
-    "Menteri Besar Recreational Park"
+    "Kg Katimahar Agripark",
+    "Menteri Besar Recreational Park",
+    "Simpang 59 67–77, Sengkurong BN-Brunei And Muara"
    ]
   },
   "first_date": "2026-10-17",
   "first_loc": "Menteri Besar Recreational Park",
   "first_locid": "L77252228",
   "first_sub": "S402891103",
-  "n_checklists": 2,
-  "max_count": 2,
-  "last_date": "2026-10-22",
+  "n_checklists": 4,
+  "max_count": 5,
+  "last_date": "2026-12-26",
   "sites": [
-   "Menteri Besar Recreational Park"
+   "Kg Katimahar Agripark",
+   "Menteri Besar Recreational Park",
+   "Simpang 59 67–77, Sengkurong BN-Brunei And Muara"
   ],
   "lifer_no": 89,
   "world_no": 90
@@ -4082,11 +4153,12 @@
    "first_loc": "Taman Persiaran Selapon",
    "first_locid": "L76746445",
    "first_sub": "S390125103",
-   "n_checklists": 2,
+   "n_checklists": 3,
    "max_count": 9,
-   "last_date": "2026-11-15",
+   "last_date": "2026-12-26",
    "sites": [
     "Adin Bisa",
+    "Kg Katimahar Agripark",
     "Taman Persiaran Selapon"
    ]
   },
@@ -4094,11 +4166,12 @@
   "first_loc": "Taman Persiaran Selapon",
   "first_locid": "L76746445",
   "first_sub": "S390125103",
-  "n_checklists": 2,
+  "n_checklists": 3,
   "max_count": 9,
-  "last_date": "2026-11-15",
+  "last_date": "2026-12-26",
   "sites": [
    "Adin Bisa",
+   "Kg Katimahar Agripark",
    "Taman Persiaran Selapon"
   ],
   "lifer_no": 62,
@@ -4206,9 +4279,9 @@
    "first_loc": "Pantai Jerudong",
    "first_locid": "L74663341",
    "first_sub": "S377943262",
-   "n_checklists": 41,
+   "n_checklists": 42,
    "max_count": 400,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-26",
    "sites": [
     "Adin Bisa",
     "Badas",
@@ -4224,6 +4297,7 @@
     "Menteri Besar Recreational Park",
     "Pantai Jerudong",
     "Serasa Beach",
+    "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
     "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
     "Taman Rekreasi Persiaran Damuan",
     "Tamoi",
@@ -4235,9 +4309,9 @@
   "first_loc": "Pantai Jerudong",
   "first_locid": "L74663341",
   "first_sub": "S377943262",
-  "n_checklists": 40,
+  "n_checklists": 41,
   "max_count": 400,
-  "last_date": "2026-12-25",
+  "last_date": "2026-12-26",
   "sites": [
    "Adin Bisa",
    "Badas",
@@ -4252,6 +4326,7 @@
    "Menteri Besar Recreational Park",
    "Pantai Jerudong",
    "Serasa Beach",
+   "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
    "Taman Jubli Perak Sultan Haji Hassanal Bolkiah",
    "Taman Rekreasi Persiaran Damuan",
    "Tamoi",
@@ -4280,14 +4355,15 @@
    "first_loc": "Luagan Lalak",
    "first_locid": "L3624665",
    "first_sub": "S385593794",
-   "n_checklists": 8,
+   "n_checklists": 9,
    "max_count": 6,
-   "last_date": "2026-12-19",
+   "last_date": "2026-12-26",
    "sites": [
     "Badas",
     "Kampong Katimahar",
     "Kg Katimahar Agripark",
     "Luagan Lalak",
+    "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
     "Universiti Brunei Darussalam"
    ]
   },
@@ -4295,14 +4371,15 @@
   "first_loc": "Luagan Lalak",
   "first_locid": "L3624665",
   "first_sub": "S385593794",
-  "n_checklists": 8,
+  "n_checklists": 9,
   "max_count": 6,
-  "last_date": "2026-12-19",
+  "last_date": "2026-12-26",
   "sites": [
    "Badas",
    "Kampong Katimahar",
    "Kg Katimahar Agripark",
    "Luagan Lalak",
+   "Simpang 59 67–77, Sengkurong BN-Brunei And Muara",
    "Universiti Brunei Darussalam"
   ],
   "lifer_no": 46,
@@ -4420,9 +4497,9 @@
    "first_loc": "Menteri Besar Recreational Park",
    "first_locid": "L77252228",
    "first_sub": "S393340896",
-   "n_checklists": 7,
+   "n_checklists": 8,
    "max_count": 3,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-26",
    "sites": [
     "Badas",
     "Damuan River",
@@ -4434,9 +4511,9 @@
   "first_loc": "Menteri Besar Recreational Park",
   "first_locid": "L77252228",
   "first_sub": "S393340896",
-  "n_checklists": 7,
+  "n_checklists": 8,
   "max_count": 3,
-  "last_date": "2026-12-20",
+  "last_date": "2026-12-26",
   "sites": [
    "Badas",
    "Damuan River",
@@ -4680,9 +4757,9 @@
    "first_loc": "Long Mayan",
    "first_locid": "L76000282",
    "first_sub": "S385607639",
-   "n_checklists": 17,
+   "n_checklists": 18,
    "max_count": 10,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-26",
    "sites": [
     "Damuan River",
     "Kg Katimahar Agripark",
@@ -4701,9 +4778,9 @@
   "first_loc": "Long Mayan",
   "first_locid": "L76000282",
   "first_sub": "S385607639",
-  "n_checklists": 17,
+  "n_checklists": 18,
   "max_count": 10,
-  "last_date": "2026-12-25",
+  "last_date": "2026-12-26",
   "sites": [
    "Damuan River",
    "Kg Katimahar Agripark",
@@ -4968,9 +5045,9 @@
    "first_loc": "Luagan Lalak",
    "first_locid": "L3624665",
    "first_sub": "S394408993",
-   "n_checklists": 6,
+   "n_checklists": 7,
    "max_count": 60,
-   "last_date": "2026-11-10",
+   "last_date": "2026-12-26",
    "sites": [
     "Badas",
     "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
@@ -4984,9 +5061,9 @@
   "first_loc": "Luagan Lalak",
   "first_locid": "L3624665",
   "first_sub": "S394408993",
-  "n_checklists": 6,
+  "n_checklists": 7,
   "max_count": 60,
-  "last_date": "2026-11-10",
+  "last_date": "2026-12-26",
   "sites": [
    "Badas",
    "Jalan Mumong 393–425, Kuala Balai BN-Bandar Belait 4.53633, 114.29102",
@@ -5017,9 +5094,9 @@
    "first_loc": "Kg Katimahar Agripark",
    "first_locid": "L73999558",
    "first_sub": "S378610591",
-   "n_checklists": 38,
+   "n_checklists": 39,
    "max_count": 200,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-26",
    "sites": [
     "Adin Bisa",
     "Badas",
@@ -5040,9 +5117,9 @@
   "first_loc": "Kg Katimahar Agripark",
   "first_locid": "L73999558",
   "first_sub": "S378610591",
-  "n_checklists": 38,
+  "n_checklists": 39,
   "max_count": 200,
-  "last_date": "2026-12-20",
+  "last_date": "2026-12-26",
   "sites": [
    "Adin Bisa",
    "Badas",

@@ -76,6 +76,9 @@ def main():
     heard_names = {h["Common Name"] for h in heard}
     # a lifer needs a sighting: heard-only species stay out of the species list and site tallies
     rows = [r for r in all_rows if r["Common Name"] not in heard_names]
+    # records identified only to a group (spuh, slash, hybrid) never count as species, as on eBird
+    NONSPECIES = {"spuh", "slash", "hybrid", "intergrade"}
+    rows = [r for r in rows if tax_com.get(r["Common Name"], {}).get("category") not in NONSPECIES]
     (ROOT / "data" / "heard_only.json").write_text(json.dumps(
         [{"common": h["Common Name"], "sci": h["Scientific Name"], "date": datetime.datetime.strptime(h["First heard"], "%d %b %Y").date().isoformat(),
           "loc": h["Location"], "note": h.get("Note", "")} for h in heard], indent=1, ensure_ascii=False))
