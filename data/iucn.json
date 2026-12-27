@@ -467,6 +467,22 @@
   "Caloramphus fuliginosus": {
    "cat": "LC",
    "id": "22727049"
+  },
+  "Harpactes duvaucelii": {
+   "cat": "NT",
+   "id": "22682848"
+  },
+  "Psittacula longicauda": {
+   "cat": "VU",
+   "id": "22685513"
+  },
+  "Chroicocephalus ridibundus": {
+   "cat": "LC",
+   "id": "22694420"
+  },
+  "Ardea cinerea": {
+   "cat": "LC",
+   "id": "22696993"
   }
  }
 }
