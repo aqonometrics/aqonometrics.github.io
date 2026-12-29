@@ -623,6 +623,23 @@
    ]
   },
   {
+   "name": "Pak Bidang",
+   "lat": 4.66,
+   "lon": 114.63,
+   "bn": true,
+   "n": 7,
+   "cl": 1,
+   "species": [
+    "black-eared-barbet",
+    "blue-throated-bee-eater",
+    "common-hill-myna",
+    "pacific-swallow",
+    "stork-billed-kingfisher",
+    "white-breasted-waterhen",
+    "yellow-vented-bulbul"
+   ]
+  },
+  {
    "name": "Wasai Bedanu area",
    "lat": 4.74,
    "lon": 114.74,
@@ -759,6 +776,18 @@
    ]
   },
   {
+   "name": "Water Plant",
+   "lat": 4.74,
+   "lon": 115.16,
+   "bn": true,
+   "n": 2,
+   "cl": 1,
+   "species": [
+    "black-eared-barbet",
+    "rhinoceros-hornbill"
+   ]
+  },
+  {
    "name": "Bukit Patoi",
    "lat": 4.76,
    "lon": 115.18,
@@ -881,6 +910,6 @@
    ]
   }
  ],
- "private_count": 18,
- "private_count_world": 20
+ "private_count": 22,
+ "private_count_world": 24
 }
