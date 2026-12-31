@@ -487,6 +487,18 @@
   "Dryocopus javensis": {
    "cat": "LC",
    "id": "22681376"
+  },
+  "Anorrhinus galeritus": {
+   "cat": "NT",
+   "id": "22682485"
+  },
+  "Surniculus lugubris": {
+   "cat": "LC",
+   "id": "22728167"
+  },
+  "Meiglyptes grammithorax": {
+   "cat": "LC",
+   "id": "22727206"
   }
  }
 }
